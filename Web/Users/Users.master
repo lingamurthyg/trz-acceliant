@@ -1,0 +1,308 @@
+﻿<%@ Master Language="C#" MasterPageFile="~/MasterFiles/Main.Master" AutoEventWireup="true" CodeBehind="Users.master.cs" Inherits="Acceliant.Users.UserMaster" %>
+<%@ Register src="~/UserControls/HeaderControl.ascx" tagname="HeaderControl" tagprefix="uc1" %>
+<asp:Content ID="AdminContent" ContentPlaceHolderID="cphMain" runat="server">
+    <script type="text/javascript" language="javascript">
+    </script>
+    <table width="100%" border="0" cellpadding="0" cellspacing="0" class="BackGroundColor">
+        <tr>
+            <td class="<%=Convert.ToString(Session["ALLOWSCROLL"])%> dyn-color">
+                <table cellpadding="0" cellspacing="0" border="0" width="100%">
+                    <tr>
+                        <td align="left">
+                            <table style="margin-top: 0px;" cellpadding="0" cellspacing="0" border="0">
+                                <tr>
+                                    <td align="left" class="tdnowrap" valign="middle">
+                                        <table cellpadding="0" cellspacing="0" border="0">
+                                            <tr>
+                                                <td style="width: 2%">&nbsp;
+                                                </td>
+                                                  <%if (Convert.ToString(ViewState["FromPage"]) == "ADMIN")
+                                                    {%>
+                                                <%if (strUserViewPermission == "1")
+                                                  {%>
+                                                <td align="left" class="<%=strBackFillUserList%>">
+                                                    <table width="100%" cellpadding="2" cellspacing="0" border="0">
+                                                        <tr>
+                                                            <td style="width: 5px"></td>
+                                                            <td valign="middle">
+                                                                <asp:Image ID="imgUserList" runat="server" ImageAlign="AbsMiddle" ImageUrl="../images/user-list-icon.png" />
+                                                            </td>
+                                                            <td align="left" class="tdnowrap" valign="middle">
+                                                                <asp:HyperLink ID="lnkUserList" runat="server" NavigateUrl="~/Users/UserList.aspx?PageSelected=UserList&SearchStatus=-1000&SearchValue=ALL&FromPage=ADMIN"
+                                                                    SkinID="SubMenu"></asp:HyperLink>
+                                                            </td>
+                                                            <td style="width: 5px"></td>
+                                                        </tr>
+                                                    </table>
+
+                                                </td>
+                                                <%}%>
+                                                <td valign="middle">
+                                                    <table width="100%" cellpadding="2" cellspacing="0" border="0">
+                                                        <tr>
+                                                            <td>&nbsp;&nbsp;&nbsp;&nbsp;</td>
+                                                        </tr>
+                                                    </table>
+                                                </td>
+                                                <%if (strUserCreatePermission == "1")
+                                                  {%>
+                                                <td align="left" class="<%=strBackFillCreateUser%>">
+                                                    <table width="100%" cellpadding="2" cellspacing="0" border="0">
+                                                        <tr>
+                                                            <td style="width: 5px"></td>
+                                                            <td valign="middle">
+                                                                <asp:Image ID="imgCreateUser" runat="server" ImageAlign="AbsMiddle" ImageUrl="../images/create-usersml-icon.png" />
+                                                            </td>
+                                                            <td align="left" class="tdnowrap" valign="middle">
+                                                                <asp:HyperLink ID="lnkCreateUser" runat="server" NavigateUrl="~/Users/CreateUpdateUser.aspx?PageSelected=CreateUser&FromPage=ADMIN"
+                                                                    SkinID="SubMenu"></asp:HyperLink>
+                                                            </td>
+                                                            <td style="width: 5px"></td>
+                                                        </tr>
+                                                    </table>
+                                                </td>
+                                                <%}%>
+                                                <td valign="middle">
+                                                    <table width="100%" cellpadding="2" cellspacing="0" border="0">
+                                                        <tr>
+                                                            <td>&nbsp;&nbsp;&nbsp;&nbsp;</td>
+                                                        </tr>
+                                                    </table>
+                                                </td>
+                                                <%if (strRoleViewPermission == "1")
+                                                  {%>
+                                                <td align="left" class="<%=strBackFillRoleList%>">
+                                                    <table width="100%" cellpadding="2" cellspacing="0" border="0">
+                                                        <tr>
+                                                            <td style="width: 5px"></td>
+                                                            <td valign="middle">
+                                                                <asp:Image ID="imgRoleList" runat="server" ImageAlign="AbsMiddle" ImageUrl="../images/role-list-icon.png" />
+                                                            </td>
+                                                            <td align="left" class="tdnowrap" valign="middle">
+                                                                <asp:HyperLink ID="lnkRoleList" runat="server" NavigateUrl="~/Roles/RoleList.aspx?PageSelected=RoleList&FromPage=ADMIN"
+                                                                    SkinID="SubMenu"></asp:HyperLink>
+                                                            </td>
+                                                            <td style="width: 5px"></td>
+                                                        </tr>
+                                                    </table>
+                                                </td>
+                                                <%}%>
+                                                <td valign="middle">
+                                                    <table width="100%" cellpadding="2" cellspacing="0" border="0">
+                                                        <tr>
+                                                            <td>&nbsp;&nbsp;&nbsp;&nbsp;</td>
+                                                        </tr>
+                                                    </table>
+                                                </td>
+                                                <%if (strRoleCreatePermission == "1")
+                                                  {%>
+                                                <td align="left" class="<%=strBackFillCreateRole%>">
+                                                    <table width="100%" cellpadding="2" cellspacing="0" border="0">
+                                                        <tr>
+                                                            <td style="width: 5px"></td>
+                                                            <td valign="middle">
+                                                                <asp:Image ID="imgCreateRole" runat="server" ImageAlign="AbsMiddle" ImageUrl="../images/create-role-icon.png" />
+                                                            </td>
+                                                            <td align="left" class="tdnowrap" valign="middle">
+                                                                <asp:HyperLink ID="lnkCreateRole" runat="server" NavigateUrl="~/Roles/CreateUpdateRole.aspx?PageSelected=CreateRole&FromPage=ADMIN"
+                                                                    SkinID="SubMenu"></asp:HyperLink>
+                                                            </td>
+                                                            <td style="width: 5px"></td>
+                                                        </tr>
+                                                    </table>
+                                                </td>
+                                                <%}%>
+                                                <td valign="middle">
+                                                    <table width="100%" cellpadding="2" cellspacing="0" border="0">
+                                                        <tr>
+                                                            <td>&nbsp;&nbsp;&nbsp;&nbsp;</td>
+                                                        </tr>
+                                                    </table>
+                                                </td>
+                                                <%}%>
+                                                <%if (Convert.ToString(ViewState["FromPage"]) != "ADMIN")
+                                                    {%>
+                                                <%if (strUserViewPermission == "1")
+                                                  {%>
+                                                <td align="left" class="<%=strBackFillUserList%>">
+                                                    <table width="100%" cellpadding="2" cellspacing="0" border="0">
+                                                        <tr>
+                                                            <td style="width: 5px"></td>
+                                                            <td valign="middle">
+                                                                <asp:Image ID="imgUserListTrial" runat="server" ImageAlign="AbsMiddle" ImageUrl="../images/NotifyGroupList.png" />
+                                                            </td>
+                                                            <td align="left" class="tdnowrap" valign="middle">
+                                                                <asp:HyperLink ID="lnkUserListTrial" runat="server" NavigateUrl="~/Users/UserList.aspx?PageSelected=USERS&FromPage=USERS"
+                                                                    SkinID="SubMenu"></asp:HyperLink>
+                                                            </td>
+                                                            <td style="width: 5px"></td>
+                                                        </tr>
+                                                    </table>
+                                                </td>
+                                                <%}%>
+                                                <td valign="middle">
+                                                    <table width="100%" cellpadding="2" cellspacing="0" border="0">
+                                                        <tr>
+                                                            <td>&nbsp;&nbsp;&nbsp;&nbsp;</td>
+                                                        </tr>
+                                                    </table>
+                                                </td>
+                                                <%if (strGroupViewPermission == "1")
+                                                  {%>
+                                                <td align="left" class="<%=strBackFillNotifyGroupList%>">
+                                                    <table width="100%" cellpadding="2" cellspacing="0" border="0">
+                                                        <tr>
+                                                            <td style="width: 5px"></td>
+                                                            <td valign="middle">
+                                                                <asp:Image ID="imgNotifyGroupList" runat="server" ImageAlign="AbsMiddle" ImageUrl="../images/NotifyGroupList.png" />
+                                                            </td>
+                                                            <td align="left" class="tdnowrap" valign="middle">
+                                                                <asp:HyperLink ID="lnkNotifyGroupList" runat="server" NavigateUrl="~/NotifyGroups/NotifyGroupList.aspx?PageSelected=NotifyGroupList"
+                                                                    SkinID="SubMenu"></asp:HyperLink>
+                                                            </td>
+                                                            <td style="width: 5px"></td>
+                                                        </tr>
+                                                    </table>
+                                                </td>
+                                                <%}%>
+                                                <td valign="middle">
+                                                    <table width="100%" cellpadding="2" cellspacing="0" border="0">
+                                                        <tr>
+                                                            <td>&nbsp;&nbsp;&nbsp;&nbsp;</td>
+                                                        </tr>
+                                                    </table>
+                                                </td>
+                                                <%if (strGroupCreatePermission == "1")
+                                                  {%>
+                                                <td align="left" class="<%=strBackFillCreateNotify%>">
+                                                    <table width="100%" cellpadding="2" cellspacing="0" border="0">
+                                                        <tr>
+                                                            <td style="width: 5px"></td>
+                                                            <td valign="middle">
+                                                                <asp:Image ID="imgCreateGroup" runat="server" ImageAlign="AbsMiddle" ImageUrl="../images/CreateNotifyGroup.png" />
+                                                            </td>
+                                                            <td align="left" class="tdnowrap" valign="middle">
+                                                                <asp:HyperLink ID="lnkAddUpdateNotifyGroup" runat="server" NavigateUrl="~/NotifyGroups/AddUpdateNotifyGroup.aspx?PageSelected=NotifyGroup"
+                                                                    SkinID="SubMenu"></asp:HyperLink>
+                                                            </td>
+                                                            <td style="width: 5px"></td>
+                                                        </tr>
+                                                    </table>
+                                                </td>
+                                                <%}%>
+                                                <td valign="middle">
+                                                    <table width="100%" cellpadding="2" cellspacing="0" border="0">
+                                                        <tr>
+                                                            <td>&nbsp;&nbsp;&nbsp;&nbsp;</td>
+                                                        </tr>
+                                                    </table>
+                                                </td>
+                                                <%if (strSetNotifyPermission == "1")
+                                                  {%>
+                                                <td align="left" class="<%=strBackFillSetNotifyStatus%>">
+                                                    <table width="100%" cellpadding="2" cellspacing="0" border="0">
+                                                        <tr>
+                                                            <td style="width: 5px"></td>
+                                                            <td valign="middle">
+                                                                <asp:Image ID="imgNotifyStatus" runat="server" ImageAlign="AbsMiddle" ImageUrl="../images/notification-group-icon.png" />
+                                                            </td>
+                                                            <td align="left" class="tdnowrap" valign="middle">
+                                                                <asp:HyperLink ID="lnkNotifyStatus" runat="server" NavigateUrl="~/NotifyGroups/NotifyStatus.aspx?PageSelected=NotifyStatus"
+                                                                    SkinID="SubMenu"></asp:HyperLink>
+                                                            </td>
+                                                            <td style="width: 5px"></td>
+                                                        </tr>
+                                                    </table>
+                                                </td>
+                                                <%}%>
+                                                <td valign="middle">
+                                                    <table width="100%" cellpadding="2" cellspacing="0" border="0">
+                                                        <tr>
+                                                            <td>&nbsp;&nbsp;&nbsp;&nbsp;</td>
+                                                        </tr>
+                                                    </table>
+                                                </td>
+                                                <%if (strResendMailPermission == "1")
+                                                  {%>
+                                                <td align="left" class="<%=strBackFillNotifyMailList%>">
+                                                    <table width="100%" cellpadding="2" cellspacing="0" border="0">
+                                                        <tr>
+                                                            <td style="width: 5px"></td>
+                                                            <td valign="middle">
+                                                                <asp:Image ID="imgNotifyMailList" runat="server" ImageAlign="AbsMiddle" ImageUrl="../images/renoitify-icon.png" />
+                                                            </td>
+                                                            <td align="left" class="tdnowrap" valign="middle">
+                                                                <asp:HyperLink ID="lnkNotifyMailList" runat="server" NavigateUrl="~/NotifyGroups/NotifyMailList.aspx?PageSelected=NotifyMailList"
+                                                                    SkinID="SubMenu"></asp:HyperLink>
+                                                            </td>
+                                                            <td style="width: 5px"></td>
+                                                        </tr>
+                                                    </table>
+                                                </td>
+                                                <%}%>
+                                                <td valign="middle">
+                                                    <table width="100%" cellpadding="2" cellspacing="0" border="0">
+                                                        <tr>
+                                                            <td>&nbsp;&nbsp;&nbsp;&nbsp;</td>
+                                                        </tr>
+                                                    </table>
+                                                </td>
+                                                <%if (strFormAccessPermission == "1")
+                                                  {%>
+                                                <td align="left" class="<%=strBackFillFormAccess%>">
+                                                    <table width="100%" cellpadding="2" cellspacing="0" border="0">
+                                                        <tr>
+                                                            <td style="width: 5px"></td>
+                                                            <td valign="middle">
+                                                                <asp:Image ID="imgFormAccess" runat="server" ImageAlign="AbsMiddle" ImageUrl="../images/role-list-icon.png" />
+                                                            </td>
+                                                            <td align="left" class="tdnowrap" valign="middle">
+                                                                <asp:HyperLink ID="lnkFormAccess" runat="server" NavigateUrl="../Roles/RoleList.aspx?FromPage=FormAccess&PageSelected=FormAccess"
+                                                                    SkinID="SubMenu"></asp:HyperLink>
+                                                            </td>
+                                                            <td style="width: 5px"></td>
+                                                        </tr>
+                                                    </table>
+                                                </td>
+                                                <%}%>
+                                                <%}%>
+                                            </tr>
+                                        </table>
+                                    </td>
+                                   
+                                </tr>
+                            </table>
+                        </td>
+                        <td align="right" style="width: 12%">
+                            <uc1:HeaderControl ID="HeaderControl2" runat="server" />
+                        </td>
+                    </tr>
+                </table>
+            </td>
+        </tr>
+        <%if (Convert.ToString(Session["ALLOWSCROLL"]) == "scroll")
+        {
+        %>
+        <tr style="height:5px;">
+        <td>
+            &#160;
+        </td>
+        </tr>
+        <%} %>
+        <tr>
+            <td>
+                <table style="width:100%" cellpadding="0" cellspacing="0" border="0">
+                    <tr>
+                        <td valign="top">
+                            <!-- Place your right hand content here. Change the content only -->
+                            <asp:ContentPlaceHolder ID="cphAdmin" runat="server">
+                            </asp:ContentPlaceHolder>
+                        </td>
+                    </tr>
+                </table>
+            </td>
+        </tr>
+    </table>
+    <asp:HiddenField ID="hinhDisplayFlag" runat="server"/>
+    <asp:HiddenField ID="hinhCurrMenu" runat="server"/>
+</asp:Content>

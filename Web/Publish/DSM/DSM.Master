@@ -1,0 +1,186 @@
+﻿<%@ Master Language="C#" MasterPageFile="~/MasterFiles/Main.Master" AutoEventWireup="true" CodeBehind="DSM.Master.cs" Inherits="Acceliant.DSM.DSMMaster" %>
+
+<%@ Register Src="~/UserControls/HeaderControl.ascx" TagName="HeaderControl" TagPrefix="uc1" %>
+<asp:Content ID="DSMContent" ContentPlaceHolderID="cphMain" runat="server">
+    <table style="width: 100%;" cellpadding="0" cellspacing="0" border="0">
+        <tr>
+            <td class="<%=Convert.ToString(Session["ALLOWSCROLL"])%> dyn-color">
+                <table style="width: 100%; margin-top: 0px;" cellpadding="0" cellspacing="0" border="0">
+                    <tr>
+                        <td style="width: 88%" align="left">
+                            <table width="100%" cellpadding="0" cellspacing="0" border="0">
+                                <tr>
+                                    <td style="width: 1%">&nbsp;</td>
+                                   
+                                     <%if (strCreateDrugMaster == "1")
+                                      { %>
+                                    <td class="<%=strBackFillDrugMasterCU%>" style="width: 10%">
+                                        <table width="100%" cellpadding="2" cellspacing="0" border="0">
+                                            <tr>
+                                                <td valign="middle" style="width: 5%">
+                                                    <asp:Image ID="imgDrugMasterCU" runat="server" ImageAlign="Right" ImageUrl="../images/lnb_createjob_n.png" />
+                                                </td>
+                                                <td style="width: 95%" align="left" class="tdnowrap" valign="middle">
+                                                    <asp:HyperLink ID="lnkDrugMasterCU" runat="server" NavigateUrl="CreateUpdateDrugMaster.aspx?PageSelected=CreateUpdateDrugMaster"
+                                                        SkinID="SubMenu"></asp:HyperLink>
+                                                </td>
+                                            </tr>
+                                        </table>
+                                    </td>
+                                    <%}%>
+                                     <%if (strViewDrugMaster == "1")
+                                      { %>
+                                    <td class="<%=strBackFillDrugMasterList%>" style="width: 10%">
+                                        <table width="100%" cellpadding="2" cellspacing="0" border="0">
+                                            <tr>
+                                                <td valign="middle" style="width: 5%">
+                                                    <asp:Image ID="imgDrugMasterList" runat="server" ImageAlign="Right" ImageUrl="../images/lnb_createjob_n.png" />
+                                                </td>
+                                                <td style="width: 95%" align="left" class="tdnowrap" valign="middle">
+                                                    <asp:HyperLink ID="lnkDrugMasterList" runat="server" NavigateUrl="DrugMasterList.aspx?PageSelected=DrugMasterList"
+                                                        SkinID="SubMenu"></asp:HyperLink>
+                                                </td>
+                                            </tr>
+                                        </table>
+                                    </td>
+                                    <%}%>
+                                    
+                                    <%if (strCreateDrugDispatch == "1")
+                                      { %>
+                                    <td class="<%=strBackFillDrugDispatchCU%>" style="width: 10%">
+                                        <table width="100%" cellpadding="2" cellspacing="0" border="0">
+                                            <tr>
+                                                <td valign="middle" style="width: 5%">
+                                                    <asp:Image ID="imgDrugDispatchCU" runat="server" ImageAlign="Right" ImageUrl="../images/lnb_createjob_n.png" />
+                                                </td>
+                                                <td style="width: 95%" align="left" class="tdnowrap" valign="middle">
+                                                    <asp:HyperLink ID="lnkDrugDispatchCU" runat="server" NavigateUrl="CreateUpdateDrugDispatch.aspx?PageSelected=CreateUpdateDrugDispatch"
+                                                        SkinID="SubMenu"></asp:HyperLink>
+                                                </td>
+                                            </tr>
+                                        </table>
+                                    </td>
+                                    <%}%>
+
+                                   <%if (strViewDrugDispatch == "1")
+                                      { %>
+                                    <td class="<%=strBackFillDrugDispatchList%>" style="width: 10%">
+                                        <table width="100%" cellpadding="2" cellspacing="0" border="0">
+                                            <tr>
+                                                <td valign="middle" style="width: 5%">
+                                                    <asp:Image ID="imgDrugDispatchList" runat="server" ImageAlign="Right" ImageUrl="../images/lnb_createjob_n.png" />
+                                                </td>
+                                                <td style="width: 95%" align="left" class="tdnowrap" valign="middle">
+                                                    <asp:HyperLink ID="lnkDrugDispatchList" runat="server" NavigateUrl="DrugDispatchList.aspx?PageSelected=DrugDispatchList"
+                                                        SkinID="SubMenu"></asp:HyperLink>
+                                                </td>
+                                            </tr>
+                                        </table>
+                                    </td>
+                                    <%}%>
+                                     <%if (strCreateSiteReceipt == "1")
+                                      { %>
+                                    <td class="<%=strBackFillSiteReceiptCU%>" style="width: 10%">
+                                        <table width="100%" cellpadding="2" cellspacing="0" border="0">
+                                            <tr>
+                                                <td valign="middle" style="width: 5%">
+                                                    <asp:Image ID="imgSiteReceiptCU" runat="server" ImageAlign="Right" ImageUrl="../images/lnb_createjob_n.png" />
+                                                </td>
+                                                <td style="width: 95%" align="left" class="tdnowrap" valign="middle">
+                                                    <asp:HyperLink ID="lnkSiteReceiptCU" runat="server" NavigateUrl="CreateUpdateDSMSiteReceipt.aspx?PageSelected=CreateUpdateSiteReceipt"
+                                                        SkinID="SubMenu"></asp:HyperLink>
+                                                </td>
+                                            </tr>
+                                        </table>
+                                    </td>
+                                    <%}%>
+                                     <%if (strViewSiteReceipt == "1")
+                                      { %>
+                                    <td class="<%=strBackFillSiteReceiptList%>" style="width: 10%">
+                                        <table width="100%" cellpadding="2" cellspacing="0" border="0">
+                                            <tr>
+                                                <td valign="middle" style="width: 5%">
+                                                    <asp:Image ID="imgSiteReceipt" runat="server" ImageAlign="Right" ImageUrl="../images/lnb_createjob_n.png" />
+                                                </td>
+                                                <td style="width: 95%" align="left" class="tdnowrap" valign="middle">
+                                                    <asp:HyperLink ID="lnkSiteReceipt" runat="server" NavigateUrl="DSMSiteReceiptList.aspx?PageSelected=SiteReceiptList"
+                                                        SkinID="SubMenu"></asp:HyperLink>
+                                                </td>
+                                            </tr>
+                                        </table>
+                                    </td>
+                                    <%}%>
+                                     <%-- <%if (strViewDrugDispension == "1")
+                                      { %>
+                                    <td class="<%=strBackFillDrugDispension%>" style="width: 10%">
+                                        <table width="100%" cellpadding="2" cellspacing="0" border="0">
+                                            <tr>
+                                                <td valign="middle" style="width: 5%">
+                                                    <asp:Image ID="imgDrugDispension" runat="server" ImageAlign="Right" ImageUrl="../images/lnb_createjob_n.png" />
+                                                </td>
+                                                <td style="width: 95%" align="left" class="tdnowrap" valign="middle">
+                                                    <asp:HyperLink ID="lnkDrugDispension" runat="server" NavigateUrl="DSMDrugDispension.aspx?PageSelected=DrugDispension"
+                                                        SkinID="SubMenu"></asp:HyperLink>
+                                                </td>
+                                            </tr>
+                                        </table>
+                                    </td>
+                                    <%}%>
+                                     <%if (strViewDrugAllocation == "1")
+                                      { %>
+                                    <td class="<%=strBackFillDrugAllocation%>" style="width: 10%">
+                                        <table width="100%" cellpadding="2" cellspacing="0" border="0">
+                                            <tr>
+                                                <td valign="middle" style="width: 5%">
+                                                    <asp:Image ID="imgDrugAllocation" runat="server" ImageAlign="Right" ImageUrl="../images/lnb_createjob_n.png" />
+                                                </td>
+                                                <td style="width: 95%" align="left" class="tdnowrap" valign="middle">
+                                                    <asp:HyperLink ID="lnkDrugAllocation" runat="server" NavigateUrl="DSMDrugAllocation.aspx?PageSelected=DrugAllocation"
+                                                        SkinID="SubMenu"></asp:HyperLink>
+                                                </td>
+                                            </tr>
+                                        </table>
+                                    </td>
+                                    <%}%>--%>
+                                    <td style="width: 40%">
+                                        <table width="100%" cellpadding="2" cellspacing="0" border="0">
+                                            <tr>
+                                                <td valign="middle" style="width: 5%"></td>
+                                                <td style="width: 50%" class="tdnowrap"></td>
+                                            </tr>
+                                        </table>
+                                    </td>
+                                </tr>
+                            </table>
+                        </td>
+                        <td align="right" style="width: 12%">
+                            <uc1:HeaderControl ID="HeaderControl2" runat="server" />
+                        </td>
+                    </tr>
+                </table>
+            </td>
+        </tr>
+        <%if (Convert.ToString(Session["ALLOWSCROLL"]) == "scroll")
+          {
+        %>
+        <tr style="height: 50px">
+            <td>&nbsp;
+            </td>
+        </tr>
+        <%} %>
+        <tr>
+            <td style="width: 84%; height: 100%" valign="top">
+                <table width="100%" cellpadding="0" cellspacing="0" border="0">
+                    <tr>
+                        <td valign="top">
+                            <!-- Place your right hand content here. Change the content only -->
+                            <asp:ContentPlaceHolder ID="cphDSM" runat="server">
+                            </asp:ContentPlaceHolder>
+                        </td>
+                    </tr>
+                </table>
+            </td>
+        </tr>
+    </table>
+    <asp:HiddenField ID="hinhDisplayFlag" runat="server" />
+</asp:Content>

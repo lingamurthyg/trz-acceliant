@@ -1,0 +1,138 @@
+<!ELEMENT form (form_id, form_type, form_name, form_description, formflow_applicable, form_version_name, form_version_id, created_user, creation_date, deployment_date,rule*,section*, formflow?, esign?)>
+<!ELEMENT form_id (#PCDATA)>
+<!ELEMENT form_type (#PCDATA)>
+<!ELEMENT form_name (#PCDATA)>
+<!ELEMENT form_version_name (#PCDATA)>
+<!ELEMENT form_version_id (#PCDATA)>
+
+<!ELEMENT section (section_id, section_name,visit_id,section_label, ivr_enabled, hidden*, sec_form, sqlqueries?,rule*,field*, esign?)>
+<!ELEMENT section_id (#PCDATA)>
+<!ELEMENT section_name (#PCDATA)>
+<!ELEMENT section_label (#PCDATA)>
+<!ELEMENT ivr_enabled (#PCDATA)>
+<!ELEMENT hidden (hid_name,hid_value)>
+<!ELEMENT hid_name (#PCDATA)>
+<!ELEMENT hid_value (#PCDATA)>
+<!ELEMENT sec_form (sec_form_name,sec_form_method,sec_form_action,sec_form_target,sec_form_notification,sec_form_optional,sec_form_hidden,pageno?)>
+<!ELEMENT sec_form_name (#PCDATA)>
+<!ELEMENT sec_form_action (#PCDATA)>
+<!ELEMENT sec_form_method (#PCDATA)>
+<!ELEMENT sec_form_target (#PCDATA)>
+<!ELEMENT sec_form_notification (#PCDATA)>
+<!ELEMENT sec_form_optional (#PCDATA)>
+<!ELEMENT sec_form_hidden (#PCDATA)>
+<!ELEMENT pageno (#PCDATA)>
+<!ELEMENT esign (#PCDATA)>
+
+<!ELEMENT sqlqueries (insert_query+, update_query+, select_query+)>
+<!ELEMENT insert_query (#PCDATA)>
+<!ELEMENT update_query (#PCDATA)>
+<!ELEMENT select_query (#PCDATA)>
+
+<!ELEMENT field (field_id, field_label, field_name,question_label, field_value, reason_value, columnname,  codelist?,data_type, max_len,table_type, 
+help_string, error_string, disable_field,query_status,raise_query,change_data_withoutqry,lock_status,monitor_status, notes, attachments,protocol_help,missing_data,global_update, isderived,formula,partialdate,dbcolvalue,tablename,    
+  backcolor,imgfilename*,imgcoordinates*,control*,ctlname*,coordinates*, rule*)>
+<!ELEMENT field_id (#PCDATA)>
+<!ELEMENT field_label (#PCDATA)>
+<!ELEMENT field_name (#PCDATA)>
+<!ELEMENT question_label (#PCDATA)>
+<!ELEMENT field_value (#PCDATA)>
+<!ELEMENT reason_value (#PCDATA)>
+<!ELEMENT data_type (#PCDATA)>
+<!ELEMENT max_len (#PCDATA)>
+<!ELEMENT tablename (#PCDATA)>
+<!ELEMENT columnname (#PCDATA)>
+<!ELEMENT dbcolvalue (#PCDATA)>
+<!ELEMENT table_type (#PCDATA)>
+<!ELEMENT query_status (value, url, params*)>
+<!ELEMENT raise_query (value, url, params*)>
+<!ELEMENT change_data_withoutqry (value, url, params*)>
+<!ELEMENT lock_status (value, url, params*)>
+<!ELEMENT monitor_status (value, url, params*)>
+<!ELEMENT imgcoordinates (control*)>
+<!ELEMENT control (ctlname, coordinates)>
+<!ELEMENT imgfilename (#PCDATA)>
+<!ELEMENT ctlname  (#PCDATA)>
+<!ELEMENT coordinates (#PCDATA)>
+<!ELEMENT notes (value, url, params*)>
+<!ELEMENT missing_data (value, url, params*)>
+<!ELEMENT global_update (value, url, params*)>
+<!ELEMENT isderived (#PCDATA)>
+<!ELEMENT formula (#PCDATA)>
+<!ELEMENT partialdate (#PCDATA)>
+<!ELEMENT attachments (value, url, params*)>
+<!ELEMENT protocol_help (value, url, params*)>
+<!ELEMENT rule (rule_id, rule_name, rule_text,rule_desc,rule_execorder,rule_isruleretired,rule_override,rule_notification,rule_notification_msg,rule_noquery,rule_apprequired)>
+<!ELEMENT url (#PCDATA)>
+<!ELEMENT value (#PCDATA)>
+<!ELEMENT params (name, value)>
+<!ELEMENT help_string (#PCDATA)>
+<!ELEMENT disable_field (#PCDATA)>
+<!ELEMENT backcolor (#PCDATA)>
+<!ELEMENT codelist (#PCDATA)>
+<!ELEMENT rule_execorder (#PCDATA)>
+<!ELEMENT rule_isruleretired (#PCDATA)>
+<!ELEMENT rule_override (#PCDATA)>
+<!ELEMENT rule_notification (#PCDATA)>
+<!ELEMENT rule_notification_msg (#PCDATA)>
+<!ELEMENT rule_noquery (#PCDATA)>
+<!ELEMENT rule_apprequired (#PCDATA)>
+
+<!-- form_flow follows -->
+<!ELEMENT formflow (form_version_id?,form_id?,visit_window?,protocol_enforcement?,reminder_mode?,visit*)>
+<!ELEMENT protocol_enforcement (#PCDATA)>
+<!ELEMENT reminder_mode (#PCDATA)>
+<!ELEMENT visit (visit_id,visit_sequence,visit_name,visit_label,visit_type,reminder_required,days_from_enrollment,visit_window,visit_order,visit_series_type,visit_notification,visit_fieldid,reminder_visitid,rule*,visit_icon?,ff_section+,condition*,flowpath+,flow_object*)>
+<!ELEMENT visit_id (#PCDATA)>
+<!ELEMENT visit_sequence (#PCDATA)>
+<!ELEMENT visit_name (#PCDATA)>
+<!ELEMENT visit_label (#PCDATA)>
+<!ELEMENT visit_type (#PCDATA)>
+<!ELEMENT visit_window (#PCDATA)>
+<!ELEMENT visit_order (#PCDATA)>
+<!ELEMENT visit_series_type (#PCDATA)>
+<!ELEMENT reminder_required (#PCDATA)>
+<!ELEMENT days_from_enrollment (#PCDATA)>
+<!ELEMENT visit_notification (#PCDATA)>
+<!ELEMENT visit_fieldid (#PCDATA)>
+<!ELEMENT reminder_visitid (#PCDATA)>
+
+<!ELEMENT ff_section (ff_section_id,object_id,section_completion_required, sec_reminder_required )>
+<!ELEMENT ff_section_id (#PCDATA)>
+<!ELEMENT section_completion_required (#PCDATA)>
+<!ELEMENT sec_reminder_required (#PCDATA)>
+
+<!ELEMENT condition (condition_id,flowobject_id,condition_type,yes_path_id,no_path_id,condition_name,condition_text)>
+<!ELEMENT yes_path_id (#PCDATA)>
+<!ELEMENT no_path_id (#PCDATA)>
+<!ELEMENT flowpath (path_id, fromobject_id, destobject_id,condition_path)>
+<!ELEMENT fromobject_id (#PCDATA)>
+<!ELEMENT destobject_id (#PCDATA)>
+<!ELEMENT flow_object (object_id, obj_type_flag,flow_object_name)>
+<!ELEMENT obj_type_flag (#PCDATA)>
+<!ELEMENT object_id (#PCDATA)>
+
+<!ELEMENT visit_icon (visit_number)>
+<!ELEMENT visit_number (#PCDATA)>
+
+<!ELEMENT form_description (#PCDATA)>
+<!ELEMENT formflow_applicable (#PCDATA)>
+<!ELEMENT created_user (#PCDATA)>
+<!ELEMENT creation_date (#PCDATA)>
+<!ELEMENT deployment_date (#PCDATA)>
+<!ELEMENT flow_object_name (#PCDATA)>
+<!ELEMENT condition_name (#PCDATA)>
+<!ELEMENT name (#PCDATA)>
+<!ELEMENT path_id (#PCDATA)>
+<!ELEMENT condition_id (#PCDATA)>
+<!ELEMENT flowobject_id (#PCDATA)>
+<!ELEMENT condition_type (#PCDATA)>
+<!ELEMENT condition_text (#PCDATA)>
+<!ELEMENT error_string (#PCDATA)>
+<!ELEMENT rule_id (#PCDATA)>
+<!ELEMENT rule_name (#PCDATA)>
+<!ELEMENT rule_text (#PCDATA)>
+<!ELEMENT rule_desc (#PCDATA)>
+<!ELEMENT condition_path (#PCDATA)>
+
+<!-- End of DTD -->

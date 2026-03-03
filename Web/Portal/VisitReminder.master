@@ -1,0 +1,142 @@
+﻿<%@ Master Language="C#" MasterPageFile="~/MasterFiles/Main.Master" AutoEventWireup="true" CodeBehind="VisitReminder.master.cs" Inherits="Acceliant.Portal.VisitReminderMaster" %>
+
+<%@ Register Src="~/UserControls/HeaderControl.ascx" TagName="HeaderControl" TagPrefix="uc1" %>
+<asp:Content ID="ExportContent" ContentPlaceHolderID="cphMain" runat="server">
+    <script type="text/javascript" language="javascript">
+    </script>
+    <table width="100%" border="0" cellpadding="0" cellspacing="0" class="BackGroundColor">
+        <tr>
+            <td class="<%=Convert.ToString(Session["ALLOWSCROLL"])%> dyn-color">
+                <table cellpadding="0" cellspacing="0" border="0" width="100%">
+                    <tr>
+                        <td align="left">
+                            <table style="margin-top: 0px;" cellpadding="0" cellspacing="0" border="0">
+                                <tr>
+                                    <td align="left" class="tdnowrap" valign="middle">
+                                        <table cellpadding="0" cellspacing="0" border="0">
+                                            <tr>
+                                                <td style="width: 2%">&nbsp;
+                                                </td>
+                                                <td align="left" class="<%=strBackFillNormal%>">
+                                                    <table width="100%" cellpadding="2" cellspacing="0" border="0">
+                                                        <tr>
+                                                            <td style="width: 5px"></td>
+                                                            <td valign="middle">
+                                                                <asp:Image ID="imgNormalView" runat="server" ImageAlign="AbsMiddle" ImageUrl="../images/NormalView.png" />
+                                                            </td>
+                                                            <td align="left" class="tdnowrap" valign="middle">
+                                                                <asp:HyperLink ID="lnkNormalView" runat="server" NavigateUrl="VisitReminderList.aspx?PageSelected=Normal"
+                                                                    SkinID="SubMenu"></asp:HyperLink>
+                                                            </td>
+                                                            <td style="width: 5px"></td>
+                                                        </tr>
+                                                    </table>
+                                                </td>
+                                                <td valign="middle">
+                                                    <table width="100%" cellpadding="2" cellspacing="0" border="0">
+                                                        <tr>
+                                                            <td>&nbsp;&nbsp;&nbsp;&nbsp;</td>
+                                                        </tr>
+                                                    </table>
+                                                </td>
+                                                <td align="left" class="<%=strBackFillWeekly%>">
+                                                    <table width="100%" cellpadding="2" cellspacing="0" border="0">
+                                                        <tr>
+                                                            <td style="width: 5px"></td>
+                                                            <td valign="middle">
+                                                                <asp:Image ID="imgWeeklyView" runat="server" ImageAlign="AbsMiddle" ImageUrl="../images/WeeklyView.png" />
+                                                            </td>
+                                                            <td align="left" class="tdnowrap" valign="middle">
+                                                                <asp:HyperLink ID="lnkWeeklyView" runat="server" NavigateUrl="VisitReminderList.aspx?PageSelected=Weekly"
+                                                                    SkinID="SubMenu"></asp:HyperLink>
+                                                            </td>
+                                                            <td style="width: 5px"></td>
+                                                        </tr>
+                                                    </table>
+                                                </td>
+                                                <td valign="middle">
+                                                    <table width="100%" cellpadding="2" cellspacing="0" border="0">
+                                                        <tr>
+                                                            <td>&nbsp;&nbsp;&nbsp;&nbsp;</td>
+                                                        </tr>
+                                                    </table>
+                                                </td>
+                                                <td align="left" class="<%=strBackFillAll%>">
+                                                    <table width="100%" cellpadding="2" cellspacing="0" border="0">
+                                                        <tr>
+                                                            <td style="width: 5px"></td>
+                                                            <td valign="middle">
+                                                                <asp:Image ID="imgAllView" runat="server" ImageAlign="AbsMiddle" ImageUrl="../images/AllView.png" />
+                                                            </td>
+                                                            <td align="left" class="tdnowrap" valign="middle">
+                                                                <asp:HyperLink ID="lnkAllView" runat="server" NavigateUrl="VisitReminderList.aspx?PageSelected=All"
+                                                                    SkinID="SubMenu"></asp:HyperLink>
+                                                            </td>
+                                                            <td style="width: 5px"></td>
+                                                        </tr>
+                                                    </table>
+                                                </td>
+                                                <td valign="middle">
+                                                    <table width="100%" cellpadding="2" cellspacing="0" border="0">
+                                                        <tr>
+                                                            <td>&nbsp;&nbsp;&nbsp;&nbsp;</td>
+                                                        </tr>
+                                                    </table>
+                                                </td>
+                                                  <%if (strPrintPermission == "1")
+                                                  {%>
+                                                <td align="left" class="<%=strBackFillPrint%>">
+                                                    <table width="100%" cellpadding="2" cellspacing="0" border="0">
+                                                        <tr>
+                                                            <td style="width: 5px"></td>
+                                                            <td valign="middle">
+                                                                <asp:Image ID="imgPrint" runat="server" ImageAlign="AbsMiddle" ImageUrl="../images/Print.png" />
+                                                            </td>
+                                                            <td align="left" class="tdnowrap" valign="middle">
+                                                                <asp:HyperLink ID="lnkPrint" runat="server" NavigateUrl="VisitReminderReportView.aspx?PageSelected=Print"
+                                                                    SkinID="SubMenu"></asp:HyperLink>
+                                                            </td>
+                                                            <td style="width: 5px"></td>
+                                                        </tr>
+                                                    </table>
+                                                </td>
+                                                 <%}%>
+                                            </tr>
+                                        </table>
+                                    </td>
+
+                                </tr>
+                            </table>
+                        </td>
+                        <td align="right" style="width: 13%">
+                            <uc1:HeaderControl ID="HeaderControl1" runat="server" />
+                        </td>
+                    </tr>
+                </table>
+            </td>
+        </tr>
+        <%if (Convert.ToString(Session["ALLOWSCROLL"]) == "scroll")
+          {
+        %>
+        <tr style="height: 5px;">
+            <td>&#160;
+            </td>
+        </tr>
+        <%} %>
+        <tr>
+            <td>
+                <table style="width: 100%" cellpadding="0" cellspacing="0" border="0">
+                    <tr>
+                        <td valign="top">
+                            <!-- Place your right hand content here. Change the content only -->
+                            <asp:ContentPlaceHolder ID="cphVisitReminder" runat="server">
+                            </asp:ContentPlaceHolder>
+                        </td>
+                    </tr>
+                </table>
+            </td>
+        </tr>
+    </table>
+    <asp:HiddenField ID="hinhDisplayFlag" runat="server" />
+    <asp:HiddenField ID="hinhCurrMenu" runat="server" />
+</asp:Content>

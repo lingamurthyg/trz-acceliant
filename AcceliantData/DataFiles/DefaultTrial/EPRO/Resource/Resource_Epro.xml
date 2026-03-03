@@ -1,0 +1,280 @@
+﻿<AcceliantEproResource>
+  <!--MENU'S-->
+  <Resource ID="RES_MENU_HOME" Value="Home" Description=""/>
+  <Resource ID="RES_MENU_PATIENT" Value="Patient" Description=""/>
+  <Resource ID="RES_MENU_VISITS" Value="Visits" Description=""/>
+  <Resource ID="RES_MENU_MESSAGES" Value="Messages" Description=""/>
+  <Resource ID="RES_MENU_SUBJREGISTRATION" Value="Patient Registration" Description=""/>
+  <Resource ID="RES_MENU_FAQ" Value="FAQ" Description=""/>
+  <Resource ID="RES_MENU_CONTACTUS" Value="Contact Us" Description=""/>
+  <Resource ID="RES_MENU_DASHBOARD" Value="Dashboard" Description=""/>
+  <Resource ID="RES_MENU_CHMGPWD" Value="Change Password" Description=""/>
+  <Resource ID="RES_MENU_REPORTS" Value="Reports" Description=""/>
+  <Resource ID="RES_MENU_SUBJFAQ" Value="Patient FAQ" Description=""/>
+  <Resource ID="RES_MENU_PROVIDERFAQ" Value="Provider FAQ" Description=""/>
+  <Resource ID="RES_MENU_ADMIN" Value="Admin" Description=""/>
+  <Resource ID="RES_MENU_MNGEXTLINKS" Value="Manage ExternalLinks" Description=""/>
+  <Resource ID="RES_MENU_CHNGSECQUESTION" Value="Change Secret Question" Description=""/>
+
+
+  <!--HOME Page [Label strings ]-->
+  <Resource ID="RES_LBL_EXTERNALLINKS" Value="External Links" Description=""/>
+  <Resource ID="RES_LBL_HOWDOI" Value="How Do I?" Description=""/>
+  <Resource ID="RES_LBL_RELATEDDOCS" Value="Related Documents" Description=""/>
+  <Resource ID="RES_LBL_RELATEDVIDEOS" Value="Related Videos" Description=""/>
+  <Resource ID="RES_LBL_REGISTER" Value="Register" Description=""/>
+  <Resource ID="RES_LBL_CONTACTHELPDESK" Value="Contact Help Desk" Description=""/>
+  <Resource ID="RES_LBL_CHNGPROFILE" Value="Change My Profile" Description=""/>
+  <Resource ID="RES_LBL_CHNGPWDINHOME" Value="Change Password" Description=""/>
+
+  <Resource ID="RES_LBL_LOGIN" Value="Login" Description=""/>
+  <Resource ID="RES_LBL_HELP" Value="Help" Description=""/>
+  <Resource ID="RES_LBL_WELCOME" Value="Welcome" Description=""/>
+ <Resource ID="RES_LBL_ALLRIGHTSRESERVED" Value="2010 All Rights Reserved &#124; Privacy &amp; Security Statement &#124; Best Viewed in 1024X768 Resolution" Description=""/>
+ <Resource ID="RES_LBL_LOGOUT" Value="Log Out" Description=""/>
+
+  <!--Subject Registration Page [Label strings ]-->
+  <Resource ID="RES_LBL_FIRSTNAME" Value="First Name" Description="Prompt to enter the label name"/>
+  <Resource ID="RES_LBL_LASTNAME" Value="Last Name" Description="Prompt to enter the label name"/>
+  <Resource ID="RES_LBL_INITIAL" Value="Initial" Description="Prompt to enter the label name"/>
+  <Resource ID="RES_LBL_HINTFORMAND" Value="Required Fields are marked with" Description=""/>
+  <Resource ID="RES_LBL_SUBJ_REGSTRN" Value="Patient Registration" Description=""/>
+  <Resource ID="RES_LBL_ADDRESS" Value="Address" Description=""/>
+  <Resource ID="RES_LBL_ALTADDRESS" Value="Alternate Address" Description=""/>
+  <Resource ID="RES_LBL_CITY" Value="City" Description=""/>
+  <Resource ID="RES_LBL_STATE" Value="State" Description=""/>
+  <Resource ID="RES_LBL_ZIP" Value="Zip" Description=""/>
+  <Resource ID="RES_LBL_HOMEPHONE" Value="Home-Phone" Description=""/>
+  <Resource ID="RES_LBL_WORKPHONE" Value="Work-Phone" Description=""/>
+  <Resource ID="RES_LBL_MOBILE" Value="Mobile" Description=""/>
+  <Resource ID="RES_LBL_PREFMSGMOBILE" Value="Preferred Message Phone" Description=""/>
+  <Resource ID="RES_LBL_SSN" Value="SSN" Description=""/>
+  <Resource ID="RES_LBL_EMAIL" Value="EMail ID" Description=""/>
+  <Resource ID="RES_LBL_DOB" Value="Date of Birth" Description=""/>
+  <Resource ID="RES_LBL_MARITALSTATUS" Value="Marital Status" Description=""/>
+  <Resource ID="RES_LBL_GENDER" Value="Gender" Description=""/>
+  <Resource ID="RES_LBL_SITE" Value="Site" Description=""/>
+  <Resource ID="RES_BTN_SAVE" Value="Save" Description=""/>
+  <Resource ID="RES_BTN_CANCEL" Value="Cancel" Description=""/>
+  <Resource ID="RES_LBL_PREF_NOOFQUESTIONS" Value="Preferred No. Of Questions display in Visit Form" Description=""/>
+  <Resource ID="RES_MSG_SELECTHYPHEN" Value="--Select--" Description=""/>
+  <Resource ID="RES_MSG_SINGLE" Value="Single" Description=""/>
+  <Resource ID="RES_MSG_MARRIED" Value="Married" Description=""/>
+  <Resource ID="RES_MSG_MALE" Value="Male" Description=""/>
+  <Resource ID="RES_MSG_FEMALE" Value="Female" Description=""/>
+  <Resource ID="RES_VALMSG_ISREQUIRED" Value=" is required" Description=""/>
+  <!--Validation Messages -->
+  <Resource ID="RES_VALMSG_ACCEPTTC" Value="Please accept the Terms and Conditions." Description=""/>
+  <Resource ID="RES_VALMSG_REQ_MOBILENUMBER" Value="Mobile number is Required." Description=""/>
+  <Resource ID="RES_VALMSG_MOBILENUMBER" Value="Mobile number should contain only numbers." Description=""/>
+  <Resource ID="RES_VALMSG_REQ_MAIL" Value="Mail ID is Required." Description=""/>
+  <Resource ID="RES_VALMSG_MAIL" Value="Please enter valid MailID." Description=""/>
+  <Resource ID="RES_VALMSG_REQ_SITE" Value="Site is Required." Description=""/>
+  <Resource ID="RES_VALMSG_REQ_TRIAL" Value="Trial Name is required" Description=""/>
+  <Resource ID="RES_VALMSG_REQ_USERNAME" Value="User Name is required." Description=""/>
+  <Resource ID="RES_ERRMSG_SUBJREG" Value="Registration Failed. Please try again." Description=""/>
+
+  <Resource ID="RES_VALMSG_REQ_LASTNAMEALPHBETS" Value="Last Name should contain only alphabets." Description=""/>
+  <Resource ID="RES_VALMSG_REQ_LASTNAMEREQ" Value="Last Name is required." Description=""/>
+  <Resource ID="RES_VALMSG_REQ_FIRSTNAMEALPHBETS" Value="First Name should contain only alphabets." Description=""/>
+  <Resource ID="RES_VALMSG_REQ_FIRSTNAMEREQ" Value="First Name is required." Description=""/>
+  <Resource ID="RES_VALMSG_INITIALALPHBETS" Value="Initial should contain only alphabets." Description=""/>
+  <Resource ID="RES_VALMSG_CITYALPHBETS" Value="City should contain only alphabets." Description=""/>
+  <Resource ID="RES_VALMSG_STATEALPHBETS" Value="State should contain only alphabets." Description=""/>
+  <Resource ID="RES_VALMSG_ZIP" Value="Zip should contain only alphanumaric and -" Description=""/>
+  <Resource ID="RES_VALMSG_HOMEPHONE" Value="Home Phone should contain only numbers and -" Description=""/>
+  <Resource ID="RES_VALMSG_WORKPHONE" Value="Work phone should contain only alphanumaric and -" Description=""/>
+  <Resource ID="RES_VALMSG_PREFMSGPHONE" Value="Preferred message phone should contain only numbers." Description=""/>
+  <Resource ID="RES_VALMSG_SSN" Value="SSN should contain only numbers." Description=""/>
+  <Resource ID="RES_VALMSG_DATEFORMAT_DDMMMYYYY" Value="Enter date in DD-MMM-YYYY format." Description=""/>
+  <Resource ID="RES_VALMSG_DOBFUTEDATE" Value="Date of birth should not be future date." Description=""/>
+  <Resource ID="RES_VALMSG_NOOFQUESTIONINNUMBER" Value="Preferred No. Of Questions display in Visit Form should contain only numbers." Description=""/>
+
+
+  <!--Registration Confirmation Page-->
+  <Resource ID="RES_MSG_REGISTRATION_CONFIRMATION" Value="You are successfully registered as patient. Epro System will send epro login credentails to your registered mail Id." Description=""/>
+
+  <!--Subject Info VIEW/EDIT Page [Label strings ]-->
+  <Resource ID="RES_LBL_SUBJDETAILS" Value="Patient Details" Description=""/>
+  <Resource ID="RES_LBL_SUBJINFO" Value="Patient Personnel Info" Description=""/>
+  <Resource ID="RES_LNK_EDIT" Value="Edit" Description=""/>
+  <!--Validation Messages -->
+  <Resource ID="RES_ERRMSG_UPDATE" Value="Update failed. Please try again later." Description=""/>
+  <Resource ID="RES_MSG_SUCCESS" Value="Succesfully updated." Description=""/>
+  <Resource ID="RES_VALMSG_DATE" Value="Please enter the date in MM/DD/YY format." Description=""/>
+
+  <!--Login Page [Label strings ]-->
+  <Resource ID="RES_LBL_ACCINFO" Value="Account Information" Description=""/>
+  <Resource ID="RES_LBL_USERNAME" Value="User Name:" Description=""/>
+  <Resource ID="RES_LBL_PWD" Value="Password:" Description=""/>
+  <Resource ID="RES_BTN_LOGIN" Value="Login" Description=""/>
+  <Resource ID="RES_LNK_FORGOTPWD" Value="Forgot Password" Description=""/>
+  <Resource ID="RES_BTN_RESET" Value="Reset" Description=""/>
+  <Resource ID="RES_LBL_RESETINFO" Value="Reset Information" Description=""/>
+  <Resource ID="RES_LNK_REGISTER" Value="Register" Description=""/>
+  <Resource ID="RES_LBL_NOACC" Value="if you do not have an account." Description=""/>
+  <!--Validation Messages -->
+  <Resource ID="RES_VALMSG_TRIALINQUERYSTRING" Value="Please provide the TrialName in the query string" Description=""/>
+  <Resource ID="RES_VALMSG_USERNAME_REQ" Value="User Name is required." Description=""/>
+  <Resource ID="RES_VALMSG_PWD_REQ" Value="Password is required." Description=""/>
+  <Resource ID="RES_MSG_SESSIONEXPIRED" Value="Session is expired. Please login again." Description=""/>
+  <Resource ID="RES_MSG_LOGINAGAIN" Value="Please login again." Description=""/>
+  <Resource ID="RES_ERRMSG_USERANDPWD" Value="Please enter your username and password." Description=""/>
+  <Resource ID="RES_ERRMSG_INVALIDENTRY" Value="Invalid Entry. Note that the username and passwords are case-sensitive." Description=""/>
+  <Resource ID="RES_ERRMSG_SUSPENDORINACTIVEUSER" Value="Suspended/Inactive user tried to login" Description=""/>
+  <Resource ID="RES_ERRMSG_SUSPENDORLOCKEDUSER" Value="User suspended/locked after crossing allowed login attempts. Please contact the Help Desk to unlock the user." Description=""/>
+  <Resource ID="RES_ERRMSG_NODATAFOUND" Value="No data found/Invalid User" Description=""/>
+  <Resource ID="RES_ERRMSG_DELETEDUSER" Value="Deleted user tried to login" Description=""/>
+
+  <!--Change Password Page [Label strings ]-->
+  <Resource ID="RES_LBL_CHNGPWD" Value="Change Password" Description=""/>
+  <Resource ID="RES_LBL_OLDPWD" Value="Old Password:" Description=""/>
+  <Resource ID="RES_LBL_NEWPWD" Value="New Password:" Description=""/>
+  <Resource ID="RES_LBL_CNFRMNEWPWD" Value="Confirm New Password:" Description=""/>
+  <Resource ID="RES_LBL_SECRQUESTIONS" Value="Secret Questions" Description=""/>
+  <Resource ID="RES_LBL_SECRQUESTION1" Value="Secret Question 1?" Description=""/>
+  <Resource ID="RES_LBL_SECRANS1" Value="Secret Answer 1" Description=""/>
+  <Resource ID="RES_LBL_SECRQUESTION2" Value="Secret Question 2?" Description=""/>
+  <Resource ID="RES_LBL_SECRANS2" Value="Secret Answer 2" Description=""/>
+  <Resource ID="RES_LBL_CNHGSECRQUESTION" Value="Change Secret Question" Description=""/>
+  <Resource ID="RES_BTN_UPDATE" Value="Update" Description=""/>
+  <Resource ID="RES_BTN_NEXT" Value="Next" Description=""/>
+  <Resource ID="RES_BTN_PREV" Value="Prev" Description=""/>
+  <Resource ID="RES_BTN_SUBMIT" Value="Submit" Description=""/>
+  <Resource ID="RES_CHK_AGREE" Value="I Agree" Description=""/>
+  <Resource ID="RES_LBL_TERMSCOND" Value="Terms And Conditions" Description=""/>
+
+  <Resource ID="RES_MSG_PWDEXPIRED" Value="Your password has expired. Please change it now." Description=""/>
+  <Resource ID="RES_MSG_SECQUSTIONUPDATED" Value="Updated the secret questions successfully." Description=""/>
+  <Resource ID="RES_MSG_PWDEXPIRYWARNMSG" Value="Your password will expire in # days. Do you want to change it now."  Description=""/>
+  <Resource ID="RES_VALMSG_OLDPWDREQUIRED" Value="Old password is required." Description=""/>
+  <Resource ID="RES_VALMSG_PWDSHLDHAVNUMBER" Value="Password should have atleast one number." Description=""/>
+  <Resource ID="RES_VALMSG_OLDANDNEWPWDSHLDNTSAME" Value="Old password and new password should not be same." Description=""/>
+  <Resource ID="RES_VALMSG_PWDWITHNUMBERS" Value="The new password must contain 6 to 30 alphanumeric characters. Special characters are not allowed, except for a period (.) and an underscore (_)." Description=""/>
+  <Resource ID="RES_VALMSG_NEWPWDREQUIRED" Value="New password is required." Description=""/>
+  <Resource ID="RES_VALMSG_CONFIRMPWDSHLDMATCHWITHNEWPWD" Value="The confirm password does not match with the new password." Description=""/>
+  <Resource ID="RES_VALMSG_CONFIRMPWDREQUIRED" Value="Confirm new password is required." Description=""/>
+  <Resource ID="RES_VALMSG_SECANSWERSREQUIRED" Value="Secret answer is required.This will help in resetting the password in case the password is forgotten." Description=""/>
+
+  <!--Patient Home Page [Label strings ]-->
+  <Resource ID="RES_LBL_NEWMESSAGES" Value="New Messages" Description=""/>
+  <Resource ID="RES_LBL_NONEWMESSAGES" Value="No New Messages" Description=""/>
+ <Resource ID="RES_LBL_UPCOMINGVISITS" Value="Upcoming Visits" Description=""/>
+  <Resource ID="RES_LBL_CURRENTSCHEDULEDVISITS" Value="You are currently scheduled for the following visits..." Description=""/>
+  <Resource ID="RES_ERRMSG_VISITINFONOTAVAILABLE" Value="Visit Information is not Available." Description=""/>
+
+  <!--ContactUS Page [Label strings ]-->
+  <Resource ID="RES_LBL_HELPDESK" Value="Help Desk" Description=""/>
+  <Resource ID="RES_LBL_EMIALADD" Value="E-mail address" Description=""/>
+  <Resource ID="RES_LBL_ENTRNAME" Value="Enter your Name" Description=""/>
+  <Resource ID="RES_LBL_ENTRMSG" Value="Enter your Message" Description=""/>
+  <Resource ID="RES_LBL_MSGSUBJ" Value="Message Subject" Description=""/>
+  <Resource ID="RES_CHK_COPYMAIL" Value="E-mail a copy of this message to your own address" Description=""/>
+  <Resource ID="RES_BTN_SEND" Value="Send" Description=""/>
+  <Resource ID="RES_LBL_CNHGPWDCONFRMMSG" Value="Your password has been changed successfully." Description=""/>
+
+  <!--ContactUS Page [Error strings ]-->
+  <Resource ID="RES_MSG_ADMINNOTFOUND" Value="Trial Administrator not found in the trial to send your message." Description=""/>
+  <Resource ID="RES_MSG_MSGSENTTOHELPDESK" Value="Message sent to Acceliant-EPRO help desk." Description=""/>
+  <Resource ID="RES_MSG_MSGSENTTOADMINUSER" Value="Message sent to Acceliant admin user." Description=""/>
+  <Resource ID="RES_ERRMSG_MSGSENTFAILED" Value="Message sent failed. Please try again." Description=""/>
+
+  <Resource ID="RES_VALMSG_NAMEREQ" Value="Name is required." Description=""/>
+  <Resource ID="RES_VALMSG_CONTACTNAMEINALPHABETS" Value="Contact name should contain only alphabets." Description=""/>
+  <Resource ID="RES_VALMSG_SUBJECTREQ" Value="Subject is required." Description=""/>
+  <Resource ID="RES_VALMSG_MESSAGEREQ" Value="Enter the message." Description=""/>
+  <!--DataFormManager Page [Label Strings ]-->
+  <Resource ID="RES_LBL_STATUS" Value="Status" Description=""/>
+  <Resource ID="RES_LBL_HEADERVISITS" Value="Visits" Description=""/>
+  <Resource ID="RES_LBL_CURRENTANDCOMPLETEVISITS" Value="Patient Current and Completed Visits" Description=""/>
+  <!--DataFormManager Page [Validation Messagess ]-->
+  <Resource ID="RES_ERRMSG_VISITNOTEXIST" Value="Visits does not exist for ePro user." Description=""/>
+  <Resource ID="RES_ERRMSG_VISITINFO" Value="Unable to retrive the epro visits." Description=""/>
+
+  <!--DataFormEditor Page [Label Strings ]-->
+  <Resource ID="RES_LBL_STATUS" Value="Status" Description=""/>
+  <Resource ID="RES_LBL_DATAFORMSTATUS" Value="Completed" Description=""/>
+
+  <!--DataFormEditor Page [Validation Messagess ]-->
+  <Resource ID="RES_MSG_SAVESUCCESS" Value="Succesfully saved the section." Description=""/>
+  <Resource ID="RES_ERRMSG_SAVEFAILURE" Value="Unable to save the section. Please try again." Description=""/>
+  <Resource ID="RES_VALMSG_FORMFLOWNOTREACHEDMSG" Value="The section is not reached to Form Flow. You can not submit the section. You can only save the section." Description=""/>
+
+
+  <!--Subject Messages Page [Label strings ]-->
+  <Resource ID="RES_LBL_MESSAGES" Value="Messages" Description="Prompt to enter the label name"/>
+  <Resource ID="RES_LBL_SUBJECT" Value="Subject" Description="Prompt to enter the label name"/>
+  <Resource ID="RES_LBL_RECEIVEDON" Value="Received On(GMT)" Description="Prompt to enter the label name"/>
+  <Resource ID="RES_LBL_TO" Value="To" Description="Prompt to enter the label name"/>
+  <Resource ID="RES_LBL_CC" Value="Cc" Description="Prompt to enter the label name"/>
+  <Resource ID="RES_LBL_INBOX" Value="Inbox" Description="Prompt to enter the label name"/>
+  <Resource ID="RES_LBL_FROM" Value="From" Description="Prompt to enter the label name"/>
+
+  <!--Subject Messages Page [Error Messages] -->
+  <Resource ID="RES_ERRMSG_MESSAGE" Value="Messages are not Available." Description=""/>
+
+  <!--Reports Page [Label strings ]-->
+  <Resource ID="RES_LBL_REPORTS" Value="Reports" Description=""/>
+  <Resource ID="RES_ERRMSG_REPORTNOTFOUND" Value="Report not found." Description=""/>
+
+  <Resource ID="RES_REPHEADER_SUBJSUMMERYREPORT" Value="Patient Summery Report" Description=""/>
+  <Resource ID="RES_REP_SUBJSTATUSACTIVE" Value="Active" Description=""/>
+  <Resource ID="RES_REP_COMPLETE" Value="Complete" Description=""/>
+  <Resource ID="RES_REP_INCOMPLETE" Value="Incomplete" Description=""/>
+  <Resource ID="RES_REP_NAME" Value="Patient Summary Report" Description=""/>
+  <!--EproFormMetaDataControl page [Error Messages ]-->
+  <Resource ID="RES_VALMSG_INVALIDINTEGERRANGE" Value="Invalid range for input field" Description=""/>
+  <Resource ID="RES_VALMSG_ENTERINTEGER" Value="Enter value as an Integer" Description=""/>
+  <Resource ID="RES_VALMSG_DONTENTERSYSTEMKEYWORD" Value="Can not enter system key word as value." Description=""/>
+  <Resource ID="RES_VALMSG_DOTWITHCHAR" Value="Dot should accompany atleast one character." Description=""/>
+  <Resource ID="RES_VALMSG_UNDERSCOREWITHCHAR" Value="Underscore should accompany atleast one character." Description=""/>
+  <Resource ID="RES_VALMSG_SPECIALCHARSNOTALLOWED" Value="Special Characters Are Not Allowed." Description=""/>
+  <Resource ID="RES_VALMSG_INVALIDFLOAT" Value="Invalid Float." Description=""/>
+  <Resource ID="RES_VALMSG_DECIAMLFORMAT" Value="More than four deciamal places are not allowed." Description=""/>
+  <Resource ID="RES_VALMSG_TIMEFORMAT" Value="Please enter time in proper format." Description=""/>
+  <Resource ID="RES_VALMSG_INVALIDTIME" Value="Please enter time in proper format." Description=""/>
+  <Resource ID="RES_VALMSG_INVALIDDATE" Value="Invalid Date." Description=""/>
+  
+  
+  
+  
+  <!--Added Latest-->
+  <Resource ID="RES_VALMSG_LOGOUTCONFIRMMSG" Value="Logging out of application all the unsaved data will be lost. Do you want to continue?" Description=""/>
+  <Resource ID="RES_VALMSG_FAILUREMSG" Value="Please enter user name." Description=""/>
+  <Resource ID="RES_ERRMSG_LOGINUSERFAILURE" Value="Admin user can not login from Handheld." Description=""/>
+  <Resource ID="RES_LBL_CURRENTVISITS" Value="Current Visits :" Description=""/>
+  <Resource ID="RES_LBL_EPROHOME" Value="Imagine having a way for patients with chronic pain to quickly explain the complex impact pain is having on their life. Better assessments should lead to better treatment decisions and ultimately to better pain relief. Patients participating in EPRO complete self-assessments online before office visits and their clinicians are provided with Patient Profile Reports that document multiple pain characteristics and the interference pain has on physical function, emotional function, and quality of life. These reports help guide treatment decisions and help to determine which treatments work the best." Description=""/>
+  <Resource ID="RES_LBL_EPROVALUE" Value="Multiple characteristics of pain described. Complex chronic pain assessments in less time. Better patient and clinician communication. Assessments of pain's full impact on daily life. Track treatments and effectiveness over time. Measurement based pain management. Better pain relief and better overall patient care." Description=""></Resource>
+  <Resource ID="RES_LBL_EPROHEADING" Value="Welcome to EPRO" Description=""/>
+  <Resource ID="RES_LBL_EPROOURVALUE" Value="Our Value To You" Description=""/>
+
+  <!--External Links Page [Label strings ] -->
+  <Resource ID="RES_LBL_MANAGELINKS" Value="Manage Links" Description=""/>
+  <Resource ID="RES_LBL_LINKNAME" Value="Link Name" Description=""/>
+  <Resource ID="RES_LBL_URL" Value="URL" Description=""/>
+  <Resource ID="RES_BTN_ADD" Value="Add" Description=""/>
+  <Resource ID="RES_LBL_ADDLINK" Value="Add Link" Description=""/>
+  <Resource ID="RES_LBL_EDITLINK" Value="Edit Link" Description=""/>
+  <!--External Links Page [Validation messages strings ] -->
+  <Resource ID="RES_MSG_NOLINKS" Value="There is no link added/configured for the trial" Description=""/>
+  <Resource ID="RES_MSG_UPDATELINK" Value="Successfully updated the link" Description=""/>
+  <Resource ID="RES_ERRMSG_UPDATELINK" Value="Unable to updated the link. Please try again later" Description=""/>
+  <Resource ID="RES_MSG_ADDLINK" Value="Successfully added the link" Description=""/>
+  <Resource ID="RES_ERRMSG_ADDLINK" Value="Unable to add the link. Please try again later" Description=""/>
+  <Resource ID="RES_MSG_LINKEXIST" Value="Link Already Exists" Description=""/>
+  <Resource ID="RES_MSG_DELETELINK" Value="Successfully deleted the link" Description=""/>
+  <Resource ID="RES_ERRMSG_DELETELINK" Value="Unable to delete the link. Please try again later" Description=""/>
+  <Resource ID="RES_MSG_ACTIVATELINK" Value="Successfully activated the link" Description=""/>
+  <Resource ID="RES_ERRMSG_ACTIVATELINK" Value="Unable to activated the link. Please try again later" Description=""/>
+  <Resource ID="RES_VALMSG_LINKNAMEREQ" Value="Link Name is required." Description=""/>
+  <Resource ID="RES_VALMSG_URLREQ" Value="URL is required." Description=""/>
+<Resource ID="RES_HEDR_LINKNAME" Value="Link Name" Description=""/>
+<Resource ID="RES_HEDR_URL" Value="URL" Description=""/>
+<Resource ID="RES_HEDR_LANGUAGE" Value="Language" Description=""/>
+<Resource ID="RES_HEDR_ISACTIVE" Value="Is Active" Description=""/>
+<Resource ID="RES_HEDR_DELETEACTIVATE" Value="Delete/Activate" Description=""/>
+<Resource ID="RES_HEDR_DELETE" Value="Delete" Description=""/>
+<Resource ID="RES_HEDR_ACTIVATE" Value="Activate" Description=""/>
+ <Resource ID="RES_MSG_NOTOPENED" Value="Not Opened" Description=""  />
+</AcceliantEproResource>
+

@@ -1,0 +1,214 @@
+﻿<%@ Master Language="C#" MasterPageFile="~/MasterFiles/Main.Master" AutoEventWireup="true" CodeBehind="Spider.master.cs" Inherits="Acceliant.Spider.SpiderMaster" %>
+
+<%@ Register Src="~/UserControls/HeaderControl.ascx" TagName="HeaderControl" TagPrefix="uc1" %>
+<asp:Content ID="SpiderContent" ContentPlaceHolderID="cphMain" runat="server">
+    <script type="text/javascript" language="javascript">
+        function fOnDragStart() {
+            obj = window.event.srcElement;
+
+            alert(window.event.srcElement.selectedNodeIndex);
+            if (obj.Type == "Leaf") {
+                if (!window.event.dataTransfer) {
+                    alert("<%=strDragDrop%>")
+				    return
+				}
+                window.event.dataTransfer.setData("Text", obj.NodeData);
+                window.event.dataTransfer.clearData("HTML");
+                window.event.dataTransfer.clearData("Image");
+            }
+        }
+        function fncheck(obj) {
+            alert(obj);
+        }
+        //Audlin for Audit Trail
+        function OpenWindow(strURL) {
+            strURL = "Spider_AuditTrail.aspx?HidTrialName=" + strURL;
+            window.open(strURL, '', 'height=500', 'width=650', 'scrollbar', 'resizable=no');
+            return;
+        }
+        function fnSetSession(oLnkObject) {
+            //alert(oLnkObject.innerText);
+            sendData(oLnkObject.innerText);
+        }
+        function sendData(data) {
+            var xmlhttp = new ActiveXObject("Microsoft.XMLHTTP");
+            xmlhttp.Open("POST", "setSession.aspx", false);
+            xmlhttp.Send("<data action='add'>" + data + "</data>");
+            //alert(xmlhttp.responseText);
+            window.location.href = "querybuilder.aspx?HidTrialName=<%=Request.QueryString["HidTrialName"]%>";
+		    //document.location.href = "main_frame.aspx";
+        }
+    </script>
+    <script language="javascript" type="text/javascript">
+        function Showhidetree() {
+            var spanTree = document.getElementById("spanTree");
+            var imbArrow = document.getElementById("imbArrow");
+
+            if (spanTree.style.display == "block") {
+                spanTree.style.display = "none";
+                imbArrow.src = "../images/arrowshow.png";
+            }
+            else {
+                spanTree.style.display = "block";
+                imbArrow.src = "../images/arrowhide.png";
+            }
+        }
+    </script>
+    <table width="100%" border="0" cellpadding="0" cellspacing="0" class="BackGroundColor">
+        <tr style="height: 510px;">
+             <td valign="top" class="<%=Convert.ToString(Session["ALLOWSCROLL"])%>">
+                <table width="100%" border="0" cellpadding="1" cellspacing="0" class="crfTreeBackGroundColor" id="tblCRFMaster">
+                    <tr>
+                        <td class="dyn-color" colspan="3">
+                            <table cellpadding="0" cellspacing="0" border="0" width="100%">
+                                <tr>
+                                    <td align="left">
+                                        <table style="margin-top: 0px;" cellpadding="0" cellspacing="0" border="0">
+                                            <tr>
+                                                <td align="left">
+                                                    <table width="20%" cellpadding="0" cellspacing="0" border="0">
+                                                        <tr>
+                                                            <td style="width: 2%">&nbsp;</td>
+                                                            <td align="left" class="<%=strBackFillExecuteQuery%>">
+                                                                <table width="100%" cellpadding="2" cellspacing="0" border="0">
+                                                                    <tr>
+                                                                        <td style="width: 5px"></td>
+                                                                        <td valign="middle">
+                                                                            <asp:Image ID="imgExecuteQuery" runat="server" ImageAlign="AbsMiddle" ImageUrl="../images/ExecuteQuery.png" />
+                                                                        </td>
+                                                                        <td align="left" class="tdnowrap" valign="middle">
+                                                                            <asp:LinkButton ID="lkbExecuteQuery" SkinID="SubHeader" runat="server" Wrap="False" OnClick="lkbExecuteQuery_Click"></asp:LinkButton>
+                                                                        </td>
+                                                                        <td style="width: 5px"></td>
+                                                                    </tr>
+                                                                </table>
+                                                            </td>
+                                                            <td valign="middle">
+                                                                <table width="100%" cellpadding="2" cellspacing="0" border="0">
+                                                                    <tr>
+                                                                        <td>&nbsp;&nbsp;&nbsp;&nbsp;</td>
+                                                                    </tr>
+                                                                </table>
+                                                            </td>
+                                                            <%if (strAuditTrialPermission == "1")
+                                                            {%>
+                                                            <td align="left" class="<%=strBackFillAuditTrial%>">
+                                                                <table width="100%" cellpadding="2" cellspacing="0" border="0">
+                                                                    <tr>
+                                                                        <td style="width: 5px"></td>
+                                                                        <td valign="middle">
+                                                                            <asp:Image ID="imgAuditTrial" runat="server" ImageAlign="AbsMiddle" ImageUrl="../images/AuditTrial.png" />
+                                                                        </td>
+                                                                        <td align="left" class="tdnowrap" valign="middle">
+                                                                            <asp:LinkButton ID="lkbAuditTrial" SkinID="SubHeader" runat="server" Wrap="False" OnClick="lkbAuditTrial_Click"></asp:LinkButton>
+                                                                        </td>
+                                                                        <td style="width: 5px"></td>
+                                                                    </tr>
+                                                                </table>
+                                                            </td>
+                                                            <%}%>
+                                                    </table>
+                                                </td>
+
+                                            </tr>
+                                        </table>
+                                    </td>
+                                    <td align="right" style="width: 13%">
+                                        <uc1:HeaderControl ID="HeaderControl1" runat="server" />
+                                    </td>
+                                </tr>
+                            </table>
+
+                        </td>
+                    </tr>
+                    <tr>
+                        <td style="background-image: url(../Images/spacer.png); background-repeat: repeat" colspan="3"></td>
+                    </tr>
+                    <tr>
+                        <td class="dyn-color" style="width: 1%;" valign="middle">
+                            <a href="javascript:void(0);" onclick="Showhidetree()">
+                                <img id="imbArrow" src="../images/arrowshow.png" alt="Show" border="0" />
+                            </a>
+                        </td>
+                        <td valign="top" class="crftdborder">
+                            <span style="display: none" id="spanTree">
+                                <table width="100%" cellpadding="2" cellspacing="0" border="0">
+                                    <tr>
+                                        <td>
+                                            <div id="divTree">
+                                                <table width="100%" cellpadding="0" cellspacing="0" class="TableBorder">
+                                                    <tr>
+                                                        <td class="crftdborder" align="left">
+                                                            <!--Place your Left Hand menu content here -->
+                                                            <table width="100%" cellpadding="1" cellspacing="0" border="0" style="height: 507px; background-color: #FFFFFF">
+                                                                <tr style="height: 1px;" class="crfTDLineStyle">
+                                                                    <td colspan="3"></td>
+                                                                </tr>
+                                                                <tr>
+                                                                    <td colspan="3">
+                                                                        <table width="100%" cellpadding="1" cellspacing="0" border="0">
+                                                                            <tr>
+                                                                                <td>
+                                                                                    <div style="overflow: auto; height: 620px;" width="75px;">
+                                                                                        <table width="100%" cellpadding="1" cellspacing="0" border="0">
+                                                                                            <tr>
+                                                                                                <td></td>
+                                                                                            </tr>
+                                                                                            <asp:Repeater ID="tvControl" runat="server">
+                                                                                                <ItemTemplate>
+                                                                                                    <tr>
+                                                                                                        <td>
+                                                                                                            <asp:LinkButton ID="lkbTable" runat="server" SkinID="LinkButton" Text='<%#DataBinder.Eval(Container, "DataItem.Name")%>'
+                                                                                                                OnClick="lkbTable_Click"></asp:LinkButton>
+                                                                                                        </td>
+                                                                                                    </tr>
+                                                                                                </ItemTemplate>
+                                                                                            </asp:Repeater>
+                                                                                        </table>
+                                                                                    </div>
+                                                                                </td>
+                                                                            </tr>
+                                                                        </table>
+                                                                    </td>
+                                                                </tr>
+                                                            </table>
+                                                        </td>
+                                                    </tr>
+                                                </table>
+                                            </div>
+                                        </td>
+                                    </tr>
+                                </table>
+                            </span>
+                        </td>
+
+                        <td valign="top" style="width: 100%">
+                            <table width="100%" cellpadding="0" cellspacing="0" border="0">
+                                <tr>
+                                    <td style="width: 1%"></td>
+                                    <td valign="top">
+                                        <!-- Place your right hand content here. Change the content only -->
+                                        <asp:ContentPlaceHolder ID="cphSpider" runat="server">
+                                        </asp:ContentPlaceHolder>
+                                    </td>
+                                </tr>
+                            </table>
+                        </td>
+                    </tr>
+                </table>
+            </td>
+        </tr>
+          <%if (Convert.ToString(Session["ALLOWSCROLL"]) == "scroll")
+                      {
+                    %>
+                    <tr style="height: 50px">
+                        <td>&nbsp;
+                        </td>
+                    </tr>
+                    <%} %>
+    </table>
+
+
+    <asp:HiddenField ID="hinhDisplayFlag" runat="server" />
+    <asp:HiddenField ID="hinhCurrMenu" runat="server" />
+</asp:Content>

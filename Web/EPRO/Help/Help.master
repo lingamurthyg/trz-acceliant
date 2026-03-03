@@ -1,0 +1,62 @@
+﻿<%@ Master Language="C#" AutoEventWireup="true" Inherits="Acceliant.EPRO.Help.Help_Help" Codebehind="Help.master.cs" %>
+<%@ Register src="../EproSiteFooter.ascx" tagname="EproFooter" tagprefix="UC" %>
+<!DOCTYPE html PUBLIC "-//W3C//DTD XHTML 1.0 Transitional//EN" "http://www.w3.org/TR/xhtml1/DTD/xhtml1-transitional.dtd">
+
+<html xmlns="http://www.w3.org/1999/xhtml">
+<head id="Head1" runat="server">
+    <title></title>
+    <link href="~/Styles/Site.css" rel="Stylesheet" type="text/css" />
+    <asp:ContentPlaceHolder id="HeadContent" runat="server">
+    </asp:ContentPlaceHolder>
+</head>
+<body>
+    <form id="form1" runat="server">
+     <div class="page" style="width:100%; height:100%">
+        <div class="header">
+         <div class="title" style="width:100%">
+             <table width="100%" align="center">
+                 <tr>
+                     <td style="width: 25%">
+                         <asp:Image ID="imgTrianzLogo" ImageAlign="Middle" ImageUrl="~/Images/trianz-logo.png"
+                             runat="server" />
+                     </td>
+                     
+                     <td class="EPROHeaderMiddle" style="width: 50%; font-size:medium" align="center" >
+                         electronic Patient Reported Outcome
+                     </td>
+                     <td style="width: 25%" align="right">
+                         <asp:Image ID="imgAcceliantLogo" ImageAlign="Middle" ImageUrl="~/Images/acceliant-logo.png"
+                             runat="server" />&nbsp;&nbsp;
+                     </td>
+                 </tr>
+                 <%--<tr>
+                    <td colspan="3">
+                        <hr />
+                    </td>
+                 </tr>--%>
+             </table>
+                          
+          </div>
+
+           <div class="clear hideSkiplink">
+              
+            </div>
+
+                      
+           <div>
+            <asp:ContentPlaceHolder ID="MainContent" runat="server" >
+            </asp:ContentPlaceHolder>
+            </div>
+        </div>
+        
+       
+
+    <div >
+    <%--<uc1:EproSiteFooter ID="EproSiteFooter1" runat="server" />--%>
+      <uc:eprofooter ID="ucfooter" runat="server" />
+    </div>
+
+    </div>
+    </form>
+</body>
+</html>

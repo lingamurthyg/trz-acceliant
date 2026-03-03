@@ -1,0 +1,33 @@
+<?xml version="1.0" encoding="utf-8"?>
+<ReferenceGroup xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:xsd="http://www.w3.org/2001/XMLSchema" ID="ec190e6a-0cdd-4daf-bdea-410d46af08fb" xmlns="urn:schemas-microsoft-com:xml-wcfservicemap">
+  <ClientOptions>
+    <GenerateAsynchronousMethods>false</GenerateAsynchronousMethods>
+    <EnableDataBinding>true</EnableDataBinding>
+    <ExcludedTypes />
+    <ImportXmlTypes>false</ImportXmlTypes>
+    <GenerateInternalTypes>false</GenerateInternalTypes>
+    <GenerateMessageContracts>false</GenerateMessageContracts>
+    <NamespaceMappings />
+    <CollectionMappings />
+    <GenerateSerializableTypes>true</GenerateSerializableTypes>
+    <Serializer>Auto</Serializer>
+    <UseSerializerForFaults>true</UseSerializerForFaults>
+    <ReferenceAllAssemblies>true</ReferenceAllAssemblies>
+    <ReferencedAssemblies />
+    <ReferencedDataContractTypes />
+    <ServiceContractMappings />
+  </ClientOptions>
+  <MetadataSources>
+    <MetadataSource Address="http://172.16.63.15/TestService/CodingServiceImp.svc" Protocol="http" SourceId="1" />
+  </MetadataSources>
+  <Metadata>
+    <MetadataFile FileName="CodingServiceImp.disco" MetadataType="Disco" ID="147e0e30-6d61-4441-9573-8e54e6f3ae39" SourceId="1" SourceUrl="http://172.16.63.15/TestService/CodingServiceImp.svc?disco" />
+    <MetadataFile FileName="CodingServiceImp.xsd" MetadataType="Schema" ID="2dea9305-57dc-4015-a122-deca49395d59" SourceId="1" SourceUrl="http://172.16.63.15/TestService/CodingServiceImp.svc?xsd=xsd1" />
+    <MetadataFile FileName="CodingServiceImp1.xsd" MetadataType="Schema" ID="4eefe64a-9315-49b4-839f-35486ae88442" SourceId="1" SourceUrl="http://172.16.63.15/TestService/CodingServiceImp.svc?xsd=xsd0" />
+    <MetadataFile FileName="CodingServiceImp.wsdl" MetadataType="Wsdl" ID="1740fa2d-3360-4963-aa69-7e2164638046" SourceId="1" SourceUrl="http://172.16.63.15/TestService/CodingServiceImp.svc?wsdl" />
+  </Metadata>
+  <Extensions>
+    <ExtensionFile FileName="configuration91.svcinfo" Name="configuration91.svcinfo" />
+    <ExtensionFile FileName="configuration.svcinfo" Name="configuration.svcinfo" />
+  </Extensions>
+</ReferenceGroup>

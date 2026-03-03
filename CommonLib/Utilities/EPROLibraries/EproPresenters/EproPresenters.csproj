@@ -1,0 +1,109 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<Project ToolsVersion="4.0" DefaultTargets="Build" xmlns="http://schemas.microsoft.com/developer/msbuild/2003">
+  <PropertyGroup>
+    <Configuration Condition=" '$(Configuration)' == '' ">Debug</Configuration>
+    <Platform Condition=" '$(Platform)' == '' ">AnyCPU</Platform>
+    <ProductVersion>8.0.30703</ProductVersion>
+    <SchemaVersion>2.0</SchemaVersion>
+    <ProjectGuid>{CC75EA31-52DA-46E7-B8D6-442335C8B6D0}</ProjectGuid>
+    <OutputType>Library</OutputType>
+    <AppDesignerFolder>Properties</AppDesignerFolder>
+    <RootNamespace>EproPresenters</RootNamespace>
+    <AssemblyName>EproPresenters</AssemblyName>
+    <TargetFrameworkVersion>v4.0</TargetFrameworkVersion>
+    <FileAlignment>512</FileAlignment>
+    <SccProjectName>SAK</SccProjectName>
+    <SccLocalPath>SAK</SccLocalPath>
+    <SccAuxPath>SAK</SccAuxPath>
+    <SccProvider>SAK</SccProvider>
+  </PropertyGroup>
+  <PropertyGroup Condition=" '$(Configuration)|$(Platform)' == 'Debug|AnyCPU' ">
+    <DebugSymbols>true</DebugSymbols>
+    <DebugType>full</DebugType>
+    <Optimize>false</Optimize>
+    <OutputPath>bin\Debug\</OutputPath>
+    <DefineConstants>DEBUG;TRACE</DefineConstants>
+    <ErrorReport>prompt</ErrorReport>
+    <WarningLevel>4</WarningLevel>
+  </PropertyGroup>
+  <PropertyGroup Condition=" '$(Configuration)|$(Platform)' == 'Release|AnyCPU' ">
+    <DebugType>pdbonly</DebugType>
+    <Optimize>true</Optimize>
+    <OutputPath>bin\Release\</OutputPath>
+    <DefineConstants>TRACE</DefineConstants>
+    <ErrorReport>prompt</ErrorReport>
+    <WarningLevel>4</WarningLevel>
+  </PropertyGroup>
+  <ItemGroup>
+    <Reference Include="System" />
+    <Reference Include="System.Core" />
+    <Reference Include="System.Xml.Linq" />
+    <Reference Include="System.Data.DataSetExtensions" />
+    <Reference Include="Microsoft.CSharp" />
+    <Reference Include="System.Data" />
+    <Reference Include="System.Xml" />
+  </ItemGroup>
+  <ItemGroup>
+    <Compile Include="IMasterPageView.cs" />
+    <Compile Include="IPatientView.cs" />
+    <Compile Include="MasterPagePresenter.cs" />
+    <Compile Include="PatientPreseter.cs" />
+    <Compile Include="Properties\AssemblyInfo.cs" />
+  </ItemGroup>
+  <ItemGroup>
+    <ProjectReference Include="..\AcceliantDomainEproEntities\AcceliantDomainEproEntities.csproj">
+      <Project>{52FF94EC-24E8-43EE-A946-D67462A6952D}</Project>
+      <Name>AcceliantDomainEproEntities %28CommonLibraries\EPROLibraries\AcceliantDomainEproEntities\AcceliantDomainEproEntities%29</Name>
+    </ProjectReference>
+    <ProjectReference Include="..\AcceliantEproContracts\AcceliantEproContracts.csproj">
+      <Project>{2C71E10A-6D82-4384-8E7A-A91779FE2311}</Project>
+      <Name>AcceliantEproContracts %28CommonLibraries\EPROLibraries\AcceliantEproContracts\AcceliantEproContracts%29</Name>
+    </ProjectReference>
+    <ProjectReference Include="..\AcceliantInfrastructureCrossCuttingCore\AcceliantInfrastructureCrossCuttingCore.csproj">
+      <Project>{E3A98E7A-58C3-408F-B18B-68F2E212C297}</Project>
+      <Name>AcceliantInfrastructureCrossCuttingCore %28CommonLibraries\EPROLibraries\AcceliantInfrastructureCrossCuttingCore\AcceliantInfrastructureCrossCuttingCore%29</Name>
+    </ProjectReference>
+    <ProjectReference Include="..\EproGateways\EproGateways.csproj">
+      <Project>{970F9D55-D7E8-4A3A-BE4B-29E7EEE9321C}</Project>
+      <Name>EproGateways %28CommonLibraries\EPROLibraries\EproGateways\EproGateways%29</Name>
+    </ProjectReference>
+  </ItemGroup>
+  <ItemGroup>
+    <Content Include="bin\Release\Acceliant.infrastructure.data.epro.dll" />
+    <Content Include="bin\Release\Acceliant.infrastructure.data.epro.pdb" />
+    <Content Include="bin\Release\AcceliantDataHandler.dll" />
+    <Content Include="bin\Release\AcceliantDataHandler.pdb" />
+    <Content Include="bin\Release\AcceliantExceptionHandler.dll" />
+    <Content Include="bin\Release\AcceliantExceptionHandler.pdb" />
+    <Content Include="bin\Release\AcceliantLogHandler.dll" />
+    <Content Include="bin\Release\AcceliantLogHandler.pdb" />
+    <Content Include="bin\Release\EproGateways.dll" />
+    <Content Include="bin\Release\EproGateways.pdb" />
+    <Content Include="bin\Release\EproPresenters.dll" />
+    <Content Include="bin\Release\EproPresenters.pdb" />
+    <Content Include="bin\Release\Microsoft.Practices.EnterpriseLibrary.Caching.dll" />
+    <Content Include="bin\Release\Microsoft.Practices.EnterpriseLibrary.Common.dll" />
+    <Content Include="bin\Release\Microsoft.Practices.ServiceLocation.dll" />
+    <Content Include="bin\Release\Microsoft.Practices.Unity.dll" />
+    <Content Include="bin\Release\Microsoft.Practices.Unity.Interception.dll" />
+    <Content Include="bin\Release\Trianz.Acceliant.Domain.Epro.dll" />
+    <Content Include="bin\Release\Trianz.Acceliant.Domain.Epro.Entities.dll" />
+    <Content Include="bin\Release\Trianz.Acceliant.Domain.Epro.Entities.pdb" />
+    <Content Include="bin\Release\Trianz.Acceliant.Domain.Epro.pdb" />
+    <Content Include="bin\Release\Trianz.Acceliant.Epro.Contracts.dll" />
+    <Content Include="bin\Release\Trianz.Acceliant.Epro.Contracts.pdb" />
+    <Content Include="bin\Release\Trianz.Acceliant.Infrastructure.CrossCutting.Core.dll" />
+    <Content Include="bin\Release\Trianz.Acceliant.Infrastructure.CrossCutting.Core.pdb" />
+  </ItemGroup>
+  <ItemGroup>
+    <Folder Include="bin\Debug\" />
+  </ItemGroup>
+  <Import Project="$(MSBuildToolsPath)\Microsoft.CSharp.targets" />
+  <!-- To modify your build process, add your task inside one of the targets below and uncomment it. 
+       Other similar extension points exist, see Microsoft.Common.targets.
+  <Target Name="BeforeBuild">
+  </Target>
+  <Target Name="AfterBuild">
+  </Target>
+  -->
+</Project>

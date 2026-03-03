@@ -1,0 +1,308 @@
+﻿<%@ Master Language="C#" MasterPageFile="~/MasterFiles/Main.Master" AutoEventWireup="true" CodeBehind="TeamSite.master.cs" Inherits="Acceliant.Mail.TeamSiteMaster" %>
+
+<%@ Register Src="~/UserControls/HeaderControl.ascx" TagName="HeaderControl" TagPrefix="uc1" %>
+<asp:Content ID="AdminContent" ContentPlaceHolderID="cphMain" runat="server">
+    <script type="text/javascript" language="javascript">
+
+    </script>
+    <table width="100%" border="0" cellpadding="0" cellspacing="0" class="BackGroundColor">
+        <tr>
+            <td class="<%=Convert.ToString(Session["ALLOWSCROLL"])%> dyn-color">
+                <table cellpadding="0" cellspacing="0" border="0" width="100%">
+                    <tr>
+                        <td align="left">
+                            <table style="margin-top: 0px;" cellpadding="0" cellspacing="0" border="0">
+                                <tr>
+                                    <td align="left" class="tdnowrap" valign="middle">
+                                        <table cellpadding="0" cellspacing="0" border="0">
+                                            <tr>
+                                                <td style="width: 1%">&nbsp;
+                                                </td>
+                                                <td align="left" class="<%=strBackFillMail%>">
+                                                    <table width="100%" cellpadding="2" cellspacing="0" border="0">
+                                                        <tr>
+                                                            <td style="width: 3px"></td>
+                                                            <td valign="middle">
+                                                                <asp:Image ID="imgMail" runat="server" ImageAlign="AbsMiddle" ImageUrl="../images/mail_forward.png" />
+                                                            </td>
+                                                            <td align="left" class="tdnowrap" valign="middle">
+                                                                <asp:HyperLink ID="lnkMail" runat="server" NavigateUrl="~/Mail/Folderdetails.aspx?PageSelected=Mail&fromFolderID=1"
+                                                                    SkinID="SubMenu"></asp:HyperLink>
+                                                            </td>
+                                                            <td style="width: 3px"></td>
+                                                        </tr>
+                                                    </table>
+
+                                                </td>
+                                                <td valign="middle">
+                                                    <table width="100%" cellpadding="2" cellspacing="0" border="0">
+                                                        <tr>
+                                                            <td>&nbsp;&nbsp;&nbsp;&nbsp;</td>
+                                                        </tr>
+                                                    </table>
+                                                </td>
+                                                <td align="left" class="<%=strBackFillCalendar%>">
+                                                    <table width="100%" cellpadding="2" cellspacing="0" border="0">
+                                                        <tr>
+                                                            <td style="width: 3px"></td>
+                                                            <td valign="middle">
+                                                                <asp:Image ID="imgCalendar" runat="server" ImageAlign="AbsMiddle" ImageUrl="../images/calendar.png" />
+                                                            </td>
+                                                            <td align="left" class="tdnowrap" valign="middle">
+                                                                <asp:HyperLink ID="lnkCalendar" runat="server" NavigateUrl="~/Calendar/DayEvents.aspx?PageSelected=Calendar&CalMenuItem=Day"
+                                                                    SkinID="SubMenu"></asp:HyperLink>
+                                                            </td>
+                                                            <td style="width: 3px"></td>
+                                                        </tr>
+                                                    </table>
+                                                </td>
+                                                <td valign="middle">
+                                                    <table width="100%" cellpadding="2" cellspacing="0" border="0">
+                                                        <tr>
+                                                            <td>&nbsp;&nbsp;&nbsp;&nbsp;</td>
+                                                        </tr>
+                                                    </table>
+                                                </td>
+                                                <td align="left" class="<%=strBackFillTasks%>">
+                                                    <table width="100%" cellpadding="2" cellspacing="0" border="0">
+                                                        <tr>
+                                                            <td style="width: 3px"></td>
+                                                            <td valign="middle">
+                                                                <asp:Image ID="imgTasks" runat="server" ImageAlign="AbsMiddle" ImageUrl="../images/tasks.png" />
+                                                            </td>
+                                                            <td align="left" class="tdnowrap" valign="middle">
+                                                                <asp:HyperLink ID="lnkTasks" runat="server" NavigateUrl="~/Tasks/Checklistdetails.aspx?PageSelected=Tasks&CHECKLISTID=1&FOLDERTYPE=0"
+                                                                    SkinID="SubMenu"></asp:HyperLink>
+                                                            </td>
+                                                            <td style="width: 3px"></td>
+                                                        </tr>
+                                                    </table>
+                                                </td>
+                                                <td valign="middle">
+                                                    <table width="100%" cellpadding="2" cellspacing="0" border="0">
+                                                        <tr>
+                                                            <td>&nbsp;&nbsp;&nbsp;&nbsp;</td>
+                                                        </tr>
+                                                    </table>
+                                                </td>
+                                                <td align="left" class="<%=strBackFillForum%>">
+                                                    <table width="100%" cellpadding="2" cellspacing="0" border="0">
+                                                        <tr>
+                                                            <td style="width: 3px"></td>
+                                                            <td valign="middle">
+                                                                <asp:Image ID="imgForum" runat="server" ImageAlign="AbsMiddle" ImageUrl="../images/forum.png" />
+                                                            </td>
+                                                            <td align="left" class="tdnowrap" valign="middle">
+                                                                <asp:HyperLink ID="lnkForum" runat="server" NavigateUrl="~/Forum/TopicList.aspx?PageSelected=Forum"
+                                                                    SkinID="SubMenu"></asp:HyperLink>
+                                                            </td>
+                                                            <td style="width: 3px"></td>
+                                                        </tr>
+                                                    </table>
+                                                </td>
+                                                <td valign="middle">
+                                                    <table width="100%" cellpadding="2" cellspacing="0" border="0">
+                                                        <tr>
+                                                            <td>&nbsp;&nbsp;&nbsp;&nbsp;</td>
+                                                        </tr>
+                                                    </table>
+                                                </td>
+                                                <td align="left" class="<%=strBackFillNews%>">
+                                                    <table width="100%" cellpadding="2" cellspacing="0" border="0">
+                                                        <tr>
+                                                            <td style="width: 3px"></td>
+                                                            <td valign="middle">
+                                                                <asp:Image ID="imgNews" runat="server" ImageAlign="AbsMiddle" ImageUrl="../images/news.png" />
+                                                            </td>
+                                                            <td align="left" class="tdnowrap" valign="middle">
+                                                                <asp:HyperLink ID="lnkNews" runat="server" NavigateUrl="~/News/PublishedNewsList.aspx?PageSelected=News&MenuItem=PublishedNews"
+                                                                    SkinID="SubMenu"></asp:HyperLink>
+                                                            </td>
+                                                            <td style="width: 3px"></td>
+                                                        </tr>
+                                                    </table>
+                                                </td>
+                                            </tr>
+                                        </table>
+                                    </td>
+
+                                </tr>
+                            </table>
+                        </td>
+                        <td align="right" style="width: 12%">
+                            <uc1:HeaderControl ID="HeaderControl2" runat="server" />
+                        </td>
+                    </tr>
+                </table>
+            </td>
+        </tr>
+        <%if (Convert.ToString(Session["ALLOWSCROLL"]) == "scroll")
+          {
+        %>
+        <tr style="height: 50px;">
+            <td>&#160;
+            </td>
+        </tr>
+        <%} %>
+        <tr>
+            <td>
+                <table width="100%" cellpadding="2" cellspacing="0" border="0" align="center">
+                    <tr>
+                        <td>
+                            <table width="100%" cellspacing="0" cellpadding="0">
+                                <tr>
+                                    <td>
+                                        <asp:Panel ID="pnlMail" runat="server">
+                                        </asp:Panel>
+                                    </td>
+                                    <td>
+                                        <asp:Panel ID="pnlCalendar" runat="server">
+                                            <table style="width: 100%;" align="left" cellpadding="0" cellspacing="0" border="0">
+                                                <tr>
+                                                    <td align="left">
+                                                        <div class="filters">
+                                                            <table style="width: 100%;" align="left" cellpadding="0" cellspacing="0" border="0">
+                                                                <tr>
+                                                                    <td align="left" valign="bottom">
+                                                                        <div class="filters-active">
+                                                                            <asp:Label ID="lblCalnedarView" runat="server" SkinID="ListStatus"></asp:Label>
+                                                                        </div>
+                                                                        <div class="filters-border">
+                                                                        </div>
+                                                                        <%if (strCreateAppointmentPermission == "1")
+                                                                          {
+                                                                        %>
+                                                                        <div class="filters-active">
+                                                                            <asp:RadioButton ID="radCreateAppointment" GroupName="grpCalendar" runat="server"
+                                                                                AutoPostBack="True" OnCheckedChanged="radCreateAppointment_CheckedChanged" />
+                                                                        </div>
+                                                                        <div class="filters-border">
+                                                                        </div>
+                                                                        <%}%>
+                                                                        <div class="filters-active">
+                                                                            <asp:RadioButton ID="radInvitedMeetings" GroupName="grpCalendar" runat="server"
+                                                                                AutoPostBack="True" OnCheckedChanged="radInvitedMeetings_CheckedChanged" />
+                                                                        </div>
+                                                                        <div class="filters-border">
+                                                                        </div>
+                                                                        <div class="filters-active">
+                                                                            <asp:RadioButton ID="radTaskDueToday" GroupName="grpCalendar" runat="server"
+                                                                                AutoPostBack="True" OnCheckedChanged="radTaskDueToday_CheckedChanged" />
+                                                                        </div>
+                                                                        <div class="filters-border">
+                                                                        </div>
+                                                                        <div class="filters-active">
+                                                                            <asp:RadioButton ID="radDay" GroupName="grpCalendar" runat="server"
+                                                                                AutoPostBack="True" OnCheckedChanged="radDay_CheckedChanged" />
+                                                                        </div>
+                                                                        <div class="filters-border">
+                                                                        </div>
+                                                                        <div class="filters-active">
+                                                                            <asp:RadioButton ID="radWeek" GroupName="grpCalendar" runat="server"
+                                                                                AutoPostBack="True" OnCheckedChanged="radWeek_CheckedChanged" />
+                                                                        </div>
+                                                                        <div class="filters-border">
+                                                                        </div>
+                                                                        <div class="filters-active">
+                                                                            <asp:RadioButton ID="radMonth" GroupName="grpCalendar" runat="server"
+                                                                                AutoPostBack="True" OnCheckedChanged="radMonth_CheckedChanged" />
+                                                                        </div>
+                                                                        <div class="filters-border">
+                                                                        </div>
+                                                                        <div class="filters-active">
+                                                                            <asp:RadioButton ID="radYear" GroupName="grpCalendar" runat="server"
+                                                                                AutoPostBack="True" OnCheckedChanged="radYear_CheckedChanged" />
+                                                                        </div>
+                                                                        <div class="filters-border">
+                                                                        </div>
+                                                                    </td>
+                                                                </tr>
+                                                            </table>
+                                                        </div>
+                                                    </td>
+                                                </tr>
+                                            </table>
+                                        </asp:Panel>
+                                    </td>
+                                    <td>
+                                        <asp:Panel ID="pnlTasks" runat="server">
+                                        </asp:Panel>
+                                    </td>
+                                    <td>
+                                        <asp:Panel ID="pnlForum" runat="server">
+                                        </asp:Panel>
+                                    </td>
+                                    <td>
+                                        <asp:Panel ID="pnlNews" runat="server">
+                                            <table style="width: 100%;" align="left" cellpadding="0" cellspacing="0" border="0">
+                                                <tr>
+                                                    <td align="left">
+                                                        <div class="filters">
+                                                            <table style="width: 100%;" align="left" cellpadding="0" cellspacing="0" border="0">
+                                                                <tr>
+                                                                    <td align="left" valign="bottom">
+                                                                        <div class="filters-active">
+                                                                            <asp:Label ID="lblView" runat="server" SkinID="ListStatus"></asp:Label>
+                                                                        </div>
+                                                                        <div class="filters-border">
+                                                                        </div>
+                                                                        <div class="filters-active">
+                                                                            <asp:RadioButton ID="radPublishedNews" GroupName="grpNewsList" runat="server"
+                                                                                OnCheckedChanged="radPublishedNews_CheckedChanged" AutoPostBack="True" />
+                                                                        </div>
+                                                                        <div class="filters-border">
+                                                                        </div>
+                                                                        <%if (strEditNewsPermission == "1")
+                                                                          {
+                                                                        %>
+                                                                        <div class="filters-active">
+                                                                            <asp:RadioButton ID="radReviewandPublish" GroupName="grpNewsList"
+                                                                                runat="server" OnCheckedChanged="radReviewandPublish_CheckedChanged"
+                                                                                AutoPostBack="True" />
+                                                                        </div>
+                                                                        <div class="filters-border">
+                                                                        </div>
+                                                                        <%}
+                                                                          if (strEditNewsPermission == "1")
+                                                                          {
+                                                                        %>
+                                                                        <div class="filters-active">
+                                                                            <asp:RadioButton ID="radMyDraftArticles" GroupName="grpNewsList" runat="server"
+                                                                                OnCheckedChanged="radMyDraftArticles_CheckedChanged" AutoPostBack="True" />
+                                                                        </div>
+                                                                        <div class="filters-border">
+                                                                        </div>
+                                                                        <%}%>
+                                                                    </td>
+                                                                </tr>
+                                                            </table>
+                                                        </div>
+                                                    </td>
+                                                </tr>
+                                            </table>
+                                        </asp:Panel>
+                                    </td>
+                                </tr>
+                            </table>
+                        </td>
+                    </tr>
+                </table>
+            </td>
+        </tr>
+        <tr>
+            <td>
+                <table style="width: 100%" cellpadding="0" cellspacing="0" border="0">
+                    <tr>
+                        <td valign="top">
+                            <!-- Place your right hand content here. Change the content only -->
+                            <asp:ContentPlaceHolder ID="cphAdmin" runat="server">
+                            </asp:ContentPlaceHolder>
+                        </td>
+                    </tr>
+                </table>
+            </td>
+        </tr>
+    </table>
+    <asp:HiddenField ID="hinhDisplayFlag" runat="server" />
+    <asp:HiddenField ID="hinhCurrMenu" runat="server" />
+</asp:Content>

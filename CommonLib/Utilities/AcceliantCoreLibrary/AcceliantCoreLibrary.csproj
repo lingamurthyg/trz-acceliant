@@ -1,0 +1,198 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<Project ToolsVersion="4.0" DefaultTargets="Build" xmlns="http://schemas.microsoft.com/developer/msbuild/2003">
+  <PropertyGroup>
+    <Configuration Condition=" '$(Configuration)' == '' ">Debug</Configuration>
+    <Platform Condition=" '$(Platform)' == '' ">AnyCPU</Platform>
+    <ProductVersion>8.0.30703</ProductVersion>
+    <SchemaVersion>2.0</SchemaVersion>
+    <ProjectGuid>{DECBF797-353E-44C5-9395-D6721B817C78}</ProjectGuid>
+    <OutputType>Library</OutputType>
+    <AppDesignerFolder>Properties</AppDesignerFolder>
+    <RootNamespace>Acceliant.CoreLibrary</RootNamespace>
+    <AssemblyName>AcceliantCoreLibrary</AssemblyName>
+    <TargetFrameworkVersion>v4.0</TargetFrameworkVersion>
+    <FileAlignment>512</FileAlignment>
+    <SccProjectName>SAK</SccProjectName>
+    <SccLocalPath>SAK</SccLocalPath>
+    <SccAuxPath>SAK</SccAuxPath>
+    <SccProvider>SAK</SccProvider>
+  </PropertyGroup>
+  <PropertyGroup Condition=" '$(Configuration)|$(Platform)' == 'Debug|AnyCPU' ">
+    <DebugSymbols>true</DebugSymbols>
+    <DebugType>full</DebugType>
+    <Optimize>false</Optimize>
+    <OutputPath>bin\Debug\</OutputPath>
+    <DefineConstants>DEBUG;TRACE</DefineConstants>
+    <ErrorReport>prompt</ErrorReport>
+    <WarningLevel>4</WarningLevel>
+  </PropertyGroup>
+  <PropertyGroup Condition=" '$(Configuration)|$(Platform)' == 'Release|AnyCPU' ">
+    <DebugType>pdbonly</DebugType>
+    <Optimize>true</Optimize>
+    <OutputPath>bin\Release\</OutputPath>
+    <DefineConstants>TRACE</DefineConstants>
+    <ErrorReport>prompt</ErrorReport>
+    <WarningLevel>4</WarningLevel>
+  </PropertyGroup>
+  <ItemGroup>
+    <Reference Include="AcceliantSMSLibrary">
+      <HintPath>..\AcceliantSMSLibrary\bin\Release\AcceliantSMSLibrary.dll</HintPath>
+    </Reference>
+    <Reference Include="CrystalDecisions.CrystalReports.Engine, Version=13.0.2000.0, Culture=neutral, PublicKeyToken=692fbea5521e1304, processorArchitecture=MSIL" />
+    <Reference Include="CrystalDecisions.Data.AdoDotNetInterop, Version=13.0.2000.0, Culture=neutral, PublicKeyToken=692fbea5521e1304, processorArchitecture=MSIL" />
+    <Reference Include="CrystalDecisions.ReportSource, Version=13.0.2000.0, Culture=neutral, PublicKeyToken=692fbea5521e1304, processorArchitecture=MSIL" />
+    <Reference Include="CrystalDecisions.Shared, Version=13.0.2000.0, Culture=neutral, PublicKeyToken=692fbea5521e1304, processorArchitecture=MSIL" />
+    <Reference Include="CrystalDecisions.Web, Version=13.0.2000.0, Culture=neutral, PublicKeyToken=692fbea5521e1304, processorArchitecture=MSIL" />
+    <Reference Include="DWBRule, Version=1.0.0.0, Culture=neutral, PublicKeyToken=b0eb3525479630b2, processorArchitecture=MSIL">
+      <SpecificVersion>False</SpecificVersion>
+      <HintPath>bin\Release\DWBRule.dll</HintPath>
+    </Reference>
+    <Reference Include="evohtmltopdf, Version=2.5.0.0, Culture=neutral, PublicKeyToken=5b5f377bc08a4d32, processorArchitecture=MSIL">
+      <SpecificVersion>False</SpecificVersion>
+      <HintPath>bin\Release\evohtmltopdf.dll</HintPath>
+    </Reference>
+    <Reference Include="System" />
+    <Reference Include="System.Core" />
+    <Reference Include="System.Drawing" />
+    <Reference Include="System.EnterpriseServices" />
+    <Reference Include="System.DirectoryServices" />
+    <Reference Include="System.Runtime.Serialization" />
+    <Reference Include="System.ServiceModel" />
+    <Reference Include="System.Web" />
+    <Reference Include="System.Web.Services" />
+    <Reference Include="System.Xml.Linq" />
+    <Reference Include="System.Data.DataSetExtensions" />
+    <Reference Include="Microsoft.CSharp" />
+    <Reference Include="System.Data" />
+    <Reference Include="System.Xml" />
+  </ItemGroup>
+  <ItemGroup>
+    <Compile Include="Alert.cs" />
+    <Compile Include="Calendar.cs" />
+    <Compile Include="CFRules.cs" />
+    <Compile Include="Coding.cs" />
+    <Compile Include="AuditTrails.cs" />
+    <Compile Include="Common.cs" />
+    <Compile Include="CPInterface.cs" />
+    <Compile Include="CRFenum.cs" />
+    <Compile Include="CRFPrintPDF.cs" />
+    <Compile Include="DashBoard.cs" />
+    <Compile Include="DSM.cs" />
+    <Compile Include="DerivedField.cs" />
+    <Compile Include="DerivedFieldParser.cs" />
+    <Compile Include="Document.cs" />
+    <Compile Include="Export.cs" />
+    <Compile Include="Fields.cs" />
+    <Compile Include="Esignature.cs" />
+    <Compile Include="FreezeUnFreeze.cs" />
+    <Compile Include="GlobalUpdate.cs" />
+    <Compile Include="Import.cs" />
+    <Compile Include="ImportHelper.cs" />
+    <Compile Include="LockUnLock.cs" />
+    <Compile Include="Properties\AssemblyInfo.cs" />
+    <Compile Include="Properties\Settings.Designer.cs" />
+    <Compile Include="Query.cs" />
+    <Compile Include="Randomization.cs" />
+    <Compile Include="Report.cs" />
+    <Compile Include="Sections.cs" />
+    <Compile Include="Service References\CodingServiceImp\Reference.cs">
+      <AutoGen>True</AutoGen>
+      <DesignTime>True</DesignTime>
+      <DependentUpon>Reference.svcmap</DependentUpon>
+    </Compile>
+    <Compile Include="StringHelper.cs" />
+    <Compile Include="StringTokenizer.cs" />
+    <Compile Include="Subject.cs" />
+    <Compile Include="SubmitHelper.cs" />
+    <Compile Include="TrialManagement.cs" />
+    <Compile Include="Visits.cs" />
+    <Compile Include="CRFHandler.cs" />
+    <Compile Include="CTAdmin.cs" />
+    <Compile Include="ePROSubjects.cs" />
+    <Compile Include="Forum.cs" />
+    <Compile Include="Login.cs" />
+    <Compile Include="Mail.cs" />
+    <Compile Include="News.cs" />
+    <Compile Include="NotifyGroup.cs" />
+    <Compile Include="RepeatFrequency.cs" />
+    <Compile Include="Role.cs" />
+    <Compile Include="Sites.cs" />
+    <Compile Include="Tasks.cs" />
+    <Compile Include="TimeZoneConversions.cs" />
+    <Compile Include="TimeZoneInformation.cs" />
+    <Compile Include="TimeZoneUtility.cs" />
+    <Compile Include="User.cs" />
+    <Compile Include="Web References\gyaansolLMS\Reference.cs" />
+  </ItemGroup>
+  <ItemGroup>
+    <ProjectReference Include="..\AcceliantDataHandler\DataHandler.csproj">
+      <Project>{E5AD1678-CF38-446A-A978-17254BD099DE}</Project>
+      <Name>DataHandler</Name>
+    </ProjectReference>
+    <ProjectReference Include="..\AcceliantEventHandler\EventHandler\EventHandler.csproj">
+      <Project>{3749AAC1-51AC-4E5A-8437-7EF697D8D42A}</Project>
+      <Name>EventHandler</Name>
+    </ProjectReference>
+    <ProjectReference Include="..\AcceliantGlobalization\GlobalizationHandler.csproj">
+      <Project>{092EA507-2702-4E2B-8450-B1FEE205DEEA}</Project>
+      <Name>GlobalizationHandler</Name>
+    </ProjectReference>
+    <ProjectReference Include="..\AcceliantLogging\AcceliantLogging\AcceliantLogging.csproj">
+      <Project>{A3426871-E7B8-4AF9-ACAE-2EA08DCB22D9}</Project>
+      <Name>AcceliantLogging %28CommonLibraries\AcceliantLogging\AcceliantLogging%29</Name>
+    </ProjectReference>
+    <ProjectReference Include="..\AcceliantLogging\AcceliantLogHandler\AcceliantLogHandler.csproj">
+      <Project>{F707094E-1F75-4B4C-84CA-290DCED8453B}</Project>
+      <Name>AcceliantLogHandler</Name>
+    </ProjectReference>
+    <ProjectReference Include="..\AcceliantNotifications\AcceliantNotifications.csproj">
+      <Project>{B4154F5E-77F6-4CB3-BF3A-92C88154D4A1}</Project>
+      <Name>AcceliantNotifications %28CommonLibraries\AcceliantNotifications\AcceliantNotifications%29</Name>
+    </ProjectReference>
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Properties\Settings.settings">
+    </None>
+    <None Include="Service References\CodingServiceImp\CodingServiceImp.wsdl" />
+    <None Include="Service References\CodingServiceImp\CodingServiceImp.xsd">
+      <SubType>Designer</SubType>
+    </None>
+    <None Include="Service References\CodingServiceImp\CodingServiceImp1.xsd">
+      <SubType>Designer</SubType>
+    </None>
+    <None Include="Web References\gyaansolLMS\gyaanservice.wsdl" />
+    <None Include="Web References\gyaansolLMS\Reference.map" />
+  </ItemGroup>
+  <ItemGroup>
+    <WCFMetadata Include="Service References\" />
+  </ItemGroup>
+  <ItemGroup>
+    <WCFMetadataStorage Include="Service References\CodingServiceImp\" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Service References\CodingServiceImp\CodingServiceImp.disco" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Service References\CodingServiceImp\configuration91.svcinfo" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Service References\CodingServiceImp\configuration.svcinfo" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Service References\CodingServiceImp\Reference.svcmap">
+      <Generator>WCF Proxy Generator</Generator>
+      <LastGenOutput>Reference.cs</LastGenOutput>
+    </None>
+  </ItemGroup>
+  <ItemGroup>
+    <Content Include="Web References\gyaansolLMS\gyaanservice.disco" />
+  </ItemGroup>
+  <Import Project="$(MSBuildToolsPath)\Microsoft.CSharp.targets" />
+  <!-- To modify your build process, add your task inside one of the targets below and uncomment it. 
+       Other similar extension points exist, see Microsoft.Common.targets.
+  <Target Name="BeforeBuild">
+  </Target>
+  <Target Name="AfterBuild">
+  </Target>
+  -->
+</Project>

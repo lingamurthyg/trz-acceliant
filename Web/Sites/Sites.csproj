@@ -1,0 +1,304 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<Project ToolsVersion="4.0" DefaultTargets="Build" xmlns="http://schemas.microsoft.com/developer/msbuild/2003">
+  <Import Project="$(MSBuildExtensionsPath)\$(MSBuildToolsVersion)\Microsoft.Common.props" Condition="Exists('$(MSBuildExtensionsPath)\$(MSBuildToolsVersion)\Microsoft.Common.props')" />
+  <PropertyGroup>
+    <Configuration Condition=" '$(Configuration)' == '' ">Debug</Configuration>
+    <Platform Condition=" '$(Platform)' == '' ">AnyCPU</Platform>
+    <ProductVersion>
+    </ProductVersion>
+    <SchemaVersion>2.0</SchemaVersion>
+    <ProjectGuid>{E882666F-353C-4C96-8545-3741B1A64617}</ProjectGuid>
+    <ProjectTypeGuids>{349c5851-65df-11da-9384-00065b846f21};{fae04ec0-301f-11d3-bf4b-00c04f79efbc}</ProjectTypeGuids>
+    <OutputType>Library</OutputType>
+    <AppDesignerFolder>Properties</AppDesignerFolder>
+    <RootNamespace>Sites</RootNamespace>
+    <AssemblyName>Sites</AssemblyName>
+    <TargetFrameworkVersion>v4.0</TargetFrameworkVersion>
+    <SccProjectName>SAK</SccProjectName>
+    <SccLocalPath>SAK</SccLocalPath>
+    <SccAuxPath>SAK</SccAuxPath>
+    <SccProvider>SAK</SccProvider>
+    <FileUpgradeFlags>
+    </FileUpgradeFlags>
+    <UpgradeBackupLocation>
+    </UpgradeBackupLocation>
+    <OldToolsVersion>4.0</OldToolsVersion>
+    <UseIISExpress>false</UseIISExpress>
+    <IISExpressSSLPort />
+    <IISExpressAnonymousAuthentication />
+    <IISExpressWindowsAuthentication />
+    <IISExpressUseClassicPipelineMode />
+  </PropertyGroup>
+  <PropertyGroup Condition=" '$(Configuration)|$(Platform)' == 'Debug|AnyCPU' ">
+    <DebugSymbols>true</DebugSymbols>
+    <DebugType>full</DebugType>
+    <Optimize>false</Optimize>
+    <OutputPath>bin\</OutputPath>
+    <DefineConstants>DEBUG;TRACE</DefineConstants>
+    <ErrorReport>prompt</ErrorReport>
+    <WarningLevel>4</WarningLevel>
+  </PropertyGroup>
+  <PropertyGroup Condition=" '$(Configuration)|$(Platform)' == 'Release|AnyCPU' ">
+    <DebugType>pdbonly</DebugType>
+    <Optimize>true</Optimize>
+    <OutputPath>bin\</OutputPath>
+    <DefineConstants>TRACE</DefineConstants>
+    <ErrorReport>prompt</ErrorReport>
+    <WarningLevel>4</WarningLevel>
+  </PropertyGroup>
+  <ItemGroup>
+    <Reference Include="Microsoft.CSharp" />
+    <Reference Include="System" />
+    <Reference Include="System.Data" />
+    <Reference Include="System.Core" />
+    <Reference Include="System.Data.DataSetExtensions" />
+    <Reference Include="System.Runtime.Serialization" />
+    <Reference Include="System.ServiceModel" />
+    <Reference Include="System.Web.Extensions" />
+    <Reference Include="System.Xml.Linq" />
+    <Reference Include="System.Drawing" />
+    <Reference Include="System.Web" />
+    <Reference Include="System.Xml" />
+    <Reference Include="System.Configuration" />
+    <Reference Include="System.Web.Services" />
+    <Reference Include="System.EnterpriseServices" />
+    <Reference Include="System.Web.DynamicData" />
+    <Reference Include="System.Web.Entity" />
+    <Reference Include="System.Web.ApplicationServices" />
+  </ItemGroup>
+  <ItemGroup>
+    <Content Include="CreateUpdateSite.aspx" />
+    <Content Include="CreateUpdateSiteGroup.aspx" />
+    <Content Include="ExportImport.aspx" />
+    <Content Include="OptionalSectionList.aspx" />
+    <Content Include="SiteCRFConfigure.aspx" />
+    <Content Include="SiteListCRFConfigPopup.aspx" />
+    <Content Include="SiteGroupList.aspx" />
+    <Content Include="SiteGroupListPopup.aspx" />
+    <Content Include="SiteList.aspx" />
+    <Content Include="SitesPopup.aspx" />
+    <Content Include="ViewLogFile.aspx" />
+    <None Include="Properties\Settings.settings">
+      <Generator>SettingsSingleFileGenerator</Generator>
+      <LastGenOutput>Settings.Designer.cs</LastGenOutput>
+    </None>
+    <None Include="Web References\gyaansolLMS\gyaanservice.disco" />
+    <Content Include="Web.config" />
+    <None Include="Web References\gyaansolLMS\gyaanservice.wsdl" />
+    <None Include="Web References\gyaansolLMS\Reference.map">
+      <Generator>MSDiscoCodeGenerator</Generator>
+      <LastGenOutput>Reference.cs</LastGenOutput>
+    </None>
+    <None Include="Web.Debug.config">
+      <DependentUpon>Web.config</DependentUpon>
+    </None>
+    <None Include="Web.Release.config">
+      <DependentUpon>Web.config</DependentUpon>
+    </None>
+  </ItemGroup>
+  <ItemGroup>
+    <Compile Include="CreateUpdateSite.aspx.cs">
+      <DependentUpon>CreateUpdateSite.aspx</DependentUpon>
+      <SubType>ASPXCodeBehind</SubType>
+    </Compile>
+    <Compile Include="CreateUpdateSite.aspx.designer.cs">
+      <DependentUpon>CreateUpdateSite.aspx</DependentUpon>
+    </Compile>
+    <Compile Include="CreateUpdateSiteGroup.aspx.cs">
+      <DependentUpon>CreateUpdateSiteGroup.aspx</DependentUpon>
+      <SubType>ASPXCodeBehind</SubType>
+    </Compile>
+    <Compile Include="CreateUpdateSiteGroup.aspx.designer.cs">
+      <DependentUpon>CreateUpdateSiteGroup.aspx</DependentUpon>
+    </Compile>
+    <Compile Include="ExportImport.aspx.cs">
+      <DependentUpon>ExportImport.aspx</DependentUpon>
+      <SubType>ASPXCodeBehind</SubType>
+    </Compile>
+    <Compile Include="ExportImport.aspx.designer.cs">
+      <DependentUpon>ExportImport.aspx</DependentUpon>
+    </Compile>
+    <Compile Include="OptionalSectionList.aspx.cs">
+      <DependentUpon>OptionalSectionList.aspx</DependentUpon>
+      <SubType>ASPXCodeBehind</SubType>
+    </Compile>
+    <Compile Include="OptionalSectionList.aspx.designer.cs">
+      <DependentUpon>OptionalSectionList.aspx</DependentUpon>
+    </Compile>
+    <Compile Include="Properties\AssemblyInfo.cs" />
+    <Compile Include="Properties\Settings.Designer.cs">
+      <AutoGen>True</AutoGen>
+      <DesignTimeSharedInput>True</DesignTimeSharedInput>
+      <DependentUpon>Settings.settings</DependentUpon>
+    </Compile>
+    <Compile Include="SiteCRFConfigure.aspx.cs">
+      <DependentUpon>SiteCRFConfigure.aspx</DependentUpon>
+      <SubType>ASPXCodeBehind</SubType>
+    </Compile>
+    <Compile Include="SiteCRFConfigure.aspx.designer.cs">
+      <DependentUpon>SiteCRFConfigure.aspx</DependentUpon>
+    </Compile>
+    <Compile Include="SiteListCRFConfigPopup.aspx.cs">
+      <DependentUpon>SiteListCRFConfigPopup.aspx</DependentUpon>
+      <SubType>ASPXCodeBehind</SubType>
+    </Compile>
+    <Compile Include="SiteListCRFConfigPopup.aspx.designer.cs">
+      <DependentUpon>SiteListCRFConfigPopup.aspx</DependentUpon>
+    </Compile>
+    <Compile Include="SiteGroupList.aspx.cs">
+      <DependentUpon>SiteGroupList.aspx</DependentUpon>
+      <SubType>ASPXCodeBehind</SubType>
+    </Compile>
+    <Compile Include="SiteGroupList.aspx.designer.cs">
+      <DependentUpon>SiteGroupList.aspx</DependentUpon>
+    </Compile>
+    <Compile Include="SiteGroupListPopup.aspx.cs">
+      <DependentUpon>SiteGroupListPopup.aspx</DependentUpon>
+      <SubType>ASPXCodeBehind</SubType>
+    </Compile>
+    <Compile Include="SiteGroupListPopup.aspx.designer.cs">
+      <DependentUpon>SiteGroupListPopup.aspx</DependentUpon>
+    </Compile>
+    <Compile Include="SiteList.aspx.cs">
+      <DependentUpon>SiteList.aspx</DependentUpon>
+      <SubType>ASPXCodeBehind</SubType>
+    </Compile>
+    <Compile Include="SiteList.aspx.designer.cs">
+      <DependentUpon>SiteList.aspx</DependentUpon>
+    </Compile>
+    <Compile Include="Sites.Master.cs">
+      <DependentUpon>Sites.Master</DependentUpon>
+      <SubType>ASPXCodeBehind</SubType>
+    </Compile>
+    <Compile Include="Sites.Master.designer.cs">
+      <DependentUpon>Sites.Master</DependentUpon>
+    </Compile>
+    <Compile Include="SitesPopup.aspx.cs">
+      <DependentUpon>SitesPopup.aspx</DependentUpon>
+      <SubType>ASPXCodeBehind</SubType>
+    </Compile>
+    <Compile Include="SitesPopup.aspx.designer.cs">
+      <DependentUpon>SitesPopup.aspx</DependentUpon>
+    </Compile>
+    <Compile Include="ViewLogFile.aspx.cs">
+      <DependentUpon>ViewLogFile.aspx</DependentUpon>
+      <SubType>ASPXCodeBehind</SubType>
+    </Compile>
+    <Compile Include="ViewLogFile.aspx.designer.cs">
+      <DependentUpon>ViewLogFile.aspx</DependentUpon>
+    </Compile>
+    <Compile Include="Web References\gyaansolLMS\Reference.cs">
+      <AutoGen>True</AutoGen>
+      <DesignTime>True</DesignTime>
+      <DependentUpon>Reference.map</DependentUpon>
+    </Compile>
+  </ItemGroup>
+  <ItemGroup>
+    <Folder Include="App_Browsers\" />
+    <Folder Include="App_Data\" />
+    <Folder Include="App_Themes\Blue\" />
+    <Folder Include="App_Themes\Green\" />
+    <Folder Include="App_Themes\Orange\" />
+    <Folder Include="App_Themes\Pink\" />
+    <Folder Include="App_Themes\Purple\" />
+    <Folder Include="images\" />
+    <Folder Include="MasterFiles\" />
+    <Folder Include="ResourceFiles\" />
+    <Folder Include="Scripts\" />
+    <Folder Include="Styles\" />
+    <Folder Include="UserControls\" />
+  </ItemGroup>
+  <ItemGroup>
+    <Content Include="Sites.Master" />
+  </ItemGroup>
+  <ItemGroup>
+    <ProjectReference Include="..\..\CommonLib\Utilities\AcceliantCoreLibrary\AcceliantCoreLibrary.csproj">
+      <Project>{DECBF797-353E-44C5-9395-D6721B817C78}</Project>
+      <Name>AcceliantCoreLibrary</Name>
+    </ProjectReference>
+    <ProjectReference Include="..\..\CommonLib\Utilities\AcceliantDataHandler\DataHandler.csproj">
+      <Project>{E5AD1678-CF38-446A-A978-17254BD099DE}</Project>
+      <Name>DataHandler</Name>
+    </ProjectReference>
+    <ProjectReference Include="..\..\CommonLib\Utilities\AcceliantExceptionHandler\ExceptionHandler.csproj">
+      <Project>{4FBA7F8F-72FF-44EE-8948-AF6E0E347827}</Project>
+      <Name>ExceptionHandler</Name>
+    </ProjectReference>
+    <ProjectReference Include="..\..\CommonLib\Utilities\AcceliantGlobalization\GlobalizationHandler.csproj">
+      <Project>{092EA507-2702-4E2B-8450-B1FEE205DEEA}</Project>
+      <Name>GlobalizationHandler</Name>
+    </ProjectReference>
+    <ProjectReference Include="..\..\CommonLib\Utilities\AcceliantLogging\AcceliantLogging\AcceliantLogging.csproj">
+      <Project>{A3426871-E7B8-4AF9-ACAE-2EA08DCB22D9}</Project>
+      <Name>AcceliantLogging %28CommonLibraries\AcceliantLogging\AcceliantLogging%29</Name>
+    </ProjectReference>
+    <ProjectReference Include="..\..\CommonLib\Utilities\AcceliantLogging\AcceliantLogHandler\AcceliantLogHandler.csproj">
+      <Project>{F707094E-1F75-4B4C-84CA-290DCED8453B}</Project>
+      <Name>AcceliantLogHandler</Name>
+    </ProjectReference>
+    <ProjectReference Include="..\AcceliantMaster.csproj">
+      <Project>{1A395102-74E7-47C7-A028-3AE43FBABBC9}</Project>
+      <Name>AcceliantMaster</Name>
+    </ProjectReference>
+  </ItemGroup>
+  <ItemGroup>
+    <WebReferences Include="Web References\" />
+  </ItemGroup>
+  <ItemGroup>
+    <WCFMetadata Include="Service References\" />
+  </ItemGroup>
+  <ItemGroup>
+    <WebReferenceUrl Include="http://172.16.50.38/GyaanService/gyaanservices/gyaanservice.asmx">
+      <UrlBehavior>Dynamic</UrlBehavior>
+      <RelPath>Web References\gyaansolLMS\</RelPath>
+      <UpdateFromURL>http://172.16.50.38/GyaanService/gyaanservices/gyaanservice.asmx</UpdateFromURL>
+      <ServiceLocationURL>
+      </ServiceLocationURL>
+      <CachedDynamicPropName>
+      </CachedDynamicPropName>
+      <CachedAppSettingsObjectName>Settings</CachedAppSettingsObjectName>
+      <CachedSettingsPropName>Sites_gyaansolLMS_GyaanEdu_x0020_TRIANZ_x0020_Services</CachedSettingsPropName>
+    </WebReferenceUrl>
+  </ItemGroup>
+  <PropertyGroup>
+    <VisualStudioVersion Condition="'$(VisualStudioVersion)' == ''">10.0</VisualStudioVersion>
+    <VSToolsPath Condition="'$(VSToolsPath)' == ''">$(MSBuildExtensionsPath32)\Microsoft\VisualStudio\v$(VisualStudioVersion)</VSToolsPath>
+  </PropertyGroup>
+  <Import Project="$(MSBuildBinPath)\Microsoft.CSharp.targets" />
+  <Import Project="$(VSToolsPath)\WebApplications\Microsoft.WebApplication.targets" Condition="'$(VSToolsPath)' != ''" />
+  <Import Project="$(MSBuildExtensionsPath32)\Microsoft\VisualStudio\v10.0\WebApplications\Microsoft.WebApplication.targets" Condition="false" />
+  <ProjectExtensions>
+    <VisualStudio>
+      <FlavorProperties GUID="{349c5851-65df-11da-9384-00065b846f21}">
+        <WebProjectProperties>
+          <UseIIS>False</UseIIS>
+          <AutoAssignPort>True</AutoAssignPort>
+          <DevelopmentServerPort>63512</DevelopmentServerPort>
+          <DevelopmentServerVPath>/</DevelopmentServerVPath>
+          <IISUrl>
+          </IISUrl>
+          <NTLMAuthentication>False</NTLMAuthentication>
+          <UseCustomServer>False</UseCustomServer>
+          <CustomServerUrl>
+          </CustomServerUrl>
+          <SaveServerSettingsInUserFile>False</SaveServerSettingsInUserFile>
+        </WebProjectProperties>
+      </FlavorProperties>
+    </VisualStudio>
+  </ProjectExtensions>
+  <PropertyGroup>
+    <PreBuildEvent>copy $(SolutionDir)Web\MasterFiles\*.Master $(ProjectDir)\MasterFiles\
+copy $(SolutionDir)Web\ResourceFiles\*.xml $(ProjectDir)\ResourceFiles\
+copy $(SolutionDir)Web\UserControls\*.ascx $(ProjectDir)\UserControls\
+copy $(SolutionDir)Web\Images\*.* $(ProjectDir)\Images\
+copy $(SolutionDir)Web\Scripts\*.* $(ProjectDir)\Scripts\
+copy $(SolutionDir)Web\App_Themes\Blue\*.* $(ProjectDir)\App_Themes\Blue\</PreBuildEvent>
+  </PropertyGroup>
+  <!-- To modify your build process, add your task inside one of the targets below and uncomment it. 
+       Other similar extension points exist, see Microsoft.Common.targets.
+  <Target Name="BeforeBuild">
+  </Target>
+  <Target Name="AfterBuild">
+  </Target>
+  -->
+</Project>

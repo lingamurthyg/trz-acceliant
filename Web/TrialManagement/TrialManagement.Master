@@ -1,0 +1,201 @@
+﻿<%@ Master Language="C#" MasterPageFile="~/MasterFiles/Main.Master" AutoEventWireup="true" CodeBehind="TrialManagement.Master.cs" Inherits="Acceliant.TrialManagement.TrialManagementMaster" %>
+
+<%@ Register Src="~/UserControls/HeaderControl.ascx" TagName="HeaderControl" TagPrefix="uc1" %>
+<asp:Content ID="TrialManagementContent" ContentPlaceHolderID="cphMain" runat="server">
+
+    <table style="width: 100%;" cellpadding="0" cellspacing="0" border="0">
+        <tr>
+            <td class="<%=Convert.ToString(Session["ALLOWSCROLL"])%> dyn-color">
+                <table style="width: 100%; margin-top: 0px;" cellpadding="0" cellspacing="0" border="0">
+                    <tr>
+                        <td style="width: 88%" align="left">
+                            <table width="100%" cellpadding="0" cellspacing="0" border="0">
+                                <tr>
+                                    <td style="width: 1%">&nbsp;</td>
+                                    <%if (strViewTrialPermission == "1" && strModule == "TrialList")    
+                                       {%>
+                                    <td class="<%=strBackFillTrialList%>" style="width: 8%" valign="middle">
+                                        <table width="100%" cellpadding="2" cellspacing="0" border="0">
+                                            <tr>
+                                                <td valign="middle" style="width: 5%">
+                                                    <asp:Image ID="imgTrialList" runat="server" ImageAlign="AbsMiddle" ImageUrl="../images/lnb_sitelist_n.png" />
+                                                </td>
+                                                <td style="width: 95%" align="left" class="tdnowrap" valign="middle">
+                                                    <asp:HyperLink ID="lnkTrialList" runat="server" NavigateUrl="UserTrialList.aspx?PageSelected=TrialList&Module=TrialList"
+                                                        SkinID="SubMenu" Text="Trial List"></asp:HyperLink>
+                                                </td>
+                                            </tr>
+                                        </table>
+                                    </td>
+                                    <td style="width: 1%">&nbsp;</td>
+                                    <%} %>
+                                    <%if (strCreateTrialPermission == "1" && strModule == "TrialList")    
+                                       {%>
+                                    <td class="<%=strBackFillCreateTrial%>" style="width: 8%" valign="middle">
+                                        <table width="100%" cellpadding="2" cellspacing="0" border="0">
+                                            <tr>
+                                                <td valign="middle" style="width: 5%">
+                                                    <asp:Image ID="imgCreateTrial" runat="server" ImageAlign="AbsMiddle" ImageUrl="../images/lnb_createsite_n.png" />
+                                                </td>
+                                                <td style="width: 95%" align="left" class="tdnowrap" valign="middle">
+                                                    <asp:HyperLink ID="lnkCreateTrial" runat="server" NavigateUrl="CreateUpdateTrial.aspx?PageSelected=CreateTrial&Module=TrialList"
+                                                        SkinID="SubMenu" Text="Create Trial"></asp:HyperLink>
+                                                </td>
+                                            </tr>
+                                        </table>
+                                    </td>
+                                    <td style="width: 1%">&nbsp;</td>
+                                    <%}%>
+                                    <%if (strViewBackupTrialPermission == "1" && strModule == "TrialList")    
+                                       {%>
+                                    <td class="<%=strBackFillBackupLog%>" style="width: 10%">
+                                        <table width="100%" cellpadding="2" cellspacing="0" border="0">
+                                            <tr>
+                                                <td valign="middle" style="width: 5%">
+                                                    <asp:Image ID="Image1" runat="server" ImageAlign="Right" ImageUrl="../images/lnb_createjob_n.png" />
+                                                </td>
+                                                <td style="width: 95%" align="left" class="tdnowrap" valign="middle">
+                                                    <asp:HyperLink ID="lnkBackupLog" runat="server" NavigateUrl="BackupTrialLog.aspx?PageSelected=BackupLog&Module=TrialList"
+                                                        SkinID="SubMenu"></asp:HyperLink>
+                                                </td>
+                                            </tr>
+                                        </table>
+                                    </td>
+                                    <td style="width: 1%">&nbsp;</td>
+                                     <%}%>
+
+                                    <%if (strViewBackupTrialPermission == "1" && strModule == "BackupTrial")    
+                                       {%>
+                                    <td class="<%=strBackFillBackupTrial%>" style="width: 8%" valign="middle">
+                                        <table width="100%" cellpadding="2" cellspacing="0" border="0">
+                                            <tr>
+                                                <td valign="middle" style="width: 5%">
+                                                    <asp:Image ID="Image2" runat="server" ImageAlign="AbsMiddle" ImageUrl="../images/lnb_coding_n.png" />
+                                                </td>
+                                                <td style="width: 95%" align="left" class="tdnowrap" valign="middle">
+                                                    <asp:HyperLink ID="lnkBackupTrial" runat="server" NavigateUrl="BackupTrial.aspx?PageSelected=BackupTrial&Module=BackupTrial"
+                                                        SkinID="SubMenu"></asp:HyperLink>
+                                                </td>
+                                            </tr>
+                                        </table>
+                                    </td>
+                                    <td style="width: 1%">&nbsp;</td>
+                                    <%}%>
+                                    <%if (strCreateBackupTrialPermission == "1" && strModule == "BackupTrial")    
+                                       {%>
+                                    <td class="<%=strBackFillCreateBackupTrial%>" style="width: 10%">
+                                        <table width="100%" cellpadding="2" cellspacing="0" border="0">
+                                            <tr>
+                                                <td valign="middle" style="width: 5%">
+                                                    <asp:Image ID="Image3" runat="server" ImageAlign="Right" ImageUrl="../images/lnb_createjob_n.png" />
+                                                </td>
+                                                <td style="width: 95%" align="left" class="tdnowrap" valign="middle">
+                                                    <asp:HyperLink ID="lnkCreateBackupTrial" runat="server" NavigateUrl="CreateUpdateBackupTrial.aspx?PageSelected=CreateBackupTrial&Module=BackupTrial"
+                                                        SkinID="SubMenu"></asp:HyperLink>
+                                                </td>
+                                            </tr>
+                                        </table>
+                                    </td>
+                                    <td style="width: 1%">&nbsp;</td>
+                                    <%}%>
+                                    <%if (strViewClientPermission == "1" && strModule == "ClientList")    
+                                       {%>
+                                    <td class="<%=strBackFillClientList%>" valign="middle" style="width:100px;">
+                                        <table width="100%" cellpadding="2" cellspacing="0" border="0">
+                                            <tr>
+                                                <td style="width: 5px"></td>
+                                                <td valign="middle">
+                                                    <asp:Image ID="Image4" runat="server" ImageAlign="AbsMiddle" ImageUrl="../images/lnb_createjob_n.png" />
+                                                </td>
+                                                <td align="left" class="tdnowrap" valign="middle">
+                                                    <asp:HyperLink ID="lnkClientlist" runat="server" NavigateUrl="ClientList.aspx?PageSelected=ClientList&Module=ClientList"
+                                                        SkinID="SubMenu" Text="Client List"></asp:HyperLink>
+                                                </td>                                               
+                                            </tr>
+                                        </table>
+                                    </td>
+                                      <td style="width: 1%">&nbsp;</td>
+                                      <%}%>
+                                     <%if (strCreateAndModifyClientPermission == "1" && strModule == "ClientList")    
+                                       {%>
+                                    <td class="<%=strBackFillCreateClient%>" valign="middle" style="width:100px;">
+                                        <table width="100%" cellpadding="2" cellspacing="0" border="0">
+                                            <tr>
+                                                <td style="width: 5px"></td>
+                                                <td valign="middle">
+                                                    <asp:Image ID="Image5" runat="server" ImageAlign="AbsMiddle" ImageUrl="../images/lnb_coding_n.png" />
+                                                </td>
+                                                <td align="left" class="tdnowrap" valign="middle">
+                                                    <asp:HyperLink ID="lnkClientMaster" runat="server" NavigateUrl="CreateUpdateClient.aspx?PageSelected=CreateClient&Module=ClientList"
+                                                        SkinID="SubMenu" Text="Create Client"></asp:HyperLink>
+                                                </td>                                               
+                                            </tr>
+                                        </table>
+                                    </td>
+                                      <td style="width: 1%">&nbsp;</td>
+                                      <%}%>
+                                    <%if (strSDTMImportSpec == "1" && strModule == "ClientList")    
+                                       {%>
+                                    <td class="<%=strBackFillSDTMImport%>" valign="middle" style="width:100px;">
+                                        <table width="100%" cellpadding="2" cellspacing="0" border="0">
+                                            <tr>
+                                                <td style="width: 5px"></td>
+                                                <td valign="middle">
+                                                    <asp:Image ID="Image6" runat="server" ImageAlign="AbsMiddle" ImageUrl="../images/dropdown_createrole.png" />
+                                                </td>
+                                                <td align="left" class="tdnowrap" valign="middle">
+                                                    <asp:HyperLink ID="HyperLink1" runat="server" NavigateUrl="SDTMImport.aspx?PageSelected=SDTMImport&Module=ClientList"
+                                                        SkinID="SubMenu" Text="Import SDTM SPEC"></asp:HyperLink>
+                                                </td>                                               
+                                            </tr>
+                                        </table>
+                                    </td>
+                                      <td style="width: 1%">&nbsp;</td>
+                                      <%}%>
+
+                                    <td style="width: 82%">
+                                        <table width="100%" cellpadding="2" cellspacing="0" border="0">
+                                            <tr>
+                                                <td valign="middle" style="width: 5%"></td>
+
+                                                <td style="width: 50%" class="tdnowrap"></td>
+
+                                            </tr>
+                                        </table>
+                                    </td>
+                                </tr>
+                            </table>
+                        </td>
+                        <td align="right" style="width: 12%">
+                            <uc1:headercontrol id="HeaderControl2" runat="server" />
+                        </td>
+                    </tr>
+                </table>
+            </td>
+        </tr>
+        <%if (Convert.ToString(Session["ALLOWSCROLL"]) == "scroll")
+          {
+        %>
+        <tr style="height: 50px">
+            <td>&nbsp;
+            </td>
+        </tr>
+        <%} %>
+        <tr>
+            <td style="width: 84%; height: 100%" valign="top">
+                <table width="100%" cellpadding="0" cellspacing="0" border="0">
+                    <tr>
+                        <td valign="top">
+                            <!-- Place your right hand content here. Change the content only -->
+                            <asp:ContentPlaceHolder ID="cphTrialManagement" runat="server">
+                            </asp:ContentPlaceHolder>
+                        </td>
+                    </tr>
+                </table>
+            </td>
+        </tr>
+    </table>
+    <asp:HiddenField ID="hinhDisplayFlag" runat="server" />
+    <asp:HiddenField ID="hinhCurrMenu" runat="server" />
+    <asp:HiddenField ID="hinhModule" runat="server" />
+</asp:Content>

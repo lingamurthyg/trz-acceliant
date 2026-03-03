@@ -1,0 +1,187 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<Project ToolsVersion="4.0" DefaultTargets="Build" xmlns="http://schemas.microsoft.com/developer/msbuild/2003">
+  <Import Project="$(MSBuildExtensionsPath)\$(MSBuildToolsVersion)\Microsoft.Common.props" Condition="Exists('$(MSBuildExtensionsPath)\$(MSBuildToolsVersion)\Microsoft.Common.props')" />
+  <PropertyGroup>
+    <Configuration Condition=" '$(Configuration)' == '' ">Debug</Configuration>
+    <Platform Condition=" '$(Platform)' == '' ">AnyCPU</Platform>
+    <ProductVersion>
+    </ProductVersion>
+    <SchemaVersion>2.0</SchemaVersion>
+    <ProjectGuid>{DB629C01-0865-4B55-9629-9995B995C4ED}</ProjectGuid>
+    <ProjectTypeGuids>{349c5851-65df-11da-9384-00065b846f21};{fae04ec0-301f-11d3-bf4b-00c04f79efbc}</ProjectTypeGuids>
+    <OutputType>Library</OutputType>
+    <AppDesignerFolder>Properties</AppDesignerFolder>
+    <RootNamespace>Export</RootNamespace>
+    <AssemblyName>Export</AssemblyName>
+    <TargetFrameworkVersion>v4.0</TargetFrameworkVersion>
+    <SccProjectName>SAK</SccProjectName>
+    <SccLocalPath>SAK</SccLocalPath>
+    <SccAuxPath>SAK</SccAuxPath>
+    <SccProvider>SAK</SccProvider>
+    <FileUpgradeFlags>
+    </FileUpgradeFlags>
+    <UpgradeBackupLocation>
+    </UpgradeBackupLocation>
+    <OldToolsVersion>4.0</OldToolsVersion>
+  </PropertyGroup>
+  <PropertyGroup Condition=" '$(Configuration)|$(Platform)' == 'Debug|AnyCPU' ">
+    <DebugSymbols>true</DebugSymbols>
+    <DebugType>full</DebugType>
+    <Optimize>false</Optimize>
+    <OutputPath>bin\</OutputPath>
+    <DefineConstants>DEBUG;TRACE</DefineConstants>
+    <ErrorReport>prompt</ErrorReport>
+    <WarningLevel>4</WarningLevel>
+  </PropertyGroup>
+  <PropertyGroup Condition=" '$(Configuration)|$(Platform)' == 'Release|AnyCPU' ">
+    <DebugType>pdbonly</DebugType>
+    <Optimize>true</Optimize>
+    <OutputPath>bin\</OutputPath>
+    <DefineConstants>TRACE</DefineConstants>
+    <ErrorReport>prompt</ErrorReport>
+    <WarningLevel>4</WarningLevel>
+  </PropertyGroup>
+  <ItemGroup>
+    <Reference Include="Microsoft.CSharp" />
+    <Reference Include="System.Web.DynamicData" />
+    <Reference Include="System.Web.Entity" />
+    <Reference Include="System.Web.ApplicationServices" />
+    <Reference Include="System" />
+    <Reference Include="System.Data" />
+    <Reference Include="System.Core" />
+    <Reference Include="System.Data.DataSetExtensions" />
+    <Reference Include="System.Web.Extensions" />
+    <Reference Include="System.Xml.Linq" />
+    <Reference Include="System.Drawing" />
+    <Reference Include="System.Web" />
+    <Reference Include="System.Xml" />
+    <Reference Include="System.Configuration" />
+    <Reference Include="System.Web.Services" />
+    <Reference Include="System.EnterpriseServices" />
+  </ItemGroup>
+  <ItemGroup>
+    <Content Include="CreateModifiyExport.aspx" />
+    <Content Include="ExportJobList.aspx" />
+    <Content Include="ImportLogList.aspx" />
+    <Content Include="Scripts\Common.js" />
+    <Content Include="Web.config">
+      <SubType>Designer</SubType>
+    </Content>
+    <Content Include="Web.Debug.config">
+      <DependentUpon>Web.config</DependentUpon>
+    </Content>
+    <Content Include="Web.Release.config">
+      <DependentUpon>Web.config</DependentUpon>
+    </Content>
+  </ItemGroup>
+  <ItemGroup>
+    <Compile Include="CreateModifiyExport.aspx.cs">
+      <DependentUpon>CreateModifiyExport.aspx</DependentUpon>
+      <SubType>ASPXCodeBehind</SubType>
+    </Compile>
+    <Compile Include="CreateModifiyExport.aspx.designer.cs">
+      <DependentUpon>CreateModifiyExport.aspx</DependentUpon>
+    </Compile>
+    <Compile Include="ExportJobList.aspx.cs">
+      <DependentUpon>ExportJobList.aspx</DependentUpon>
+      <SubType>ASPXCodeBehind</SubType>
+    </Compile>
+    <Compile Include="ExportJobList.aspx.designer.cs">
+      <DependentUpon>ExportJobList.aspx</DependentUpon>
+    </Compile>
+    <Compile Include="DBExport.cs" />
+    <Compile Include="ImportLogList.aspx.cs">
+      <DependentUpon>ImportLogList.aspx</DependentUpon>
+      <SubType>ASPXCodeBehind</SubType>
+    </Compile>
+    <Compile Include="ImportLogList.aspx.designer.cs">
+      <DependentUpon>ImportLogList.aspx</DependentUpon>
+    </Compile>
+    <Compile Include="Properties\AssemblyInfo.cs" />
+    <Compile Include="Export.master.cs">
+      <DependentUpon>Export.master</DependentUpon>
+      <SubType>ASPXCodeBehind</SubType>
+    </Compile>
+    <Compile Include="Export.master.designer.cs">
+      <DependentUpon>Export.master</DependentUpon>
+    </Compile>
+  </ItemGroup>
+  <ItemGroup>
+    <Content Include="Export.master" />
+  </ItemGroup>
+  <ItemGroup>
+    <Folder Include="App_Themes\Blue\" />
+    <Folder Include="Images\" />
+    <Folder Include="MasterFiles\" />
+    <Folder Include="ResourceFiles\" />
+    <Folder Include="UserControls\" />
+  </ItemGroup>
+  <ItemGroup>
+    <ProjectReference Include="..\..\CommonLib\Utilities\AcceliantCoreLibrary\AcceliantCoreLibrary.csproj">
+      <Project>{DECBF797-353E-44C5-9395-D6721B817C78}</Project>
+      <Name>AcceliantCoreLibrary</Name>
+    </ProjectReference>
+    <ProjectReference Include="..\..\CommonLib\Utilities\AcceliantDataHandler\DataHandler.csproj">
+      <Project>{E5AD1678-CF38-446A-A978-17254BD099DE}</Project>
+      <Name>DataHandler</Name>
+    </ProjectReference>
+    <ProjectReference Include="..\..\CommonLib\Utilities\AcceliantEventHandler\EventHandler\EventHandler.csproj">
+      <Project>{3749AAC1-51AC-4E5A-8437-7EF697D8D42A}</Project>
+      <Name>EventHandler</Name>
+    </ProjectReference>
+    <ProjectReference Include="..\..\CommonLib\Utilities\AcceliantGlobalization\GlobalizationHandler.csproj">
+      <Project>{092EA507-2702-4E2B-8450-B1FEE205DEEA}</Project>
+      <Name>GlobalizationHandler</Name>
+    </ProjectReference>
+    <ProjectReference Include="..\..\CommonLib\Utilities\AcceliantLogging\AcceliantLogHandler\AcceliantLogHandler.csproj">
+      <Project>{F707094E-1F75-4B4C-84CA-290DCED8453B}</Project>
+      <Name>AcceliantLogHandler</Name>
+    </ProjectReference>
+    <ProjectReference Include="..\..\CommonLib\Utilities\DatabaseExport\DatabaseExport\DatabaseExport.csproj">
+      <Project>{54F79B27-3FAA-4431-8851-181F715FD3D0}</Project>
+      <Name>DatabaseExport %28CommonLibraries\DatabaseExport\DatabaseExport%29</Name>
+    </ProjectReference>
+    <ProjectReference Include="..\AcceliantMaster.csproj">
+      <Project>{1A395102-74E7-47C7-A028-3AE43FBABBC9}</Project>
+      <Name>AcceliantMaster</Name>
+    </ProjectReference>
+  </ItemGroup>
+  <PropertyGroup>
+    <VisualStudioVersion Condition="'$(VisualStudioVersion)' == ''">10.0</VisualStudioVersion>
+    <VSToolsPath Condition="'$(VSToolsPath)' == ''">$(MSBuildExtensionsPath32)\Microsoft\VisualStudio\v$(VisualStudioVersion)</VSToolsPath>
+  </PropertyGroup>
+  <Import Project="$(MSBuildBinPath)\Microsoft.CSharp.targets" />
+  <Import Project="$(VSToolsPath)\WebApplications\Microsoft.WebApplication.targets" Condition="'$(VSToolsPath)' != ''" />
+  <Import Project="$(MSBuildExtensionsPath32)\Microsoft\VisualStudio\v10.0\WebApplications\Microsoft.WebApplication.targets" Condition="false" />
+  <ProjectExtensions>
+    <VisualStudio>
+      <FlavorProperties GUID="{349c5851-65df-11da-9384-00065b846f21}">
+        <WebProjectProperties>
+          <UseIIS>False</UseIIS>
+          <AutoAssignPort>True</AutoAssignPort>
+          <DevelopmentServerPort>53326</DevelopmentServerPort>
+          <DevelopmentServerVPath>/</DevelopmentServerVPath>
+          <IISUrl>
+          </IISUrl>
+          <NTLMAuthentication>False</NTLMAuthentication>
+          <UseCustomServer>False</UseCustomServer>
+          <CustomServerUrl>
+          </CustomServerUrl>
+          <SaveServerSettingsInUserFile>False</SaveServerSettingsInUserFile>
+        </WebProjectProperties>
+      </FlavorProperties>
+    </VisualStudio>
+  </ProjectExtensions>
+  <PropertyGroup>
+    <PreBuildEvent>copy $(SolutionDir)Web\MasterFiles\*.Master $(ProjectDir)\MasterFiles\
+copy $(SolutionDir)Web\ResourceFiles\*.xml $(ProjectDir)\ResourceFiles\
+copy $(SolutionDir)Web\UserControls\*.ascx $(ProjectDir)\UserControls\</PreBuildEvent>
+  </PropertyGroup>
+  <!-- To modify your build process, add your task inside one of the targets below and uncomment it. 
+       Other similar extension points exist, see Microsoft.Common.targets.
+  <Target Name="BeforeBuild">
+  </Target>
+  <Target Name="AfterBuild">
+  </Target>
+  -->
+</Project>

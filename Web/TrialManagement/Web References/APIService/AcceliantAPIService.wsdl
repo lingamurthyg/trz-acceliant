@@ -1,0 +1,2655 @@
+<?xml version="1.0" encoding="utf-8"?>
+<wsdl:definitions xmlns:soap="http://schemas.xmlsoap.org/wsdl/soap/" xmlns:soapenc="http://schemas.xmlsoap.org/soap/encoding/" xmlns:tm="http://microsoft.com/wsdl/mime/textMatching/" xmlns:mime="http://schemas.xmlsoap.org/wsdl/mime/" xmlns:tns="http://tempuri.org/" xmlns:http="http://schemas.xmlsoap.org/wsdl/http/" xmlns:s="http://www.w3.org/2001/XMLSchema" xmlns:soap12="http://schemas.xmlsoap.org/wsdl/soap12/" targetNamespace="http://tempuri.org/" xmlns:wsdl="http://schemas.xmlsoap.org/wsdl/">
+  <wsdl:types>
+    <s:schema elementFormDefault="qualified" targetNamespace="http://tempuri.org/">
+      <s:element name="ValidateUserLogin">
+        <s:complexType>
+          <s:sequence>
+            <s:element minOccurs="0" maxOccurs="1" name="pstrTrialName" type="s:string" />
+            <s:element minOccurs="0" maxOccurs="1" name="pstrLoginId" type="s:string" />
+            <s:element minOccurs="0" maxOccurs="1" name="pstrPassword" type="s:string" />
+            <s:element minOccurs="0" maxOccurs="1" name="pstrExist" type="s:string" />
+            <s:element minOccurs="0" maxOccurs="1" name="pstrLanguage" type="s:string" />
+          </s:sequence>
+        </s:complexType>
+      </s:element>
+      <s:element name="ValidateUserLoginResponse">
+        <s:complexType>
+          <s:sequence>
+            <s:element minOccurs="0" maxOccurs="1" name="ValidateUserLoginResult" type="tns:ValidateUser" />
+          </s:sequence>
+        </s:complexType>
+      </s:element>
+      <s:complexType name="ValidateUser">
+        <s:sequence>
+          <s:element minOccurs="0" maxOccurs="1" name="Status" type="s:string" />
+          <s:element minOccurs="0" maxOccurs="1" name="Message" type="s:string" />
+          <s:element minOccurs="0" maxOccurs="1" name="strflag" type="s:string" />
+          <s:element minOccurs="1" maxOccurs="1" name="intLoginAttempts" type="s:int" />
+          <s:element minOccurs="1" maxOccurs="1" name="intPwdWarningDays" type="s:int" />
+          <s:element minOccurs="1" maxOccurs="1" name="intSession" type="s:int" />
+          <s:element minOccurs="0" maxOccurs="1" name="strRedirectUrl" type="s:string" />
+          <s:element minOccurs="0" maxOccurs="1" name="SessionId" type="s:string" />
+        </s:sequence>
+      </s:complexType>
+      <s:element name="UserInformation">
+        <s:complexType>
+          <s:sequence>
+            <s:element minOccurs="0" maxOccurs="1" name="pstrTrialName" type="s:string" />
+            <s:element minOccurs="0" maxOccurs="1" name="pstrLoginId" type="s:string" />
+          </s:sequence>
+        </s:complexType>
+      </s:element>
+      <s:element name="UserInformationResponse">
+        <s:complexType>
+          <s:sequence>
+            <s:element minOccurs="0" maxOccurs="1" name="UserInformationResult" type="tns:UserInfo" />
+          </s:sequence>
+        </s:complexType>
+      </s:element>
+      <s:complexType name="UserInfo">
+        <s:sequence>
+          <s:element minOccurs="0" maxOccurs="1" name="FirstName" type="s:string" />
+          <s:element minOccurs="0" maxOccurs="1" name="LastName" type="s:string" />
+          <s:element minOccurs="1" maxOccurs="1" name="RoleId" type="s:int" />
+        </s:sequence>
+      </s:complexType>
+      <s:element name="VersionInformation">
+        <s:complexType />
+      </s:element>
+      <s:element name="VersionInformationResponse">
+        <s:complexType>
+          <s:sequence>
+            <s:element minOccurs="0" maxOccurs="1" name="VersionInformationResult" type="tns:VersionInfo" />
+          </s:sequence>
+        </s:complexType>
+      </s:element>
+      <s:complexType name="VersionInfo">
+        <s:sequence>
+          <s:element minOccurs="0" maxOccurs="1" name="Version" type="s:string" />
+          <s:element minOccurs="0" maxOccurs="1" name="ReleaseDate" type="s:string" />
+        </s:sequence>
+      </s:complexType>
+      <s:element name="GetTrialType">
+        <s:complexType>
+          <s:sequence>
+            <s:element minOccurs="0" maxOccurs="1" name="pstrTrialName" type="s:string" />
+          </s:sequence>
+        </s:complexType>
+      </s:element>
+      <s:element name="GetTrialTypeResponse">
+        <s:complexType>
+          <s:sequence>
+            <s:element minOccurs="0" maxOccurs="1" name="GetTrialTypeResult" type="tns:strSingleOutput" />
+          </s:sequence>
+        </s:complexType>
+      </s:element>
+      <s:complexType name="strSingleOutput">
+        <s:sequence>
+          <s:element minOccurs="0" maxOccurs="1" name="strOutput" type="s:string" />
+        </s:sequence>
+      </s:complexType>
+      <s:element name="PortalProcess">
+        <s:complexType>
+          <s:sequence>
+            <s:element minOccurs="0" maxOccurs="1" name="pstrTrialName" type="s:string" />
+            <s:element minOccurs="0" maxOccurs="1" name="pstrLoginID" type="s:string" />
+            <s:element minOccurs="0" maxOccurs="1" name="pstrSubjectType" type="s:string" />
+          </s:sequence>
+        </s:complexType>
+      </s:element>
+      <s:element name="PortalProcessResponse">
+        <s:complexType>
+          <s:sequence>
+            <s:element minOccurs="0" maxOccurs="1" name="PortalProcessResult" type="tns:ArrayOfDashBoardAllProcess" />
+          </s:sequence>
+        </s:complexType>
+      </s:element>
+      <s:complexType name="ArrayOfDashBoardAllProcess">
+        <s:sequence>
+          <s:element minOccurs="0" maxOccurs="unbounded" name="DashBoardAllProcess" nillable="true" type="tns:DashBoardAllProcess" />
+        </s:sequence>
+      </s:complexType>
+      <s:complexType name="DashBoardAllProcess">
+        <s:sequence>
+          <s:element minOccurs="0" maxOccurs="1" name="QueryStatus" type="tns:ArrayOfQueryStatus" />
+          <s:element minOccurs="0" maxOccurs="1" name="SiteStatus" type="tns:ArrayOfSiteStatus" />
+          <s:element minOccurs="0" maxOccurs="1" name="SubjectStatus" type="tns:ArrayOfSubjectStatus" />
+          <s:element minOccurs="0" maxOccurs="1" name="MessagaCount" type="tns:ArrayOfMessagaCount" />
+        </s:sequence>
+      </s:complexType>
+      <s:complexType name="ArrayOfQueryStatus">
+        <s:sequence>
+          <s:element minOccurs="0" maxOccurs="unbounded" name="QueryStatus" nillable="true" type="tns:QueryStatus" />
+        </s:sequence>
+      </s:complexType>
+      <s:complexType name="QueryStatus">
+        <s:sequence>
+          <s:element minOccurs="0" maxOccurs="1" name="QueryReview" type="s:string" />
+          <s:element minOccurs="0" maxOccurs="1" name="QueryToAnswer" type="s:string" />
+          <s:element minOccurs="0" maxOccurs="1" name="QueryToApprove" type="s:string" />
+          <s:element minOccurs="0" maxOccurs="1" name="QueryToCommit" type="s:string" />
+          <s:element minOccurs="0" maxOccurs="1" name="QueryToPrint" type="s:string" />
+          <s:element minOccurs="0" maxOccurs="1" name="QueryToQC" type="s:string" />
+        </s:sequence>
+      </s:complexType>
+      <s:complexType name="ArrayOfSiteStatus">
+        <s:sequence>
+          <s:element minOccurs="0" maxOccurs="unbounded" name="SiteStatus" nillable="true" type="tns:SiteStatus" />
+        </s:sequence>
+      </s:complexType>
+      <s:complexType name="SiteStatus">
+        <s:sequence>
+          <s:element minOccurs="0" maxOccurs="1" name="SiteActive" type="s:string" />
+          <s:element minOccurs="0" maxOccurs="1" name="SiteClosed" type="s:string" />
+          <s:element minOccurs="0" maxOccurs="1" name="SiteEnrollment" type="s:string" />
+          <s:element minOccurs="0" maxOccurs="1" name="SiteOpen" type="s:string" />
+        </s:sequence>
+      </s:complexType>
+      <s:complexType name="ArrayOfSubjectStatus">
+        <s:sequence>
+          <s:element minOccurs="0" maxOccurs="unbounded" name="SubjectStatus" nillable="true" type="tns:SubjectStatus" />
+        </s:sequence>
+      </s:complexType>
+      <s:complexType name="SubjectStatus">
+        <s:sequence>
+          <s:element minOccurs="0" maxOccurs="1" name="SubjectEdcScreening" type="s:string" />
+          <s:element minOccurs="0" maxOccurs="1" name="SubjectEdcScreenFailure" type="s:string" />
+          <s:element minOccurs="0" maxOccurs="1" name="SubjectEdcEnrolled" type="s:string" />
+          <s:element minOccurs="0" maxOccurs="1" name="SubjectEDCCompletedSubject" type="s:string" />
+          <s:element minOccurs="0" maxOccurs="1" name="SubjectEdcSignatureRequired" type="s:string" />
+          <s:element minOccurs="0" maxOccurs="1" name="SubjectEdcSigned" type="s:string" />
+          <s:element minOccurs="0" maxOccurs="1" name="SubjectEdcVisitReminder" type="s:string" />
+          <s:element minOccurs="0" maxOccurs="1" name="SubjectPaperEnrolled" type="s:string" />
+          <s:element minOccurs="0" maxOccurs="1" name="SubjectPaperCompleted" type="s:string" />
+        </s:sequence>
+      </s:complexType>
+      <s:complexType name="ArrayOfMessagaCount">
+        <s:sequence>
+          <s:element minOccurs="0" maxOccurs="unbounded" name="MessagaCount" nillable="true" type="tns:MessagaCount" />
+        </s:sequence>
+      </s:complexType>
+      <s:complexType name="MessagaCount">
+        <s:sequence>
+          <s:element minOccurs="0" maxOccurs="1" name="UnreadMessage" type="s:string" />
+        </s:sequence>
+      </s:complexType>
+      <s:element name="GetSiteList">
+        <s:complexType>
+          <s:sequence>
+            <s:element minOccurs="0" maxOccurs="1" name="pstrTrialName" type="s:string" />
+            <s:element minOccurs="0" maxOccurs="1" name="pstrLoginID" type="s:string" />
+            <s:element minOccurs="1" maxOccurs="1" name="pintStartNum" type="s:int" />
+            <s:element minOccurs="1" maxOccurs="1" name="pintEndNum" type="s:int" />
+          </s:sequence>
+        </s:complexType>
+      </s:element>
+      <s:element name="GetSiteListResponse">
+        <s:complexType>
+          <s:sequence>
+            <s:element minOccurs="0" maxOccurs="1" name="GetSiteListResult" type="tns:ArrayOfSite" />
+          </s:sequence>
+        </s:complexType>
+      </s:element>
+      <s:complexType name="ArrayOfSite">
+        <s:sequence>
+          <s:element minOccurs="0" maxOccurs="unbounded" name="Site" nillable="true" type="tns:Site" />
+        </s:sequence>
+      </s:complexType>
+      <s:complexType name="Site">
+        <s:sequence>
+          <s:element minOccurs="0" maxOccurs="1" name="SiteId" type="s:string" />
+          <s:element minOccurs="0" maxOccurs="1" name="SiteIdentifier" type="s:string" />
+          <s:element minOccurs="0" maxOccurs="1" name="Version" type="s:string" />
+          <s:element minOccurs="0" maxOccurs="1" name="Status" type="s:string" />
+          <s:element minOccurs="0" maxOccurs="1" name="InvestigatorName" type="s:string" />
+          <s:element minOccurs="0" maxOccurs="1" name="RANK" type="s:string" />
+        </s:sequence>
+      </s:complexType>
+      <s:element name="GetUserList">
+        <s:complexType>
+          <s:sequence>
+            <s:element minOccurs="0" maxOccurs="1" name="pstrTrialName" type="s:string" />
+            <s:element minOccurs="0" maxOccurs="1" name="pstrAdditionalWhereCondition" type="s:string" />
+            <s:element minOccurs="0" maxOccurs="1" name="pstrSortExpression" type="s:string" />
+            <s:element minOccurs="1" maxOccurs="1" name="pintStartNum" type="s:int" />
+            <s:element minOccurs="1" maxOccurs="1" name="pintEndNum" type="s:int" />
+          </s:sequence>
+        </s:complexType>
+      </s:element>
+      <s:element name="GetUserListResponse">
+        <s:complexType>
+          <s:sequence>
+            <s:element minOccurs="0" maxOccurs="1" name="GetUserListResult" type="tns:ArrayOfUserData" />
+          </s:sequence>
+        </s:complexType>
+      </s:element>
+      <s:complexType name="ArrayOfUserData">
+        <s:sequence>
+          <s:element minOccurs="0" maxOccurs="unbounded" name="UserData" nillable="true" type="tns:UserData" />
+        </s:sequence>
+      </s:complexType>
+      <s:complexType name="UserData">
+        <s:sequence>
+          <s:element minOccurs="0" maxOccurs="1" name="NewUserLoginId" type="s:string" />
+          <s:element minOccurs="0" maxOccurs="1" name="FirstName" type="s:string" />
+          <s:element minOccurs="0" maxOccurs="1" name="LastName" type="s:string" />
+          <s:element minOccurs="0" maxOccurs="1" name="RoleName" type="s:string" />
+          <s:element minOccurs="0" maxOccurs="1" name="Status" type="s:string" />
+        </s:sequence>
+      </s:complexType>
+      <s:element name="ValidateUserName">
+        <s:complexType>
+          <s:sequence>
+            <s:element minOccurs="0" maxOccurs="1" name="pstrTrialName" type="s:string" />
+            <s:element minOccurs="0" maxOccurs="1" name="pstrUserName" type="s:string" />
+            <s:element minOccurs="0" maxOccurs="1" name="pstrLanguage" type="s:string" />
+          </s:sequence>
+        </s:complexType>
+      </s:element>
+      <s:element name="ValidateUserNameResponse">
+        <s:complexType>
+          <s:sequence>
+            <s:element minOccurs="0" maxOccurs="1" name="ValidateUserNameResult" type="tns:SecretQuestion" />
+          </s:sequence>
+        </s:complexType>
+      </s:element>
+      <s:complexType name="SecretQuestion">
+        <s:sequence>
+          <s:element minOccurs="0" maxOccurs="1" name="Status" type="s:string" />
+          <s:element minOccurs="0" maxOccurs="1" name="Message" type="s:string" />
+          <s:element minOccurs="0" maxOccurs="1" name="FirstSecretQuestion" type="s:string" />
+          <s:element minOccurs="0" maxOccurs="1" name="SecondSecretQuestion" type="s:string" />
+        </s:sequence>
+      </s:complexType>
+      <s:element name="GetSecretQuestions">
+        <s:complexType>
+          <s:sequence>
+            <s:element minOccurs="0" maxOccurs="1" name="pstrTrialName" type="s:string" />
+            <s:element minOccurs="0" maxOccurs="1" name="pstrUserName" type="s:string" />
+            <s:element minOccurs="0" maxOccurs="1" name="objSecretQuestionAnswer" type="tns:SecretQuestion" />
+          </s:sequence>
+        </s:complexType>
+      </s:element>
+      <s:element name="GetSecretQuestionsResponse">
+        <s:complexType>
+          <s:sequence>
+            <s:element minOccurs="0" maxOccurs="1" name="objSecretQuestionAnswer" type="tns:SecretQuestion" />
+          </s:sequence>
+        </s:complexType>
+      </s:element>
+      <s:element name="ValidateSecretQuestionAnswer">
+        <s:complexType>
+          <s:sequence>
+            <s:element minOccurs="0" maxOccurs="1" name="pstrTrialName" type="s:string" />
+            <s:element minOccurs="0" maxOccurs="1" name="pstrUserName" type="s:string" />
+            <s:element minOccurs="0" maxOccurs="1" name="pstrSecretAnswer1" type="s:string" />
+            <s:element minOccurs="0" maxOccurs="1" name="pstrSecretAnswer2" type="s:string" />
+          </s:sequence>
+        </s:complexType>
+      </s:element>
+      <s:element name="ValidateSecretQuestionAnswerResponse">
+        <s:complexType>
+          <s:sequence>
+            <s:element minOccurs="0" maxOccurs="1" name="ValidateSecretQuestionAnswerResult" type="tns:ValidateStatusMessage" />
+          </s:sequence>
+        </s:complexType>
+      </s:element>
+      <s:complexType name="ValidateStatusMessage">
+        <s:sequence>
+          <s:element minOccurs="0" maxOccurs="1" name="Status" type="s:string" />
+          <s:element minOccurs="0" maxOccurs="1" name="Message" type="s:string" />
+        </s:sequence>
+      </s:complexType>
+      <s:element name="IsLMSActive">
+        <s:complexType>
+          <s:sequence>
+            <s:element minOccurs="0" maxOccurs="1" name="pstrTrialName" type="s:string" />
+          </s:sequence>
+        </s:complexType>
+      </s:element>
+      <s:element name="IsLMSActiveResponse">
+        <s:complexType>
+          <s:sequence>
+            <s:element minOccurs="0" maxOccurs="1" name="IsLMSActiveResult" type="tns:ValidateStatusMessage" />
+          </s:sequence>
+        </s:complexType>
+      </s:element>
+      <s:element name="UpdateUserPassword">
+        <s:complexType>
+          <s:sequence>
+            <s:element minOccurs="0" maxOccurs="1" name="pstrTrialName" type="s:string" />
+            <s:element minOccurs="0" maxOccurs="1" name="pstrUserName" type="s:string" />
+            <s:element minOccurs="0" maxOccurs="1" name="pstrNewPassword" type="s:string" />
+          </s:sequence>
+        </s:complexType>
+      </s:element>
+      <s:element name="UpdateUserPasswordResponse">
+        <s:complexType>
+          <s:sequence>
+            <s:element minOccurs="0" maxOccurs="1" name="UpdateUserPasswordResult" type="tns:ValidateStatusMessage" />
+          </s:sequence>
+        </s:complexType>
+      </s:element>
+      <s:element name="GetOptionalSectionList">
+        <s:complexType>
+          <s:sequence>
+            <s:element minOccurs="0" maxOccurs="1" name="pstrTrialName" type="s:string" />
+          </s:sequence>
+        </s:complexType>
+      </s:element>
+      <s:element name="GetOptionalSectionListResponse">
+        <s:complexType>
+          <s:sequence>
+            <s:element minOccurs="0" maxOccurs="1" name="GetOptionalSectionListResult" type="tns:ArrayOfOptionalSites" />
+          </s:sequence>
+        </s:complexType>
+      </s:element>
+      <s:complexType name="ArrayOfOptionalSites">
+        <s:sequence>
+          <s:element minOccurs="0" maxOccurs="unbounded" name="OptionalSites" nillable="true" type="tns:OptionalSites" />
+        </s:sequence>
+      </s:complexType>
+      <s:complexType name="OptionalSites">
+        <s:sequence>
+          <s:element minOccurs="0" maxOccurs="1" name="SECTIONID" type="s:string" />
+          <s:element minOccurs="0" maxOccurs="1" name="SECTIONNAME" type="s:string" />
+          <s:element minOccurs="0" maxOccurs="1" name="SECTIONLABEL" type="s:string" />
+          <s:element minOccurs="0" maxOccurs="1" name="RANK" type="s:string" />
+        </s:sequence>
+      </s:complexType>
+      <s:element name="CreateNewSite">
+        <s:complexType>
+          <s:sequence>
+            <s:element minOccurs="0" maxOccurs="1" name="pstrTrialName" type="s:string" />
+            <s:element minOccurs="0" maxOccurs="1" name="pstrLoginId" type="s:string" />
+            <s:element minOccurs="0" maxOccurs="1" name="pstrSiteType" type="s:string" />
+            <s:element minOccurs="0" maxOccurs="1" name="pstrInvestigatorName" type="s:string" />
+            <s:element minOccurs="0" maxOccurs="1" name="pstrSiteName" type="s:string" />
+            <s:element minOccurs="0" maxOccurs="1" name="pstrSiteIdentifier" type="s:string" />
+            <s:element minOccurs="0" maxOccurs="1" name="pstrTrialExp" type="s:string" />
+            <s:element minOccurs="0" maxOccurs="1" name="pstrAddress1" type="s:string" />
+            <s:element minOccurs="0" maxOccurs="1" name="pstrAddress2" type="s:string" />
+            <s:element minOccurs="0" maxOccurs="1" name="pstrCity" type="s:string" />
+            <s:element minOccurs="0" maxOccurs="1" name="pstrState" type="s:string" />
+            <s:element minOccurs="0" maxOccurs="1" name="pstrCountry" type="s:string" />
+            <s:element minOccurs="0" maxOccurs="1" name="pstrZipcode" type="s:string" />
+            <s:element minOccurs="0" maxOccurs="1" name="pstrWork" type="s:string" />
+            <s:element minOccurs="0" maxOccurs="1" name="pstrFax" type="s:string" />
+            <s:element minOccurs="0" maxOccurs="1" name="pstrOther" type="s:string" />
+            <s:element minOccurs="0" maxOccurs="1" name="pstrFirstName" type="s:string" />
+            <s:element minOccurs="0" maxOccurs="1" name="pstrLastName" type="s:string" />
+            <s:element minOccurs="0" maxOccurs="1" name="pstrTitle" type="s:string" />
+            <s:element minOccurs="0" maxOccurs="1" name="pstrEmail" type="s:string" />
+            <s:element minOccurs="0" maxOccurs="1" name="pstrWork2" type="s:string" />
+            <s:element minOccurs="0" maxOccurs="1" name="pstrFax2" type="s:string" />
+            <s:element minOccurs="0" maxOccurs="1" name="pstrMobile" type="s:string" />
+            <s:element minOccurs="0" maxOccurs="1" name="pstrOther2" type="s:string" />
+            <s:element minOccurs="0" maxOccurs="1" name="pstrOptionalSections" type="s:string" />
+          </s:sequence>
+        </s:complexType>
+      </s:element>
+      <s:element name="CreateNewSiteResponse">
+        <s:complexType>
+          <s:sequence>
+            <s:element minOccurs="0" maxOccurs="1" name="CreateNewSiteResult" type="tns:ValidateStatusMessage" />
+          </s:sequence>
+        </s:complexType>
+      </s:element>
+      <s:element name="UpdateSite">
+        <s:complexType>
+          <s:sequence>
+            <s:element minOccurs="0" maxOccurs="1" name="pstrTrialName" type="s:string" />
+            <s:element minOccurs="0" maxOccurs="1" name="pstrSiteId" type="s:string" />
+            <s:element minOccurs="0" maxOccurs="1" name="pstrStatus" type="s:string" />
+            <s:element minOccurs="0" maxOccurs="1" name="pstrInvestigatorName" type="s:string" />
+            <s:element minOccurs="0" maxOccurs="1" name="pstrSiteName" type="s:string" />
+            <s:element minOccurs="0" maxOccurs="1" name="pstrSiteIdentifier" type="s:string" />
+            <s:element minOccurs="0" maxOccurs="1" name="pstrTrialExp" type="s:string" />
+            <s:element minOccurs="0" maxOccurs="1" name="pstrAddress1" type="s:string" />
+            <s:element minOccurs="0" maxOccurs="1" name="pstrAddress2" type="s:string" />
+            <s:element minOccurs="0" maxOccurs="1" name="pstrCity" type="s:string" />
+            <s:element minOccurs="0" maxOccurs="1" name="pstrState" type="s:string" />
+            <s:element minOccurs="0" maxOccurs="1" name="pstrCountry" type="s:string" />
+            <s:element minOccurs="0" maxOccurs="1" name="pstrZipcode" type="s:string" />
+            <s:element minOccurs="0" maxOccurs="1" name="pstrWork" type="s:string" />
+            <s:element minOccurs="0" maxOccurs="1" name="pstrFax" type="s:string" />
+            <s:element minOccurs="0" maxOccurs="1" name="pstrOther" type="s:string" />
+            <s:element minOccurs="0" maxOccurs="1" name="pstrFirstName" type="s:string" />
+            <s:element minOccurs="0" maxOccurs="1" name="pstrLastName" type="s:string" />
+            <s:element minOccurs="0" maxOccurs="1" name="pstrTitle" type="s:string" />
+            <s:element minOccurs="0" maxOccurs="1" name="pstrEmail" type="s:string" />
+            <s:element minOccurs="0" maxOccurs="1" name="pstrWork2" type="s:string" />
+            <s:element minOccurs="0" maxOccurs="1" name="pstrFax2" type="s:string" />
+            <s:element minOccurs="0" maxOccurs="1" name="pstrMobile" type="s:string" />
+            <s:element minOccurs="0" maxOccurs="1" name="pstrOther2" type="s:string" />
+            <s:element minOccurs="0" maxOccurs="1" name="pstrOptionalSections" type="s:string" />
+          </s:sequence>
+        </s:complexType>
+      </s:element>
+      <s:element name="UpdateSiteResponse">
+        <s:complexType>
+          <s:sequence>
+            <s:element minOccurs="0" maxOccurs="1" name="UpdateSiteResult" type="tns:ValidateStatusMessage" />
+          </s:sequence>
+        </s:complexType>
+      </s:element>
+      <s:element name="DeleteSite">
+        <s:complexType>
+          <s:sequence>
+            <s:element minOccurs="0" maxOccurs="1" name="pstrTrialName" type="s:string" />
+            <s:element minOccurs="0" maxOccurs="1" name="pstrLanguage" type="s:string" />
+            <s:element minOccurs="0" maxOccurs="1" name="pstrSiteId" type="s:string" />
+          </s:sequence>
+        </s:complexType>
+      </s:element>
+      <s:element name="DeleteSiteResponse">
+        <s:complexType>
+          <s:sequence>
+            <s:element minOccurs="0" maxOccurs="1" name="DeleteSiteResult" type="tns:ValidateStatusMessage" />
+          </s:sequence>
+        </s:complexType>
+      </s:element>
+      <s:element name="UpdateUserInfo">
+        <s:complexType>
+          <s:sequence>
+            <s:element minOccurs="0" maxOccurs="1" name="pstrTrialName" type="s:string" />
+            <s:element minOccurs="0" maxOccurs="1" name="pstrLanguage" type="s:string" />
+            <s:element minOccurs="0" maxOccurs="1" name="pstrUserLoginId" type="s:string" />
+            <s:element minOccurs="0" maxOccurs="1" name="pstrFirstName" type="s:string" />
+            <s:element minOccurs="0" maxOccurs="1" name="pstrLastName" type="s:string" />
+            <s:element minOccurs="0" maxOccurs="1" name="pstrTitle" type="s:string" />
+            <s:element minOccurs="0" maxOccurs="1" name="pstrImage" type="s:string" />
+            <s:element minOccurs="0" maxOccurs="1" name="pstrEMail" type="s:string" />
+            <s:element minOccurs="0" maxOccurs="1" name="pstrWorkPhone" type="s:string" />
+            <s:element minOccurs="0" maxOccurs="1" name="pstrOtherPhone" type="s:string" />
+            <s:element minOccurs="0" maxOccurs="1" name="pstrFax" type="s:string" />
+            <s:element minOccurs="0" maxOccurs="1" name="pstrNewuserLoginId" type="s:string" />
+            <s:element minOccurs="0" maxOccurs="1" name="pstrPassword" type="s:string" />
+            <s:element minOccurs="0" maxOccurs="1" name="pstrConfirmPassword" type="s:string" />
+            <s:element minOccurs="0" maxOccurs="1" name="pstrRole" type="s:string" />
+            <s:element minOccurs="0" maxOccurs="1" name="pstrAssignSiteType" type="s:string" />
+            <s:element minOccurs="0" maxOccurs="1" name="pstrSelectedSites" type="s:string" />
+            <s:element minOccurs="0" maxOccurs="1" name="pstrSelectedSiteIds" type="s:string" />
+            <s:element minOccurs="0" maxOccurs="1" name="pstrExcludeSites" type="s:string" />
+            <s:element minOccurs="0" maxOccurs="1" name="pstrTimeZone" type="s:string" />
+            <s:element minOccurs="0" maxOccurs="1" name="pstrLMS" type="s:string" />
+            <s:element minOccurs="0" maxOccurs="1" name="pstrUserType" type="s:string" />
+            <s:element minOccurs="0" maxOccurs="1" name="pstrSelectSubject" type="s:string" />
+            <s:element minOccurs="0" maxOccurs="1" name="pstrselectSubjectIds" type="s:string" />
+            <s:element minOccurs="0" maxOccurs="1" name="pstrUserstatus" type="s:string" />
+          </s:sequence>
+        </s:complexType>
+      </s:element>
+      <s:element name="UpdateUserInfoResponse">
+        <s:complexType>
+          <s:sequence>
+            <s:element minOccurs="0" maxOccurs="1" name="UpdateUserInfoResult" type="tns:ValidateStatusMessage" />
+          </s:sequence>
+        </s:complexType>
+      </s:element>
+      <s:element name="GetSiteInfo">
+        <s:complexType>
+          <s:sequence>
+            <s:element minOccurs="0" maxOccurs="1" name="pstrTrialName" type="s:string" />
+            <s:element minOccurs="0" maxOccurs="1" name="pstrSiteId" type="s:string" />
+          </s:sequence>
+        </s:complexType>
+      </s:element>
+      <s:element name="GetSiteInfoResponse">
+        <s:complexType>
+          <s:sequence>
+            <s:element minOccurs="0" maxOccurs="1" name="GetSiteInfoResult" type="tns:SiteInfo" />
+          </s:sequence>
+        </s:complexType>
+      </s:element>
+      <s:complexType name="SiteInfo">
+        <s:sequence>
+          <s:element minOccurs="0" maxOccurs="1" name="SiteId" type="s:string" />
+          <s:element minOccurs="0" maxOccurs="1" name="SiteName" type="s:string" />
+          <s:element minOccurs="0" maxOccurs="1" name="SiteTrailExp" type="s:string" />
+          <s:element minOccurs="0" maxOccurs="1" name="SiteStatus" type="s:string" />
+          <s:element minOccurs="0" maxOccurs="1" name="SiteIdentifier" type="s:string" />
+          <s:element minOccurs="0" maxOccurs="1" name="SiteInvName" type="s:string" />
+          <s:element minOccurs="0" maxOccurs="1" name="SiteCity" type="s:string" />
+          <s:element minOccurs="0" maxOccurs="1" name="SiteState" type="s:string" />
+          <s:element minOccurs="0" maxOccurs="1" name="SiteCountry" type="s:string" />
+          <s:element minOccurs="0" maxOccurs="1" name="SiteZipCode" type="s:string" />
+          <s:element minOccurs="0" maxOccurs="1" name="SitePhone" type="s:string" />
+          <s:element minOccurs="0" maxOccurs="1" name="SiteFaxNo" type="s:string" />
+          <s:element minOccurs="0" maxOccurs="1" name="SiteOtherPhone" type="s:string" />
+          <s:element minOccurs="0" maxOccurs="1" name="SiteCpFirstName" type="s:string" />
+          <s:element minOccurs="0" maxOccurs="1" name="SiteCpLastName" type="s:string" />
+          <s:element minOccurs="0" maxOccurs="1" name="SiteCpOtherPhone" type="s:string" />
+          <s:element minOccurs="0" maxOccurs="1" name="SiteCpWorkPhone" type="s:string" />
+          <s:element minOccurs="0" maxOccurs="1" name="SiteCpMobile" type="s:string" />
+          <s:element minOccurs="0" maxOccurs="1" name="SiteCpFaxNo" type="s:string" />
+          <s:element minOccurs="0" maxOccurs="1" name="SiteCpEMail" type="s:string" />
+          <s:element minOccurs="0" maxOccurs="1" name="SiteCpTitle" type="s:string" />
+          <s:element minOccurs="0" maxOccurs="1" name="SiteType" type="s:string" />
+          <s:element minOccurs="0" maxOccurs="1" name="SiteAddress1" type="s:string" />
+          <s:element minOccurs="0" maxOccurs="1" name="SiteAddress2" type="s:string" />
+          <s:element minOccurs="1" maxOccurs="1" name="SubjectSiteCount" type="s:int" />
+          <s:element minOccurs="0" maxOccurs="1" name="OptionalSectionText" type="s:string" />
+          <s:element minOccurs="0" maxOccurs="1" name="OptionalSectionsValue" type="s:string" />
+        </s:sequence>
+      </s:complexType>
+      <s:element name="GetUserInfo">
+        <s:complexType>
+          <s:sequence>
+            <s:element minOccurs="0" maxOccurs="1" name="pstrTrialName" type="s:string" />
+            <s:element minOccurs="0" maxOccurs="1" name="pstrLoginID" type="s:string" />
+          </s:sequence>
+        </s:complexType>
+      </s:element>
+      <s:element name="GetUserInfoResponse">
+        <s:complexType>
+          <s:sequence>
+            <s:element minOccurs="0" maxOccurs="1" name="GetUserInfoResult" type="tns:UserDetails" />
+          </s:sequence>
+        </s:complexType>
+      </s:element>
+      <s:complexType name="UserDetails">
+        <s:sequence>
+          <s:element minOccurs="0" maxOccurs="1" name="NewUserLoginId" type="s:string" />
+          <s:element minOccurs="0" maxOccurs="1" name="UserFirstName" type="s:string" />
+          <s:element minOccurs="0" maxOccurs="1" name="UserLastName" type="s:string" />
+          <s:element minOccurs="0" maxOccurs="1" name="Title" type="s:string" />
+          <s:element minOccurs="0" maxOccurs="1" name="Email" type="s:string" />
+          <s:element minOccurs="0" maxOccurs="1" name="UserMobile" type="s:string" />
+          <s:element minOccurs="0" maxOccurs="1" name="UserFax" type="s:string" />
+          <s:element minOccurs="0" maxOccurs="1" name="UserWorkPhone" type="s:string" />
+          <s:element minOccurs="0" maxOccurs="1" name="Password" type="s:string" />
+          <s:element minOccurs="0" maxOccurs="1" name="UserStatus" type="s:string" />
+          <s:element minOccurs="0" maxOccurs="1" name="AssignRoleID" type="s:string" />
+          <s:element minOccurs="0" maxOccurs="1" name="AssignRoleName" type="s:string" />
+          <s:element minOccurs="0" maxOccurs="1" name="AssignSiteType" type="s:string" />
+          <s:element minOccurs="0" maxOccurs="1" name="AssignSiteName" type="s:string" />
+          <s:element minOccurs="0" maxOccurs="1" name="AssignSiteId" type="s:string" />
+          <s:element minOccurs="0" maxOccurs="1" name="ExcludeSiteName" type="s:string" />
+          <s:element minOccurs="0" maxOccurs="1" name="ExcludeSiteId" type="s:string" />
+          <s:element minOccurs="0" maxOccurs="1" name="TimeZone" type="s:string" />
+          <s:element minOccurs="0" maxOccurs="1" name="LMSStatus" type="s:string" />
+          <s:element minOccurs="0" maxOccurs="1" name="UserType" type="s:string" />
+          <s:element minOccurs="0" maxOccurs="1" name="SelectedSubject" type="s:string" />
+          <s:element minOccurs="0" maxOccurs="1" name="SelectedSubjectId" type="s:string" />
+        </s:sequence>
+      </s:complexType>
+      <s:element name="LogoutSession">
+        <s:complexType>
+          <s:sequence>
+            <s:element minOccurs="0" maxOccurs="1" name="pstrTrialName" type="s:string" />
+            <s:element minOccurs="0" maxOccurs="1" name="pstrLoginId" type="s:string" />
+            <s:element minOccurs="0" maxOccurs="1" name="pstrSessionID" type="s:string" />
+          </s:sequence>
+        </s:complexType>
+      </s:element>
+      <s:element name="LogoutSessionResponse">
+        <s:complexType>
+          <s:sequence>
+            <s:element minOccurs="0" maxOccurs="1" name="LogoutSessionResult" type="tns:clsStatus" />
+          </s:sequence>
+        </s:complexType>
+      </s:element>
+      <s:complexType name="clsStatus">
+        <s:sequence>
+          <s:element minOccurs="0" maxOccurs="1" name="Status" type="s:string" />
+        </s:sequence>
+      </s:complexType>
+      <s:element name="SessionExpiryTime">
+        <s:complexType>
+          <s:sequence>
+            <s:element minOccurs="0" maxOccurs="1" name="pstrTrialName" type="s:string" />
+          </s:sequence>
+        </s:complexType>
+      </s:element>
+      <s:element name="SessionExpiryTimeResponse">
+        <s:complexType>
+          <s:sequence>
+            <s:element minOccurs="0" maxOccurs="1" name="SessionExpiryTimeResult" type="tns:strSingleOutput" />
+          </s:sequence>
+        </s:complexType>
+      </s:element>
+      <s:element name="UpdatePassword">
+        <s:complexType>
+          <s:sequence>
+            <s:element minOccurs="0" maxOccurs="1" name="pstrTrialName" type="s:string" />
+            <s:element minOccurs="0" maxOccurs="1" name="pstrUserName" type="s:string" />
+            <s:element minOccurs="0" maxOccurs="1" name="pstrOldPassword" type="s:string" />
+            <s:element minOccurs="0" maxOccurs="1" name="pstrNewPassword" type="s:string" />
+            <s:element minOccurs="0" maxOccurs="1" name="strSecQuestion1" type="s:string" />
+            <s:element minOccurs="0" maxOccurs="1" name="strSecQuestion2" type="s:string" />
+            <s:element minOccurs="0" maxOccurs="1" name="strSecAnswer1" type="s:string" />
+            <s:element minOccurs="0" maxOccurs="1" name="strSecAnswer2" type="s:string" />
+          </s:sequence>
+        </s:complexType>
+      </s:element>
+      <s:element name="UpdatePasswordResponse">
+        <s:complexType>
+          <s:sequence>
+            <s:element minOccurs="0" maxOccurs="1" name="UpdatePasswordResult" type="tns:clsStatus" />
+          </s:sequence>
+        </s:complexType>
+      </s:element>
+      <s:element name="GetGlobalResource">
+        <s:complexType>
+          <s:sequence>
+            <s:element minOccurs="0" maxOccurs="1" name="pstrResourceId" type="s:string" />
+            <s:element minOccurs="0" maxOccurs="1" name="pstrLanguage" type="s:string" />
+          </s:sequence>
+        </s:complexType>
+      </s:element>
+      <s:element name="GetGlobalResourceResponse">
+        <s:complexType>
+          <s:sequence>
+            <s:element minOccurs="0" maxOccurs="1" name="GetGlobalResourceResult" type="tns:ArrayOfString" />
+          </s:sequence>
+        </s:complexType>
+      </s:element>
+      <s:complexType name="ArrayOfString">
+        <s:sequence>
+          <s:element minOccurs="0" maxOccurs="unbounded" name="string" nillable="true" type="s:string" />
+        </s:sequence>
+      </s:complexType>
+      <s:element name="GetAllTimeZone">
+        <s:complexType>
+          <s:sequence>
+            <s:element minOccurs="0" maxOccurs="1" name="pstrTrialName" type="s:string" />
+            <s:element minOccurs="0" maxOccurs="1" name="strLanguage" type="s:string" />
+            <s:element minOccurs="1" maxOccurs="1" name="intTimeZoneCnt" type="s:int" />
+          </s:sequence>
+        </s:complexType>
+      </s:element>
+      <s:element name="GetAllTimeZoneResponse">
+        <s:complexType>
+          <s:sequence>
+            <s:element minOccurs="0" maxOccurs="1" name="GetAllTimeZoneResult" type="tns:ArrayOfTimeZone" />
+          </s:sequence>
+        </s:complexType>
+      </s:element>
+      <s:complexType name="ArrayOfTimeZone">
+        <s:sequence>
+          <s:element minOccurs="0" maxOccurs="unbounded" name="TimeZone" nillable="true" type="tns:TimeZone" />
+        </s:sequence>
+      </s:complexType>
+      <s:complexType name="TimeZone">
+        <s:sequence>
+          <s:element minOccurs="0" maxOccurs="1" name="TimeZoneText" type="s:string" />
+          <s:element minOccurs="0" maxOccurs="1" name="TimeZoneValue" type="s:string" />
+        </s:sequence>
+      </s:complexType>
+      <s:element name="GetAllRoles">
+        <s:complexType>
+          <s:sequence>
+            <s:element minOccurs="0" maxOccurs="1" name="pstrTrialName" type="s:string" />
+          </s:sequence>
+        </s:complexType>
+      </s:element>
+      <s:element name="GetAllRolesResponse">
+        <s:complexType>
+          <s:sequence>
+            <s:element minOccurs="0" maxOccurs="1" name="GetAllRolesResult" type="tns:ArrayOfRole" />
+          </s:sequence>
+        </s:complexType>
+      </s:element>
+      <s:complexType name="ArrayOfRole">
+        <s:sequence>
+          <s:element minOccurs="0" maxOccurs="unbounded" name="Role" nillable="true" type="tns:Role" />
+        </s:sequence>
+      </s:complexType>
+      <s:complexType name="Role">
+        <s:sequence>
+          <s:element minOccurs="0" maxOccurs="1" name="RoleID" type="s:string" />
+          <s:element minOccurs="0" maxOccurs="1" name="RoleName" type="s:string" />
+        </s:sequence>
+      </s:complexType>
+      <s:element name="GetPrivilege">
+        <s:complexType>
+          <s:sequence>
+            <s:element minOccurs="0" maxOccurs="1" name="pstrTrialName" type="s:string" />
+            <s:element minOccurs="1" maxOccurs="1" name="pintRoleID" type="s:int" />
+            <s:element minOccurs="0" maxOccurs="1" name="pstrPrivilegeIds" type="s:string" />
+          </s:sequence>
+        </s:complexType>
+      </s:element>
+      <s:element name="GetPrivilegeResponse">
+        <s:complexType>
+          <s:sequence>
+            <s:element minOccurs="0" maxOccurs="1" name="GetPrivilegeResult" type="tns:ArrayOfAccessRights" />
+          </s:sequence>
+        </s:complexType>
+      </s:element>
+      <s:complexType name="ArrayOfAccessRights">
+        <s:sequence>
+          <s:element minOccurs="0" maxOccurs="unbounded" name="AccessRights" nillable="true" type="tns:AccessRights" />
+        </s:sequence>
+      </s:complexType>
+      <s:complexType name="AccessRights">
+        <s:sequence>
+          <s:element minOccurs="0" maxOccurs="1" name="PRIVILEGEID" type="s:string" />
+          <s:element minOccurs="0" maxOccurs="1" name="PERMISSION" type="s:string" />
+        </s:sequence>
+      </s:complexType>
+      <s:element name="GetGroupPriviledge">
+        <s:complexType>
+          <s:sequence>
+            <s:element minOccurs="0" maxOccurs="1" name="pstrTrialName" type="s:string" />
+            <s:element minOccurs="1" maxOccurs="1" name="pintRoleID" type="s:int" />
+            <s:element minOccurs="0" maxOccurs="1" name="pstrGroupIDs" type="s:string" />
+          </s:sequence>
+        </s:complexType>
+      </s:element>
+      <s:element name="GetGroupPriviledgeResponse">
+        <s:complexType>
+          <s:sequence>
+            <s:element minOccurs="0" maxOccurs="1" name="GetGroupPriviledgeResult" type="tns:ArrayOfAccessRights" />
+          </s:sequence>
+        </s:complexType>
+      </s:element>
+      <s:element name="GetGroupList">
+        <s:complexType>
+          <s:sequence>
+            <s:element minOccurs="0" maxOccurs="1" name="pstrTrialName" type="s:string" />
+            <s:element minOccurs="0" maxOccurs="1" name="pstrSortExpression" type="s:string" />
+          </s:sequence>
+        </s:complexType>
+      </s:element>
+      <s:element name="GetGroupListResponse">
+        <s:complexType>
+          <s:sequence>
+            <s:element minOccurs="0" maxOccurs="1" name="GetGroupListResult" type="tns:ArrayOfGroup" />
+          </s:sequence>
+        </s:complexType>
+      </s:element>
+      <s:complexType name="ArrayOfGroup">
+        <s:sequence>
+          <s:element minOccurs="0" maxOccurs="unbounded" name="Group" nillable="true" type="tns:Group" />
+        </s:sequence>
+      </s:complexType>
+      <s:complexType name="Group">
+        <s:sequence>
+          <s:element minOccurs="0" maxOccurs="1" name="GroupID" type="s:string" />
+          <s:element minOccurs="0" maxOccurs="1" name="GroupName" type="s:string" />
+          <s:element minOccurs="0" maxOccurs="1" name="SiteList" type="s:string" />
+          <s:element minOccurs="0" maxOccurs="1" name="Rank" type="s:string" />
+        </s:sequence>
+      </s:complexType>
+      <s:element name="SaveUserInfo">
+        <s:complexType>
+          <s:sequence>
+            <s:element minOccurs="0" maxOccurs="1" name="pstrTrialName" type="s:string" />
+            <s:element minOccurs="0" maxOccurs="1" name="pstrLanguage" type="s:string" />
+            <s:element minOccurs="0" maxOccurs="1" name="pstrUserLoginId" type="s:string" />
+            <s:element minOccurs="0" maxOccurs="1" name="pstrFirstName" type="s:string" />
+            <s:element minOccurs="0" maxOccurs="1" name="pstrLastName" type="s:string" />
+            <s:element minOccurs="0" maxOccurs="1" name="pstrTitle" type="s:string" />
+            <s:element minOccurs="0" maxOccurs="1" name="pstrImage" type="s:string" />
+            <s:element minOccurs="0" maxOccurs="1" name="pstrEMail" type="s:string" />
+            <s:element minOccurs="0" maxOccurs="1" name="pstrWorkPhone" type="s:string" />
+            <s:element minOccurs="0" maxOccurs="1" name="pstrOtherPhone" type="s:string" />
+            <s:element minOccurs="0" maxOccurs="1" name="pstrFax" type="s:string" />
+            <s:element minOccurs="0" maxOccurs="1" name="pstrNewuserLoginId" type="s:string" />
+            <s:element minOccurs="0" maxOccurs="1" name="pstrPassword" type="s:string" />
+            <s:element minOccurs="0" maxOccurs="1" name="pstrRole" type="s:string" />
+            <s:element minOccurs="0" maxOccurs="1" name="pstrAssignSiteType" type="s:string" />
+            <s:element minOccurs="0" maxOccurs="1" name="pstrSelectedSites" type="s:string" />
+            <s:element minOccurs="0" maxOccurs="1" name="pstrSelectedSiteIds" type="s:string" />
+            <s:element minOccurs="0" maxOccurs="1" name="pstrExcludeSites" type="s:string" />
+            <s:element minOccurs="0" maxOccurs="1" name="pstrTimeZone" type="s:string" />
+            <s:element minOccurs="0" maxOccurs="1" name="pstrLMS" type="s:string" />
+            <s:element minOccurs="0" maxOccurs="1" name="pstrUserType" type="s:string" />
+            <s:element minOccurs="0" maxOccurs="1" name="pstrSelectSubject" type="s:string" />
+            <s:element minOccurs="0" maxOccurs="1" name="pstrselectSubjectIds" type="s:string" />
+            <s:element minOccurs="0" maxOccurs="1" name="pstrUserstatus" type="s:string" />
+          </s:sequence>
+        </s:complexType>
+      </s:element>
+      <s:element name="SaveUserInfoResponse">
+        <s:complexType>
+          <s:sequence>
+            <s:element minOccurs="0" maxOccurs="1" name="SaveUserInfoResult" type="tns:ValidateStatusMessage" />
+          </s:sequence>
+        </s:complexType>
+      </s:element>
+      <s:element name="GetTrialLanguage">
+        <s:complexType>
+          <s:sequence>
+            <s:element minOccurs="0" maxOccurs="1" name="pstrTrialName" type="s:string" />
+          </s:sequence>
+        </s:complexType>
+      </s:element>
+      <s:element name="GetTrialLanguageResponse">
+        <s:complexType>
+          <s:sequence>
+            <s:element minOccurs="0" maxOccurs="1" name="GetTrialLanguageResult" type="tns:strSingleOutput" />
+          </s:sequence>
+        </s:complexType>
+      </s:element>
+      <s:element name="GetAllSecretQuestionFromConfigFile">
+        <s:complexType>
+          <s:sequence>
+            <s:element minOccurs="0" maxOccurs="1" name="pstrTrialName" type="s:string" />
+          </s:sequence>
+        </s:complexType>
+      </s:element>
+      <s:element name="GetAllSecretQuestionFromConfigFileResponse">
+        <s:complexType>
+          <s:sequence>
+            <s:element minOccurs="0" maxOccurs="1" name="GetAllSecretQuestionFromConfigFileResult" type="tns:ArrayOfListSecretQuestion" />
+          </s:sequence>
+        </s:complexType>
+      </s:element>
+      <s:complexType name="ArrayOfListSecretQuestion">
+        <s:sequence>
+          <s:element minOccurs="0" maxOccurs="unbounded" name="ListSecretQuestion" nillable="true" type="tns:ListSecretQuestion" />
+        </s:sequence>
+      </s:complexType>
+      <s:complexType name="ListSecretQuestion">
+        <s:sequence>
+          <s:element minOccurs="0" maxOccurs="1" name="SecretQuestion1" type="s:string" />
+          <s:element minOccurs="0" maxOccurs="1" name="SecretQuestion2" type="s:string" />
+          <s:element minOccurs="0" maxOccurs="1" name="SecQuesNumber" type="s:string" />
+        </s:sequence>
+      </s:complexType>
+      <s:element name="GetDataFromConfigFile">
+        <s:complexType>
+          <s:sequence>
+            <s:element minOccurs="0" maxOccurs="1" name="pstrTrialName" type="s:string" />
+            <s:element minOccurs="0" maxOccurs="1" name="strTagNames" type="s:string" />
+          </s:sequence>
+        </s:complexType>
+      </s:element>
+      <s:element name="GetDataFromConfigFileResponse">
+        <s:complexType>
+          <s:sequence>
+            <s:element minOccurs="0" maxOccurs="1" name="GetDataFromConfigFileResult" type="tns:ArrayOfString" />
+          </s:sequence>
+        </s:complexType>
+      </s:element>
+      <s:element name="TransformSREXML">
+        <s:complexType>
+          <s:sequence>
+            <s:element minOccurs="0" maxOccurs="1" name="pstrTrialName" type="s:string" />
+            <s:element minOccurs="0" maxOccurs="1" name="pstrCRFObjectID" type="s:string" />
+            <s:element minOccurs="0" maxOccurs="1" name="pstrVisitID" type="s:string" />
+            <s:element minOccurs="0" maxOccurs="1" name="pstrSectionID" type="s:string" />
+            <s:element minOccurs="0" maxOccurs="1" name="pstrVersionID" type="s:string" />
+            <s:element minOccurs="0" maxOccurs="1" name="strRoleID" type="s:string" />
+          </s:sequence>
+        </s:complexType>
+      </s:element>
+      <s:element name="TransformSREXMLResponse">
+        <s:complexType>
+          <s:sequence>
+            <s:element minOccurs="0" maxOccurs="1" name="TransformSREXMLResult" type="tns:TransformSRE" />
+          </s:sequence>
+        </s:complexType>
+      </s:element>
+      <s:complexType name="TransformSRE">
+        <s:sequence>
+          <s:element minOccurs="0" maxOccurs="1" name="FieldID" type="s:string" />
+          <s:element minOccurs="0" maxOccurs="1" name="FieldName" type="s:string" />
+          <s:element minOccurs="0" maxOccurs="1" name="HTMLOutput" type="s:string" />
+          <s:element minOccurs="0" maxOccurs="1" name="SecStatus" type="s:string" />
+        </s:sequence>
+      </s:complexType>
+      <s:element name="GetFieldsHTML">
+        <s:complexType>
+          <s:sequence>
+            <s:element minOccurs="0" maxOccurs="1" name="pstrTrialName" type="s:string" />
+            <s:element minOccurs="0" maxOccurs="1" name="pstrCRFObjectID" type="s:string" />
+            <s:element minOccurs="0" maxOccurs="1" name="pstrVisitID" type="s:string" />
+            <s:element minOccurs="0" maxOccurs="1" name="pstrSectionID" type="s:string" />
+            <s:element minOccurs="0" maxOccurs="1" name="pstrVersionID" type="s:string" />
+            <s:element minOccurs="0" maxOccurs="1" name="strMRRowID" type="s:string" />
+          </s:sequence>
+        </s:complexType>
+      </s:element>
+      <s:element name="GetFieldsHTMLResponse">
+        <s:complexType>
+          <s:sequence>
+            <s:element minOccurs="0" maxOccurs="1" name="GetFieldsHTMLResult" type="tns:strSingleOutput" />
+          </s:sequence>
+        </s:complexType>
+      </s:element>
+      <s:element name="CreateRole">
+        <s:complexType>
+          <s:sequence>
+            <s:element minOccurs="0" maxOccurs="1" name="pstrTrialName" type="s:string" />
+            <s:element minOccurs="0" maxOccurs="1" name="pstrRoleName" type="s:string" />
+            <s:element minOccurs="0" maxOccurs="1" name="pstrUserLoginId" type="s:string" />
+            <s:element minOccurs="0" maxOccurs="1" name="pstrLanguage" type="s:string" />
+            <s:element minOccurs="0" maxOccurs="1" name="pstrPrivelageIDs" type="s:string" />
+            <s:element minOccurs="0" maxOccurs="1" name="pstrPermissions" type="s:string" />
+            <s:element minOccurs="0" maxOccurs="1" name="strInsertUpdateFlag" type="s:string" />
+            <s:element minOccurs="0" maxOccurs="1" name="strRoleID" type="s:string" />
+          </s:sequence>
+        </s:complexType>
+      </s:element>
+      <s:element name="CreateRoleResponse">
+        <s:complexType>
+          <s:sequence>
+            <s:element minOccurs="0" maxOccurs="1" name="CreateRoleResult" type="tns:ValidateStatusMessage" />
+          </s:sequence>
+        </s:complexType>
+      </s:element>
+      <s:element name="DeleteRole">
+        <s:complexType>
+          <s:sequence>
+            <s:element minOccurs="0" maxOccurs="1" name="pstrTrialName" type="s:string" />
+            <s:element minOccurs="0" maxOccurs="1" name="pstrLanguage" type="s:string" />
+            <s:element minOccurs="0" maxOccurs="1" name="pstrUserLoginId" type="s:string" />
+            <s:element minOccurs="0" maxOccurs="1" name="strRoleID" type="s:string" />
+            <s:element minOccurs="0" maxOccurs="1" name="pstrRoleName" type="s:string" />
+          </s:sequence>
+        </s:complexType>
+      </s:element>
+      <s:element name="DeleteRoleResponse">
+        <s:complexType>
+          <s:sequence>
+            <s:element minOccurs="0" maxOccurs="1" name="DeleteRoleResult" type="tns:ValidateStatusMessage" />
+          </s:sequence>
+        </s:complexType>
+      </s:element>
+      <s:element name="GetMailList">
+        <s:complexType>
+          <s:sequence>
+            <s:element minOccurs="0" maxOccurs="1" name="pstrTrialName" type="s:string" />
+            <s:element minOccurs="0" maxOccurs="1" name="pstrLoginID" type="s:string" />
+          </s:sequence>
+        </s:complexType>
+      </s:element>
+      <s:element name="GetMailListResponse">
+        <s:complexType>
+          <s:sequence>
+            <s:element minOccurs="0" maxOccurs="1" name="GetMailListResult" type="tns:ArrayOfMail" />
+          </s:sequence>
+        </s:complexType>
+      </s:element>
+      <s:complexType name="ArrayOfMail">
+        <s:sequence>
+          <s:element minOccurs="0" maxOccurs="unbounded" name="Mail" nillable="true" type="tns:Mail" />
+        </s:sequence>
+      </s:complexType>
+      <s:complexType name="Mail">
+        <s:sequence>
+          <s:element minOccurs="0" maxOccurs="1" name="FromId" type="s:string" />
+          <s:element minOccurs="0" maxOccurs="1" name="DateTime" type="s:string" />
+          <s:element minOccurs="0" maxOccurs="1" name="MsgSubject" type="s:string" />
+          <s:element minOccurs="0" maxOccurs="1" name="Rank" type="s:string" />
+          <s:element minOccurs="0" maxOccurs="1" name="MessageID" type="s:string" />
+        </s:sequence>
+      </s:complexType>
+      <s:element name="ShowMsgDetail">
+        <s:complexType>
+          <s:sequence>
+            <s:element minOccurs="0" maxOccurs="1" name="pstrTrialName" type="s:string" />
+            <s:element minOccurs="0" maxOccurs="1" name="pstrMessageID" type="s:string" />
+          </s:sequence>
+        </s:complexType>
+      </s:element>
+      <s:element name="ShowMsgDetailResponse">
+        <s:complexType>
+          <s:sequence>
+            <s:element minOccurs="0" maxOccurs="1" name="ShowMsgDetailResult" type="tns:ArrayOfShowMail" />
+          </s:sequence>
+        </s:complexType>
+      </s:element>
+      <s:complexType name="ArrayOfShowMail">
+        <s:sequence>
+          <s:element minOccurs="0" maxOccurs="unbounded" name="ShowMail" nillable="true" type="tns:ShowMail" />
+        </s:sequence>
+      </s:complexType>
+      <s:complexType name="ShowMail">
+        <s:sequence>
+          <s:element minOccurs="0" maxOccurs="1" name="ToUserId" type="s:string" />
+          <s:element minOccurs="0" maxOccurs="1" name="CCUserId" type="s:string" />
+          <s:element minOccurs="0" maxOccurs="1" name="DateSent" type="s:string" />
+          <s:element minOccurs="0" maxOccurs="1" name="MsgSubj" type="s:string" />
+          <s:element minOccurs="0" maxOccurs="1" name="MsgBody" type="s:string" />
+          <s:element minOccurs="0" maxOccurs="1" name="FromLoginID" type="s:string" />
+          <s:element minOccurs="0" maxOccurs="1" name="AttachmentName1" type="s:string" />
+          <s:element minOccurs="0" maxOccurs="1" name="AttachmentId1" type="s:string" />
+          <s:element minOccurs="0" maxOccurs="1" name="AttachmentName2" type="s:string" />
+          <s:element minOccurs="0" maxOccurs="1" name="AttachmentId2" type="s:string" />
+          <s:element minOccurs="0" maxOccurs="1" name="AttachemtSerialNo" type="s:string" />
+          <s:element minOccurs="0" maxOccurs="1" name="DataFilePath" type="s:string" />
+        </s:sequence>
+      </s:complexType>
+      <s:element name="SubmitCRF">
+        <s:complexType>
+          <s:sequence>
+            <s:element minOccurs="0" maxOccurs="1" name="pstrTrialName" type="s:string" />
+            <s:element minOccurs="0" maxOccurs="1" name="pstrLanguage" type="s:string" />
+            <s:element minOccurs="0" maxOccurs="1" name="pstrCRFObjectID" type="s:string" />
+            <s:element minOccurs="0" maxOccurs="1" name="pstrVisitID" type="s:string" />
+            <s:element minOccurs="0" maxOccurs="1" name="pstrSectionID" type="s:string" />
+            <s:element minOccurs="0" maxOccurs="1" name="pstrFieldNames" type="s:string" />
+            <s:element minOccurs="0" maxOccurs="1" name="pstrFieldData" type="s:string" />
+            <s:element minOccurs="0" maxOccurs="1" name="pstrVersionID" type="s:string" />
+            <s:element minOccurs="0" maxOccurs="1" name="pstrLoginID" type="s:string" />
+          </s:sequence>
+        </s:complexType>
+      </s:element>
+      <s:element name="SubmitCRFResponse">
+        <s:complexType>
+          <s:sequence>
+            <s:element minOccurs="0" maxOccurs="1" name="SubmitCRFResult" type="tns:ValidateStatusMessage" />
+          </s:sequence>
+        </s:complexType>
+      </s:element>
+      <s:element name="GetAllsection">
+        <s:complexType>
+          <s:sequence>
+            <s:element minOccurs="0" maxOccurs="1" name="pstrTrialName" type="s:string" />
+            <s:element minOccurs="0" maxOccurs="1" name="pstrLanguage" type="s:string" />
+          </s:sequence>
+        </s:complexType>
+      </s:element>
+      <s:element name="GetAllsectionResponse">
+        <s:complexType>
+          <s:sequence>
+            <s:element minOccurs="0" maxOccurs="1" name="GetAllsectionResult" type="tns:ArrayOfSection" />
+          </s:sequence>
+        </s:complexType>
+      </s:element>
+      <s:complexType name="ArrayOfSection">
+        <s:sequence>
+          <s:element minOccurs="0" maxOccurs="unbounded" name="Section" nillable="true" type="tns:Section" />
+        </s:sequence>
+      </s:complexType>
+      <s:complexType name="Section">
+        <s:sequence>
+          <s:element minOccurs="0" maxOccurs="1" name="SectionId" type="s:string" />
+          <s:element minOccurs="0" maxOccurs="1" name="SectionName" type="s:string" />
+          <s:element minOccurs="0" maxOccurs="1" name="SectionLabel" type="s:string" />
+        </s:sequence>
+      </s:complexType>
+      <s:element name="GetExportData">
+        <s:complexType>
+          <s:sequence>
+            <s:element minOccurs="0" maxOccurs="1" name="pstrTrialName" type="s:string" />
+            <s:element minOccurs="0" maxOccurs="1" name="pstrLanguage" type="s:string" />
+            <s:element minOccurs="0" maxOccurs="1" name="pstrLoginId" type="s:string" />
+            <s:element minOccurs="0" maxOccurs="1" name="pstrSectionIDs" type="s:string" />
+            <s:element minOccurs="1" maxOccurs="1" name="pintFormatType" type="s:int" />
+            <s:element minOccurs="1" maxOccurs="1" name="pintCodeListType" type="s:int" />
+            <s:element minOccurs="1" maxOccurs="1" name="pintExportType" type="s:int" />
+            <s:element minOccurs="0" maxOccurs="1" name="pstrFileType" type="s:string" />
+            <s:element minOccurs="1" maxOccurs="1" name="pintCompressFile" type="s:int" />
+            <s:element minOccurs="1" maxOccurs="1" name="pblnFilterSiteChecked" type="s:boolean" />
+            <s:element minOccurs="0" maxOccurs="1" name="pstrSiteIDs" type="s:string" />
+            <s:element minOccurs="0" maxOccurs="1" name="pstrSubjectIDs" type="s:string" />
+            <s:element minOccurs="0" maxOccurs="1" name="pstrJobType" type="s:string" />
+            <s:element minOccurs="0" maxOccurs="1" name="pstrJobId" type="s:string" />
+            <s:element minOccurs="0" maxOccurs="1" name="pstrScheduleName" type="s:string" />
+            <s:element minOccurs="0" maxOccurs="1" name="pstrScheduleDescription" type="s:string" />
+            <s:element minOccurs="0" maxOccurs="1" name="pstrStartDate" type="s:string" />
+            <s:element minOccurs="0" maxOccurs="1" name="pstrSelectedHours" type="s:string" />
+            <s:element minOccurs="0" maxOccurs="1" name="pstrSelectedMinutes" type="s:string" />
+            <s:element minOccurs="0" maxOccurs="1" name="pstrFreqType" type="s:string" />
+            <s:element minOccurs="0" maxOccurs="1" name="pstrWeeklySelected" type="s:string" />
+            <s:element minOccurs="0" maxOccurs="1" name="pstrDay" type="s:string" />
+            <s:element minOccurs="0" maxOccurs="1" name="pstrTimeDiffGMT" type="s:string" />
+          </s:sequence>
+        </s:complexType>
+      </s:element>
+      <s:element name="GetExportDataResponse">
+        <s:complexType>
+          <s:sequence>
+            <s:element minOccurs="0" maxOccurs="1" name="GetExportDataResult" type="tns:ValidateStatusMessage" />
+          </s:sequence>
+        </s:complexType>
+      </s:element>
+      <s:element name="UploadFile">
+        <s:complexType>
+          <s:sequence>
+            <s:element minOccurs="0" maxOccurs="1" name="pbyFileData" type="s:base64Binary" />
+            <s:element minOccurs="0" maxOccurs="1" name="pstrFilePath" type="s:string" />
+          </s:sequence>
+        </s:complexType>
+      </s:element>
+      <s:element name="UploadFileResponse">
+        <s:complexType>
+          <s:sequence>
+            <s:element minOccurs="0" maxOccurs="1" name="UploadFileResult" type="s:string" />
+          </s:sequence>
+        </s:complexType>
+      </s:element>
+      <s:element name="CreateSubjects">
+        <s:complexType>
+          <s:sequence>
+            <s:element minOccurs="0" maxOccurs="1" name="pstrTrialName" type="s:string" />
+            <s:element minOccurs="0" maxOccurs="1" name="pstrLoginID" type="s:string" />
+            <s:element minOccurs="0" maxOccurs="1" name="pstrLanguage" type="s:string" />
+            <s:element minOccurs="0" maxOccurs="1" name="pstrOldScreeningID" type="s:string" />
+            <s:element minOccurs="0" maxOccurs="1" name="pstrNewScreeningId" type="s:string" />
+            <s:element minOccurs="0" maxOccurs="1" name="pstrFirstinitial" type="s:string" />
+            <s:element minOccurs="0" maxOccurs="1" name="pstrMiddleInitial" type="s:string" />
+            <s:element minOccurs="0" maxOccurs="1" name="pstrLastInitial" type="s:string" />
+            <s:element minOccurs="0" maxOccurs="1" name="pstrScreeningDate" type="s:string" />
+            <s:element minOccurs="0" maxOccurs="1" name="pstrSiteType" type="s:string" />
+            <s:element minOccurs="0" maxOccurs="1" name="pstrCRFObjectId" type="s:string" />
+            <s:element minOccurs="0" maxOccurs="1" name="pstrSiteID" type="s:string" />
+            <s:element minOccurs="0" maxOccurs="1" name="pstrSiteIdentifier" type="s:string" />
+          </s:sequence>
+        </s:complexType>
+      </s:element>
+      <s:element name="CreateSubjectsResponse">
+        <s:complexType>
+          <s:sequence>
+            <s:element minOccurs="0" maxOccurs="1" name="CreateSubjectsResult" type="tns:ValidateStatusMessage" />
+          </s:sequence>
+        </s:complexType>
+      </s:element>
+      <s:element name="CRFObjectIdSequence">
+        <s:complexType>
+          <s:sequence>
+            <s:element minOccurs="0" maxOccurs="1" name="pstrTrialName" type="s:string" />
+            <s:element minOccurs="0" maxOccurs="1" name="pstrSiteIds" type="s:string" />
+          </s:sequence>
+        </s:complexType>
+      </s:element>
+      <s:element name="CRFObjectIdSequenceResponse">
+        <s:complexType>
+          <s:sequence>
+            <s:element minOccurs="0" maxOccurs="1" name="CRFObjectIdSequenceResult" type="tns:CrfObject" />
+          </s:sequence>
+        </s:complexType>
+      </s:element>
+      <s:complexType name="CrfObject">
+        <s:sequence>
+          <s:element minOccurs="0" maxOccurs="1" name="CRFOBJECTID" type="s:string" />
+          <s:element minOccurs="0" maxOccurs="1" name="SCREENINGID" type="s:string" />
+          <s:element minOccurs="0" maxOccurs="1" name="ISSCREENIDREADONLY" type="s:string" />
+          <s:element minOccurs="0" maxOccurs="1" name="SITESSEQCOUNT" type="s:string" />
+          <s:element minOccurs="0" maxOccurs="1" name="AllowUserToChangeSubjectId" type="s:string" />
+          <s:element minOccurs="0" maxOccurs="1" name="GenerateUniqueSeqForSite" type="s:string" />
+          <s:element minOccurs="0" maxOccurs="1" name="AppendSiteId" type="s:string" />
+          <s:element minOccurs="0" maxOccurs="1" name="FixedSubjectIdLength" type="s:string" />
+          <s:element minOccurs="0" maxOccurs="1" name="AppendText" type="s:string" />
+          <s:element minOccurs="0" maxOccurs="1" name="AppendTextDelimiter" type="s:string" />
+        </s:sequence>
+      </s:complexType>
+      <s:element name="GetSubjectList">
+        <s:complexType>
+          <s:sequence>
+            <s:element minOccurs="0" maxOccurs="1" name="pstrTrialName" type="s:string" />
+            <s:element minOccurs="0" maxOccurs="1" name="pstrLoginID" type="s:string" />
+            <s:element minOccurs="0" maxOccurs="1" name="pstrRoleID" type="s:string" />
+          </s:sequence>
+        </s:complexType>
+      </s:element>
+      <s:element name="GetSubjectListResponse">
+        <s:complexType>
+          <s:sequence>
+            <s:element minOccurs="0" maxOccurs="1" name="GetSubjectListResult" type="tns:ArrayOfSubjectList" />
+          </s:sequence>
+        </s:complexType>
+      </s:element>
+      <s:complexType name="ArrayOfSubjectList">
+        <s:sequence>
+          <s:element minOccurs="0" maxOccurs="unbounded" name="SubjectList" nillable="true" type="tns:SubjectList" />
+        </s:sequence>
+      </s:complexType>
+      <s:complexType name="SubjectList">
+        <s:sequence>
+          <s:element minOccurs="0" maxOccurs="1" name="Site" type="s:string" />
+          <s:element minOccurs="0" maxOccurs="1" name="SubjectID" type="s:string" />
+          <s:element minOccurs="0" maxOccurs="1" name="Initials" type="s:string" />
+          <s:element minOccurs="0" maxOccurs="1" name="Status" type="s:string" />
+          <s:element minOccurs="0" maxOccurs="1" name="CRFObjectID" type="s:string" />
+          <s:element minOccurs="0" maxOccurs="1" name="SITETYPE" type="s:string" />
+        </s:sequence>
+      </s:complexType>
+      <s:element name="GetAllVisitSectionList">
+        <s:complexType>
+          <s:sequence>
+            <s:element minOccurs="0" maxOccurs="1" name="pstrTrialName" type="s:string" />
+            <s:element minOccurs="0" maxOccurs="1" name="pstrCRFObjectID" type="s:string" />
+            <s:element minOccurs="0" maxOccurs="1" name="pstrSiteType" type="s:string" />
+            <s:element minOccurs="0" maxOccurs="1" name="pstrDelView" type="s:string" />
+          </s:sequence>
+        </s:complexType>
+      </s:element>
+      <s:element name="GetAllVisitSectionListResponse">
+        <s:complexType>
+          <s:sequence>
+            <s:element minOccurs="0" maxOccurs="1" name="GetAllVisitSectionListResult" type="tns:ArrayOfVisitSectionList" />
+          </s:sequence>
+        </s:complexType>
+      </s:element>
+      <s:complexType name="ArrayOfVisitSectionList">
+        <s:sequence>
+          <s:element minOccurs="0" maxOccurs="unbounded" name="VisitSectionList" nillable="true" type="tns:VisitSectionList" />
+        </s:sequence>
+      </s:complexType>
+      <s:complexType name="VisitSectionList">
+        <s:sequence>
+          <s:element minOccurs="0" maxOccurs="1" name="VISITID" type="s:string" />
+          <s:element minOccurs="0" maxOccurs="1" name="VISITNAME" type="s:string" />
+          <s:element minOccurs="0" maxOccurs="1" name="VISITTYPE" type="s:string" />
+          <s:element minOccurs="0" maxOccurs="1" name="VISITSTATUS" type="s:string" />
+          <s:element minOccurs="0" maxOccurs="1" name="VISITLOCKSTATUS" type="s:string" />
+          <s:element minOccurs="0" maxOccurs="1" name="VISITFREEZESTATUS" type="s:string" />
+          <s:element minOccurs="0" maxOccurs="1" name="SECTIONID" type="s:string" />
+          <s:element minOccurs="0" maxOccurs="1" name="SECTIONNAME" type="s:string" />
+          <s:element minOccurs="0" maxOccurs="1" name="SECTIONLABEL" type="s:string" />
+          <s:element minOccurs="0" maxOccurs="1" name="STATUS" type="s:string" />
+          <s:element minOccurs="0" maxOccurs="1" name="ISCURRENT" type="s:string" />
+          <s:element minOccurs="0" maxOccurs="1" name="CRFTRACKPAGESTATUS" type="s:string" />
+          <s:element minOccurs="0" maxOccurs="1" name="PASSSTATUS" type="s:string" />
+          <s:element minOccurs="0" maxOccurs="1" name="LOCKSTATUS" type="s:string" />
+          <s:element minOccurs="0" maxOccurs="1" name="ESIGSTATUS" type="s:string" />
+          <s:element minOccurs="0" maxOccurs="1" name="MONITORSTATUS" type="s:string" />
+          <s:element minOccurs="0" maxOccurs="1" name="VISITORDER" type="s:string" />
+          <s:element minOccurs="0" maxOccurs="1" name="TABORDER" type="s:string" />
+          <s:element minOccurs="0" maxOccurs="1" name="FREEZESTATUS" type="s:string" />
+        </s:sequence>
+      </s:complexType>
+      <s:element name="GetSubjectSiteList">
+        <s:complexType>
+          <s:sequence>
+            <s:element minOccurs="0" maxOccurs="1" name="pstrTrialName" type="s:string" />
+            <s:element minOccurs="0" maxOccurs="1" name="pstrLoginID" type="s:string" />
+          </s:sequence>
+        </s:complexType>
+      </s:element>
+      <s:element name="GetSubjectSiteListResponse">
+        <s:complexType>
+          <s:sequence>
+            <s:element minOccurs="0" maxOccurs="1" name="GetSubjectSiteListResult" type="tns:ArrayOfSubjectSiteList" />
+          </s:sequence>
+        </s:complexType>
+      </s:element>
+      <s:complexType name="ArrayOfSubjectSiteList">
+        <s:sequence>
+          <s:element minOccurs="0" maxOccurs="unbounded" name="SubjectSiteList" nillable="true" type="tns:SubjectSiteList" />
+        </s:sequence>
+      </s:complexType>
+      <s:complexType name="SubjectSiteList">
+        <s:sequence>
+          <s:element minOccurs="0" maxOccurs="1" name="SITEID" type="s:string" />
+          <s:element minOccurs="0" maxOccurs="1" name="SITEIDENTIFIER" type="s:string" />
+          <s:element minOccurs="0" maxOccurs="1" name="COMBINEDNAME" type="s:string" />
+          <s:element minOccurs="0" maxOccurs="1" name="COMBINEDVALUE" type="s:string" />
+          <s:element minOccurs="0" maxOccurs="1" name="SITETYPE" type="s:string" />
+        </s:sequence>
+      </s:complexType>
+      <s:element name="TrialCreation">
+        <s:complexType>
+          <s:sequence>
+            <s:element minOccurs="0" maxOccurs="1" name="pstrPath" type="s:string" />
+          </s:sequence>
+        </s:complexType>
+      </s:element>
+      <s:element name="TrialCreationResponse">
+        <s:complexType>
+          <s:sequence>
+            <s:element minOccurs="1" maxOccurs="1" name="TrialCreationResult" type="s:int" />
+          </s:sequence>
+        </s:complexType>
+      </s:element>
+    </s:schema>
+  </wsdl:types>
+  <wsdl:message name="ValidateUserLoginSoapIn">
+    <wsdl:part name="parameters" element="tns:ValidateUserLogin" />
+  </wsdl:message>
+  <wsdl:message name="ValidateUserLoginSoapOut">
+    <wsdl:part name="parameters" element="tns:ValidateUserLoginResponse" />
+  </wsdl:message>
+  <wsdl:message name="UserInformationSoapIn">
+    <wsdl:part name="parameters" element="tns:UserInformation" />
+  </wsdl:message>
+  <wsdl:message name="UserInformationSoapOut">
+    <wsdl:part name="parameters" element="tns:UserInformationResponse" />
+  </wsdl:message>
+  <wsdl:message name="VersionInformationSoapIn">
+    <wsdl:part name="parameters" element="tns:VersionInformation" />
+  </wsdl:message>
+  <wsdl:message name="VersionInformationSoapOut">
+    <wsdl:part name="parameters" element="tns:VersionInformationResponse" />
+  </wsdl:message>
+  <wsdl:message name="GetTrialTypeSoapIn">
+    <wsdl:part name="parameters" element="tns:GetTrialType" />
+  </wsdl:message>
+  <wsdl:message name="GetTrialTypeSoapOut">
+    <wsdl:part name="parameters" element="tns:GetTrialTypeResponse" />
+  </wsdl:message>
+  <wsdl:message name="PortalProcessSoapIn">
+    <wsdl:part name="parameters" element="tns:PortalProcess" />
+  </wsdl:message>
+  <wsdl:message name="PortalProcessSoapOut">
+    <wsdl:part name="parameters" element="tns:PortalProcessResponse" />
+  </wsdl:message>
+  <wsdl:message name="GetSiteListSoapIn">
+    <wsdl:part name="parameters" element="tns:GetSiteList" />
+  </wsdl:message>
+  <wsdl:message name="GetSiteListSoapOut">
+    <wsdl:part name="parameters" element="tns:GetSiteListResponse" />
+  </wsdl:message>
+  <wsdl:message name="GetUserListSoapIn">
+    <wsdl:part name="parameters" element="tns:GetUserList" />
+  </wsdl:message>
+  <wsdl:message name="GetUserListSoapOut">
+    <wsdl:part name="parameters" element="tns:GetUserListResponse" />
+  </wsdl:message>
+  <wsdl:message name="ValidateUserNameSoapIn">
+    <wsdl:part name="parameters" element="tns:ValidateUserName" />
+  </wsdl:message>
+  <wsdl:message name="ValidateUserNameSoapOut">
+    <wsdl:part name="parameters" element="tns:ValidateUserNameResponse" />
+  </wsdl:message>
+  <wsdl:message name="GetSecretQuestionsSoapIn">
+    <wsdl:part name="parameters" element="tns:GetSecretQuestions" />
+  </wsdl:message>
+  <wsdl:message name="GetSecretQuestionsSoapOut">
+    <wsdl:part name="parameters" element="tns:GetSecretQuestionsResponse" />
+  </wsdl:message>
+  <wsdl:message name="ValidateSecretQuestionAnswerSoapIn">
+    <wsdl:part name="parameters" element="tns:ValidateSecretQuestionAnswer" />
+  </wsdl:message>
+  <wsdl:message name="ValidateSecretQuestionAnswerSoapOut">
+    <wsdl:part name="parameters" element="tns:ValidateSecretQuestionAnswerResponse" />
+  </wsdl:message>
+  <wsdl:message name="IsLMSActiveSoapIn">
+    <wsdl:part name="parameters" element="tns:IsLMSActive" />
+  </wsdl:message>
+  <wsdl:message name="IsLMSActiveSoapOut">
+    <wsdl:part name="parameters" element="tns:IsLMSActiveResponse" />
+  </wsdl:message>
+  <wsdl:message name="UpdateUserPasswordSoapIn">
+    <wsdl:part name="parameters" element="tns:UpdateUserPassword" />
+  </wsdl:message>
+  <wsdl:message name="UpdateUserPasswordSoapOut">
+    <wsdl:part name="parameters" element="tns:UpdateUserPasswordResponse" />
+  </wsdl:message>
+  <wsdl:message name="GetOptionalSectionListSoapIn">
+    <wsdl:part name="parameters" element="tns:GetOptionalSectionList" />
+  </wsdl:message>
+  <wsdl:message name="GetOptionalSectionListSoapOut">
+    <wsdl:part name="parameters" element="tns:GetOptionalSectionListResponse" />
+  </wsdl:message>
+  <wsdl:message name="CreateNewSiteSoapIn">
+    <wsdl:part name="parameters" element="tns:CreateNewSite" />
+  </wsdl:message>
+  <wsdl:message name="CreateNewSiteSoapOut">
+    <wsdl:part name="parameters" element="tns:CreateNewSiteResponse" />
+  </wsdl:message>
+  <wsdl:message name="UpdateSiteSoapIn">
+    <wsdl:part name="parameters" element="tns:UpdateSite" />
+  </wsdl:message>
+  <wsdl:message name="UpdateSiteSoapOut">
+    <wsdl:part name="parameters" element="tns:UpdateSiteResponse" />
+  </wsdl:message>
+  <wsdl:message name="DeleteSiteSoapIn">
+    <wsdl:part name="parameters" element="tns:DeleteSite" />
+  </wsdl:message>
+  <wsdl:message name="DeleteSiteSoapOut">
+    <wsdl:part name="parameters" element="tns:DeleteSiteResponse" />
+  </wsdl:message>
+  <wsdl:message name="UpdateUserInfoSoapIn">
+    <wsdl:part name="parameters" element="tns:UpdateUserInfo" />
+  </wsdl:message>
+  <wsdl:message name="UpdateUserInfoSoapOut">
+    <wsdl:part name="parameters" element="tns:UpdateUserInfoResponse" />
+  </wsdl:message>
+  <wsdl:message name="GetSiteInfoSoapIn">
+    <wsdl:part name="parameters" element="tns:GetSiteInfo" />
+  </wsdl:message>
+  <wsdl:message name="GetSiteInfoSoapOut">
+    <wsdl:part name="parameters" element="tns:GetSiteInfoResponse" />
+  </wsdl:message>
+  <wsdl:message name="GetUserInfoSoapIn">
+    <wsdl:part name="parameters" element="tns:GetUserInfo" />
+  </wsdl:message>
+  <wsdl:message name="GetUserInfoSoapOut">
+    <wsdl:part name="parameters" element="tns:GetUserInfoResponse" />
+  </wsdl:message>
+  <wsdl:message name="LogoutSessionSoapIn">
+    <wsdl:part name="parameters" element="tns:LogoutSession" />
+  </wsdl:message>
+  <wsdl:message name="LogoutSessionSoapOut">
+    <wsdl:part name="parameters" element="tns:LogoutSessionResponse" />
+  </wsdl:message>
+  <wsdl:message name="SessionExpiryTimeSoapIn">
+    <wsdl:part name="parameters" element="tns:SessionExpiryTime" />
+  </wsdl:message>
+  <wsdl:message name="SessionExpiryTimeSoapOut">
+    <wsdl:part name="parameters" element="tns:SessionExpiryTimeResponse" />
+  </wsdl:message>
+  <wsdl:message name="UpdatePasswordSoapIn">
+    <wsdl:part name="parameters" element="tns:UpdatePassword" />
+  </wsdl:message>
+  <wsdl:message name="UpdatePasswordSoapOut">
+    <wsdl:part name="parameters" element="tns:UpdatePasswordResponse" />
+  </wsdl:message>
+  <wsdl:message name="GetGlobalResourceSoapIn">
+    <wsdl:part name="parameters" element="tns:GetGlobalResource" />
+  </wsdl:message>
+  <wsdl:message name="GetGlobalResourceSoapOut">
+    <wsdl:part name="parameters" element="tns:GetGlobalResourceResponse" />
+  </wsdl:message>
+  <wsdl:message name="GetAllTimeZoneSoapIn">
+    <wsdl:part name="parameters" element="tns:GetAllTimeZone" />
+  </wsdl:message>
+  <wsdl:message name="GetAllTimeZoneSoapOut">
+    <wsdl:part name="parameters" element="tns:GetAllTimeZoneResponse" />
+  </wsdl:message>
+  <wsdl:message name="GetAllRolesSoapIn">
+    <wsdl:part name="parameters" element="tns:GetAllRoles" />
+  </wsdl:message>
+  <wsdl:message name="GetAllRolesSoapOut">
+    <wsdl:part name="parameters" element="tns:GetAllRolesResponse" />
+  </wsdl:message>
+  <wsdl:message name="GetPrivilegeSoapIn">
+    <wsdl:part name="parameters" element="tns:GetPrivilege" />
+  </wsdl:message>
+  <wsdl:message name="GetPrivilegeSoapOut">
+    <wsdl:part name="parameters" element="tns:GetPrivilegeResponse" />
+  </wsdl:message>
+  <wsdl:message name="GetGroupPriviledgeSoapIn">
+    <wsdl:part name="parameters" element="tns:GetGroupPriviledge" />
+  </wsdl:message>
+  <wsdl:message name="GetGroupPriviledgeSoapOut">
+    <wsdl:part name="parameters" element="tns:GetGroupPriviledgeResponse" />
+  </wsdl:message>
+  <wsdl:message name="GetGroupListSoapIn">
+    <wsdl:part name="parameters" element="tns:GetGroupList" />
+  </wsdl:message>
+  <wsdl:message name="GetGroupListSoapOut">
+    <wsdl:part name="parameters" element="tns:GetGroupListResponse" />
+  </wsdl:message>
+  <wsdl:message name="SaveUserInfoSoapIn">
+    <wsdl:part name="parameters" element="tns:SaveUserInfo" />
+  </wsdl:message>
+  <wsdl:message name="SaveUserInfoSoapOut">
+    <wsdl:part name="parameters" element="tns:SaveUserInfoResponse" />
+  </wsdl:message>
+  <wsdl:message name="GetTrialLanguageSoapIn">
+    <wsdl:part name="parameters" element="tns:GetTrialLanguage" />
+  </wsdl:message>
+  <wsdl:message name="GetTrialLanguageSoapOut">
+    <wsdl:part name="parameters" element="tns:GetTrialLanguageResponse" />
+  </wsdl:message>
+  <wsdl:message name="GetAllSecretQuestionFromConfigFileSoapIn">
+    <wsdl:part name="parameters" element="tns:GetAllSecretQuestionFromConfigFile" />
+  </wsdl:message>
+  <wsdl:message name="GetAllSecretQuestionFromConfigFileSoapOut">
+    <wsdl:part name="parameters" element="tns:GetAllSecretQuestionFromConfigFileResponse" />
+  </wsdl:message>
+  <wsdl:message name="GetDataFromConfigFileSoapIn">
+    <wsdl:part name="parameters" element="tns:GetDataFromConfigFile" />
+  </wsdl:message>
+  <wsdl:message name="GetDataFromConfigFileSoapOut">
+    <wsdl:part name="parameters" element="tns:GetDataFromConfigFileResponse" />
+  </wsdl:message>
+  <wsdl:message name="TransformSREXMLSoapIn">
+    <wsdl:part name="parameters" element="tns:TransformSREXML" />
+  </wsdl:message>
+  <wsdl:message name="TransformSREXMLSoapOut">
+    <wsdl:part name="parameters" element="tns:TransformSREXMLResponse" />
+  </wsdl:message>
+  <wsdl:message name="GetFieldsHTMLSoapIn">
+    <wsdl:part name="parameters" element="tns:GetFieldsHTML" />
+  </wsdl:message>
+  <wsdl:message name="GetFieldsHTMLSoapOut">
+    <wsdl:part name="parameters" element="tns:GetFieldsHTMLResponse" />
+  </wsdl:message>
+  <wsdl:message name="CreateRoleSoapIn">
+    <wsdl:part name="parameters" element="tns:CreateRole" />
+  </wsdl:message>
+  <wsdl:message name="CreateRoleSoapOut">
+    <wsdl:part name="parameters" element="tns:CreateRoleResponse" />
+  </wsdl:message>
+  <wsdl:message name="DeleteRoleSoapIn">
+    <wsdl:part name="parameters" element="tns:DeleteRole" />
+  </wsdl:message>
+  <wsdl:message name="DeleteRoleSoapOut">
+    <wsdl:part name="parameters" element="tns:DeleteRoleResponse" />
+  </wsdl:message>
+  <wsdl:message name="GetMailListSoapIn">
+    <wsdl:part name="parameters" element="tns:GetMailList" />
+  </wsdl:message>
+  <wsdl:message name="GetMailListSoapOut">
+    <wsdl:part name="parameters" element="tns:GetMailListResponse" />
+  </wsdl:message>
+  <wsdl:message name="ShowMsgDetailSoapIn">
+    <wsdl:part name="parameters" element="tns:ShowMsgDetail" />
+  </wsdl:message>
+  <wsdl:message name="ShowMsgDetailSoapOut">
+    <wsdl:part name="parameters" element="tns:ShowMsgDetailResponse" />
+  </wsdl:message>
+  <wsdl:message name="SubmitCRFSoapIn">
+    <wsdl:part name="parameters" element="tns:SubmitCRF" />
+  </wsdl:message>
+  <wsdl:message name="SubmitCRFSoapOut">
+    <wsdl:part name="parameters" element="tns:SubmitCRFResponse" />
+  </wsdl:message>
+  <wsdl:message name="GetAllsectionSoapIn">
+    <wsdl:part name="parameters" element="tns:GetAllsection" />
+  </wsdl:message>
+  <wsdl:message name="GetAllsectionSoapOut">
+    <wsdl:part name="parameters" element="tns:GetAllsectionResponse" />
+  </wsdl:message>
+  <wsdl:message name="GetExportDataSoapIn">
+    <wsdl:part name="parameters" element="tns:GetExportData" />
+  </wsdl:message>
+  <wsdl:message name="GetExportDataSoapOut">
+    <wsdl:part name="parameters" element="tns:GetExportDataResponse" />
+  </wsdl:message>
+  <wsdl:message name="UploadFileSoapIn">
+    <wsdl:part name="parameters" element="tns:UploadFile" />
+  </wsdl:message>
+  <wsdl:message name="UploadFileSoapOut">
+    <wsdl:part name="parameters" element="tns:UploadFileResponse" />
+  </wsdl:message>
+  <wsdl:message name="CreateSubjectsSoapIn">
+    <wsdl:part name="parameters" element="tns:CreateSubjects" />
+  </wsdl:message>
+  <wsdl:message name="CreateSubjectsSoapOut">
+    <wsdl:part name="parameters" element="tns:CreateSubjectsResponse" />
+  </wsdl:message>
+  <wsdl:message name="CRFObjectIdSequenceSoapIn">
+    <wsdl:part name="parameters" element="tns:CRFObjectIdSequence" />
+  </wsdl:message>
+  <wsdl:message name="CRFObjectIdSequenceSoapOut">
+    <wsdl:part name="parameters" element="tns:CRFObjectIdSequenceResponse" />
+  </wsdl:message>
+  <wsdl:message name="GetSubjectListSoapIn">
+    <wsdl:part name="parameters" element="tns:GetSubjectList" />
+  </wsdl:message>
+  <wsdl:message name="GetSubjectListSoapOut">
+    <wsdl:part name="parameters" element="tns:GetSubjectListResponse" />
+  </wsdl:message>
+  <wsdl:message name="GetAllVisitSectionListSoapIn">
+    <wsdl:part name="parameters" element="tns:GetAllVisitSectionList" />
+  </wsdl:message>
+  <wsdl:message name="GetAllVisitSectionListSoapOut">
+    <wsdl:part name="parameters" element="tns:GetAllVisitSectionListResponse" />
+  </wsdl:message>
+  <wsdl:message name="GetSubjectSiteListSoapIn">
+    <wsdl:part name="parameters" element="tns:GetSubjectSiteList" />
+  </wsdl:message>
+  <wsdl:message name="GetSubjectSiteListSoapOut">
+    <wsdl:part name="parameters" element="tns:GetSubjectSiteListResponse" />
+  </wsdl:message>
+  <wsdl:message name="TrialCreationSoapIn">
+    <wsdl:part name="parameters" element="tns:TrialCreation" />
+  </wsdl:message>
+  <wsdl:message name="TrialCreationSoapOut">
+    <wsdl:part name="parameters" element="tns:TrialCreationResponse" />
+  </wsdl:message>
+  <wsdl:portType name="AcceliantAPIServiceSoap">
+    <wsdl:operation name="ValidateUserLogin">
+      <wsdl:input message="tns:ValidateUserLoginSoapIn" />
+      <wsdl:output message="tns:ValidateUserLoginSoapOut" />
+    </wsdl:operation>
+    <wsdl:operation name="UserInformation">
+      <wsdl:input message="tns:UserInformationSoapIn" />
+      <wsdl:output message="tns:UserInformationSoapOut" />
+    </wsdl:operation>
+    <wsdl:operation name="VersionInformation">
+      <wsdl:input message="tns:VersionInformationSoapIn" />
+      <wsdl:output message="tns:VersionInformationSoapOut" />
+    </wsdl:operation>
+    <wsdl:operation name="GetTrialType">
+      <wsdl:input message="tns:GetTrialTypeSoapIn" />
+      <wsdl:output message="tns:GetTrialTypeSoapOut" />
+    </wsdl:operation>
+    <wsdl:operation name="PortalProcess">
+      <wsdl:input message="tns:PortalProcessSoapIn" />
+      <wsdl:output message="tns:PortalProcessSoapOut" />
+    </wsdl:operation>
+    <wsdl:operation name="GetSiteList">
+      <wsdl:input message="tns:GetSiteListSoapIn" />
+      <wsdl:output message="tns:GetSiteListSoapOut" />
+    </wsdl:operation>
+    <wsdl:operation name="GetUserList">
+      <wsdl:input message="tns:GetUserListSoapIn" />
+      <wsdl:output message="tns:GetUserListSoapOut" />
+    </wsdl:operation>
+    <wsdl:operation name="ValidateUserName">
+      <wsdl:input message="tns:ValidateUserNameSoapIn" />
+      <wsdl:output message="tns:ValidateUserNameSoapOut" />
+    </wsdl:operation>
+    <wsdl:operation name="GetSecretQuestions">
+      <wsdl:input message="tns:GetSecretQuestionsSoapIn" />
+      <wsdl:output message="tns:GetSecretQuestionsSoapOut" />
+    </wsdl:operation>
+    <wsdl:operation name="ValidateSecretQuestionAnswer">
+      <wsdl:input message="tns:ValidateSecretQuestionAnswerSoapIn" />
+      <wsdl:output message="tns:ValidateSecretQuestionAnswerSoapOut" />
+    </wsdl:operation>
+    <wsdl:operation name="IsLMSActive">
+      <wsdl:input message="tns:IsLMSActiveSoapIn" />
+      <wsdl:output message="tns:IsLMSActiveSoapOut" />
+    </wsdl:operation>
+    <wsdl:operation name="UpdateUserPassword">
+      <wsdl:input message="tns:UpdateUserPasswordSoapIn" />
+      <wsdl:output message="tns:UpdateUserPasswordSoapOut" />
+    </wsdl:operation>
+    <wsdl:operation name="GetOptionalSectionList">
+      <wsdl:input message="tns:GetOptionalSectionListSoapIn" />
+      <wsdl:output message="tns:GetOptionalSectionListSoapOut" />
+    </wsdl:operation>
+    <wsdl:operation name="CreateNewSite">
+      <wsdl:input message="tns:CreateNewSiteSoapIn" />
+      <wsdl:output message="tns:CreateNewSiteSoapOut" />
+    </wsdl:operation>
+    <wsdl:operation name="UpdateSite">
+      <wsdl:input message="tns:UpdateSiteSoapIn" />
+      <wsdl:output message="tns:UpdateSiteSoapOut" />
+    </wsdl:operation>
+    <wsdl:operation name="DeleteSite">
+      <wsdl:input message="tns:DeleteSiteSoapIn" />
+      <wsdl:output message="tns:DeleteSiteSoapOut" />
+    </wsdl:operation>
+    <wsdl:operation name="UpdateUserInfo">
+      <wsdl:input message="tns:UpdateUserInfoSoapIn" />
+      <wsdl:output message="tns:UpdateUserInfoSoapOut" />
+    </wsdl:operation>
+    <wsdl:operation name="GetSiteInfo">
+      <wsdl:input message="tns:GetSiteInfoSoapIn" />
+      <wsdl:output message="tns:GetSiteInfoSoapOut" />
+    </wsdl:operation>
+    <wsdl:operation name="GetUserInfo">
+      <wsdl:input message="tns:GetUserInfoSoapIn" />
+      <wsdl:output message="tns:GetUserInfoSoapOut" />
+    </wsdl:operation>
+    <wsdl:operation name="LogoutSession">
+      <wsdl:input message="tns:LogoutSessionSoapIn" />
+      <wsdl:output message="tns:LogoutSessionSoapOut" />
+    </wsdl:operation>
+    <wsdl:operation name="SessionExpiryTime">
+      <wsdl:input message="tns:SessionExpiryTimeSoapIn" />
+      <wsdl:output message="tns:SessionExpiryTimeSoapOut" />
+    </wsdl:operation>
+    <wsdl:operation name="UpdatePassword">
+      <wsdl:input message="tns:UpdatePasswordSoapIn" />
+      <wsdl:output message="tns:UpdatePasswordSoapOut" />
+    </wsdl:operation>
+    <wsdl:operation name="GetGlobalResource">
+      <wsdl:input message="tns:GetGlobalResourceSoapIn" />
+      <wsdl:output message="tns:GetGlobalResourceSoapOut" />
+    </wsdl:operation>
+    <wsdl:operation name="GetAllTimeZone">
+      <wsdl:input message="tns:GetAllTimeZoneSoapIn" />
+      <wsdl:output message="tns:GetAllTimeZoneSoapOut" />
+    </wsdl:operation>
+    <wsdl:operation name="GetAllRoles">
+      <wsdl:input message="tns:GetAllRolesSoapIn" />
+      <wsdl:output message="tns:GetAllRolesSoapOut" />
+    </wsdl:operation>
+    <wsdl:operation name="GetPrivilege">
+      <wsdl:input message="tns:GetPrivilegeSoapIn" />
+      <wsdl:output message="tns:GetPrivilegeSoapOut" />
+    </wsdl:operation>
+    <wsdl:operation name="GetGroupPriviledge">
+      <wsdl:input message="tns:GetGroupPriviledgeSoapIn" />
+      <wsdl:output message="tns:GetGroupPriviledgeSoapOut" />
+    </wsdl:operation>
+    <wsdl:operation name="GetGroupList">
+      <wsdl:input message="tns:GetGroupListSoapIn" />
+      <wsdl:output message="tns:GetGroupListSoapOut" />
+    </wsdl:operation>
+    <wsdl:operation name="SaveUserInfo">
+      <wsdl:input message="tns:SaveUserInfoSoapIn" />
+      <wsdl:output message="tns:SaveUserInfoSoapOut" />
+    </wsdl:operation>
+    <wsdl:operation name="GetTrialLanguage">
+      <wsdl:input message="tns:GetTrialLanguageSoapIn" />
+      <wsdl:output message="tns:GetTrialLanguageSoapOut" />
+    </wsdl:operation>
+    <wsdl:operation name="GetAllSecretQuestionFromConfigFile">
+      <wsdl:input message="tns:GetAllSecretQuestionFromConfigFileSoapIn" />
+      <wsdl:output message="tns:GetAllSecretQuestionFromConfigFileSoapOut" />
+    </wsdl:operation>
+    <wsdl:operation name="GetDataFromConfigFile">
+      <wsdl:input message="tns:GetDataFromConfigFileSoapIn" />
+      <wsdl:output message="tns:GetDataFromConfigFileSoapOut" />
+    </wsdl:operation>
+    <wsdl:operation name="TransformSREXML">
+      <wsdl:input message="tns:TransformSREXMLSoapIn" />
+      <wsdl:output message="tns:TransformSREXMLSoapOut" />
+    </wsdl:operation>
+    <wsdl:operation name="GetFieldsHTML">
+      <wsdl:input message="tns:GetFieldsHTMLSoapIn" />
+      <wsdl:output message="tns:GetFieldsHTMLSoapOut" />
+    </wsdl:operation>
+    <wsdl:operation name="CreateRole">
+      <wsdl:input message="tns:CreateRoleSoapIn" />
+      <wsdl:output message="tns:CreateRoleSoapOut" />
+    </wsdl:operation>
+    <wsdl:operation name="DeleteRole">
+      <wsdl:input message="tns:DeleteRoleSoapIn" />
+      <wsdl:output message="tns:DeleteRoleSoapOut" />
+    </wsdl:operation>
+    <wsdl:operation name="GetMailList">
+      <wsdl:input message="tns:GetMailListSoapIn" />
+      <wsdl:output message="tns:GetMailListSoapOut" />
+    </wsdl:operation>
+    <wsdl:operation name="ShowMsgDetail">
+      <wsdl:input message="tns:ShowMsgDetailSoapIn" />
+      <wsdl:output message="tns:ShowMsgDetailSoapOut" />
+    </wsdl:operation>
+    <wsdl:operation name="SubmitCRF">
+      <wsdl:input message="tns:SubmitCRFSoapIn" />
+      <wsdl:output message="tns:SubmitCRFSoapOut" />
+    </wsdl:operation>
+    <wsdl:operation name="GetAllsection">
+      <wsdl:input message="tns:GetAllsectionSoapIn" />
+      <wsdl:output message="tns:GetAllsectionSoapOut" />
+    </wsdl:operation>
+    <wsdl:operation name="GetExportData">
+      <wsdl:input message="tns:GetExportDataSoapIn" />
+      <wsdl:output message="tns:GetExportDataSoapOut" />
+    </wsdl:operation>
+    <wsdl:operation name="UploadFile">
+      <wsdl:input message="tns:UploadFileSoapIn" />
+      <wsdl:output message="tns:UploadFileSoapOut" />
+    </wsdl:operation>
+    <wsdl:operation name="CreateSubjects">
+      <wsdl:input message="tns:CreateSubjectsSoapIn" />
+      <wsdl:output message="tns:CreateSubjectsSoapOut" />
+    </wsdl:operation>
+    <wsdl:operation name="CRFObjectIdSequence">
+      <wsdl:input message="tns:CRFObjectIdSequenceSoapIn" />
+      <wsdl:output message="tns:CRFObjectIdSequenceSoapOut" />
+    </wsdl:operation>
+    <wsdl:operation name="GetSubjectList">
+      <wsdl:input message="tns:GetSubjectListSoapIn" />
+      <wsdl:output message="tns:GetSubjectListSoapOut" />
+    </wsdl:operation>
+    <wsdl:operation name="GetAllVisitSectionList">
+      <wsdl:input message="tns:GetAllVisitSectionListSoapIn" />
+      <wsdl:output message="tns:GetAllVisitSectionListSoapOut" />
+    </wsdl:operation>
+    <wsdl:operation name="GetSubjectSiteList">
+      <wsdl:input message="tns:GetSubjectSiteListSoapIn" />
+      <wsdl:output message="tns:GetSubjectSiteListSoapOut" />
+    </wsdl:operation>
+    <wsdl:operation name="TrialCreation">
+      <wsdl:input message="tns:TrialCreationSoapIn" />
+      <wsdl:output message="tns:TrialCreationSoapOut" />
+    </wsdl:operation>
+  </wsdl:portType>
+  <wsdl:binding name="AcceliantAPIServiceSoap" type="tns:AcceliantAPIServiceSoap">
+    <soap:binding transport="http://schemas.xmlsoap.org/soap/http" />
+    <wsdl:operation name="ValidateUserLogin">
+      <soap:operation soapAction="http://tempuri.org/ValidateUserLogin" style="document" />
+      <wsdl:input>
+        <soap:body use="literal" />
+      </wsdl:input>
+      <wsdl:output>
+        <soap:body use="literal" />
+      </wsdl:output>
+    </wsdl:operation>
+    <wsdl:operation name="UserInformation">
+      <soap:operation soapAction="http://tempuri.org/UserInformation" style="document" />
+      <wsdl:input>
+        <soap:body use="literal" />
+      </wsdl:input>
+      <wsdl:output>
+        <soap:body use="literal" />
+      </wsdl:output>
+    </wsdl:operation>
+    <wsdl:operation name="VersionInformation">
+      <soap:operation soapAction="http://tempuri.org/VersionInformation" style="document" />
+      <wsdl:input>
+        <soap:body use="literal" />
+      </wsdl:input>
+      <wsdl:output>
+        <soap:body use="literal" />
+      </wsdl:output>
+    </wsdl:operation>
+    <wsdl:operation name="GetTrialType">
+      <soap:operation soapAction="http://tempuri.org/GetTrialType" style="document" />
+      <wsdl:input>
+        <soap:body use="literal" />
+      </wsdl:input>
+      <wsdl:output>
+        <soap:body use="literal" />
+      </wsdl:output>
+    </wsdl:operation>
+    <wsdl:operation name="PortalProcess">
+      <soap:operation soapAction="http://tempuri.org/PortalProcess" style="document" />
+      <wsdl:input>
+        <soap:body use="literal" />
+      </wsdl:input>
+      <wsdl:output>
+        <soap:body use="literal" />
+      </wsdl:output>
+    </wsdl:operation>
+    <wsdl:operation name="GetSiteList">
+      <soap:operation soapAction="http://tempuri.org/GetSiteList" style="document" />
+      <wsdl:input>
+        <soap:body use="literal" />
+      </wsdl:input>
+      <wsdl:output>
+        <soap:body use="literal" />
+      </wsdl:output>
+    </wsdl:operation>
+    <wsdl:operation name="GetUserList">
+      <soap:operation soapAction="http://tempuri.org/GetUserList" style="document" />
+      <wsdl:input>
+        <soap:body use="literal" />
+      </wsdl:input>
+      <wsdl:output>
+        <soap:body use="literal" />
+      </wsdl:output>
+    </wsdl:operation>
+    <wsdl:operation name="ValidateUserName">
+      <soap:operation soapAction="http://tempuri.org/ValidateUserName" style="document" />
+      <wsdl:input>
+        <soap:body use="literal" />
+      </wsdl:input>
+      <wsdl:output>
+        <soap:body use="literal" />
+      </wsdl:output>
+    </wsdl:operation>
+    <wsdl:operation name="GetSecretQuestions">
+      <soap:operation soapAction="http://tempuri.org/GetSecretQuestions" style="document" />
+      <wsdl:input>
+        <soap:body use="literal" />
+      </wsdl:input>
+      <wsdl:output>
+        <soap:body use="literal" />
+      </wsdl:output>
+    </wsdl:operation>
+    <wsdl:operation name="ValidateSecretQuestionAnswer">
+      <soap:operation soapAction="http://tempuri.org/ValidateSecretQuestionAnswer" style="document" />
+      <wsdl:input>
+        <soap:body use="literal" />
+      </wsdl:input>
+      <wsdl:output>
+        <soap:body use="literal" />
+      </wsdl:output>
+    </wsdl:operation>
+    <wsdl:operation name="IsLMSActive">
+      <soap:operation soapAction="http://tempuri.org/IsLMSActive" style="document" />
+      <wsdl:input>
+        <soap:body use="literal" />
+      </wsdl:input>
+      <wsdl:output>
+        <soap:body use="literal" />
+      </wsdl:output>
+    </wsdl:operation>
+    <wsdl:operation name="UpdateUserPassword">
+      <soap:operation soapAction="http://tempuri.org/UpdateUserPassword" style="document" />
+      <wsdl:input>
+        <soap:body use="literal" />
+      </wsdl:input>
+      <wsdl:output>
+        <soap:body use="literal" />
+      </wsdl:output>
+    </wsdl:operation>
+    <wsdl:operation name="GetOptionalSectionList">
+      <soap:operation soapAction="http://tempuri.org/GetOptionalSectionList" style="document" />
+      <wsdl:input>
+        <soap:body use="literal" />
+      </wsdl:input>
+      <wsdl:output>
+        <soap:body use="literal" />
+      </wsdl:output>
+    </wsdl:operation>
+    <wsdl:operation name="CreateNewSite">
+      <soap:operation soapAction="http://tempuri.org/CreateNewSite" style="document" />
+      <wsdl:input>
+        <soap:body use="literal" />
+      </wsdl:input>
+      <wsdl:output>
+        <soap:body use="literal" />
+      </wsdl:output>
+    </wsdl:operation>
+    <wsdl:operation name="UpdateSite">
+      <soap:operation soapAction="http://tempuri.org/UpdateSite" style="document" />
+      <wsdl:input>
+        <soap:body use="literal" />
+      </wsdl:input>
+      <wsdl:output>
+        <soap:body use="literal" />
+      </wsdl:output>
+    </wsdl:operation>
+    <wsdl:operation name="DeleteSite">
+      <soap:operation soapAction="http://tempuri.org/DeleteSite" style="document" />
+      <wsdl:input>
+        <soap:body use="literal" />
+      </wsdl:input>
+      <wsdl:output>
+        <soap:body use="literal" />
+      </wsdl:output>
+    </wsdl:operation>
+    <wsdl:operation name="UpdateUserInfo">
+      <soap:operation soapAction="http://tempuri.org/UpdateUserInfo" style="document" />
+      <wsdl:input>
+        <soap:body use="literal" />
+      </wsdl:input>
+      <wsdl:output>
+        <soap:body use="literal" />
+      </wsdl:output>
+    </wsdl:operation>
+    <wsdl:operation name="GetSiteInfo">
+      <soap:operation soapAction="http://tempuri.org/GetSiteInfo" style="document" />
+      <wsdl:input>
+        <soap:body use="literal" />
+      </wsdl:input>
+      <wsdl:output>
+        <soap:body use="literal" />
+      </wsdl:output>
+    </wsdl:operation>
+    <wsdl:operation name="GetUserInfo">
+      <soap:operation soapAction="http://tempuri.org/GetUserInfo" style="document" />
+      <wsdl:input>
+        <soap:body use="literal" />
+      </wsdl:input>
+      <wsdl:output>
+        <soap:body use="literal" />
+      </wsdl:output>
+    </wsdl:operation>
+    <wsdl:operation name="LogoutSession">
+      <soap:operation soapAction="http://tempuri.org/LogoutSession" style="document" />
+      <wsdl:input>
+        <soap:body use="literal" />
+      </wsdl:input>
+      <wsdl:output>
+        <soap:body use="literal" />
+      </wsdl:output>
+    </wsdl:operation>
+    <wsdl:operation name="SessionExpiryTime">
+      <soap:operation soapAction="http://tempuri.org/SessionExpiryTime" style="document" />
+      <wsdl:input>
+        <soap:body use="literal" />
+      </wsdl:input>
+      <wsdl:output>
+        <soap:body use="literal" />
+      </wsdl:output>
+    </wsdl:operation>
+    <wsdl:operation name="UpdatePassword">
+      <soap:operation soapAction="http://tempuri.org/UpdatePassword" style="document" />
+      <wsdl:input>
+        <soap:body use="literal" />
+      </wsdl:input>
+      <wsdl:output>
+        <soap:body use="literal" />
+      </wsdl:output>
+    </wsdl:operation>
+    <wsdl:operation name="GetGlobalResource">
+      <soap:operation soapAction="http://tempuri.org/GetGlobalResource" style="document" />
+      <wsdl:input>
+        <soap:body use="literal" />
+      </wsdl:input>
+      <wsdl:output>
+        <soap:body use="literal" />
+      </wsdl:output>
+    </wsdl:operation>
+    <wsdl:operation name="GetAllTimeZone">
+      <soap:operation soapAction="http://tempuri.org/GetAllTimeZone" style="document" />
+      <wsdl:input>
+        <soap:body use="literal" />
+      </wsdl:input>
+      <wsdl:output>
+        <soap:body use="literal" />
+      </wsdl:output>
+    </wsdl:operation>
+    <wsdl:operation name="GetAllRoles">
+      <soap:operation soapAction="http://tempuri.org/GetAllRoles" style="document" />
+      <wsdl:input>
+        <soap:body use="literal" />
+      </wsdl:input>
+      <wsdl:output>
+        <soap:body use="literal" />
+      </wsdl:output>
+    </wsdl:operation>
+    <wsdl:operation name="GetPrivilege">
+      <soap:operation soapAction="http://tempuri.org/GetPrivilege" style="document" />
+      <wsdl:input>
+        <soap:body use="literal" />
+      </wsdl:input>
+      <wsdl:output>
+        <soap:body use="literal" />
+      </wsdl:output>
+    </wsdl:operation>
+    <wsdl:operation name="GetGroupPriviledge">
+      <soap:operation soapAction="http://tempuri.org/GetGroupPriviledge" style="document" />
+      <wsdl:input>
+        <soap:body use="literal" />
+      </wsdl:input>
+      <wsdl:output>
+        <soap:body use="literal" />
+      </wsdl:output>
+    </wsdl:operation>
+    <wsdl:operation name="GetGroupList">
+      <soap:operation soapAction="http://tempuri.org/GetGroupList" style="document" />
+      <wsdl:input>
+        <soap:body use="literal" />
+      </wsdl:input>
+      <wsdl:output>
+        <soap:body use="literal" />
+      </wsdl:output>
+    </wsdl:operation>
+    <wsdl:operation name="SaveUserInfo">
+      <soap:operation soapAction="http://tempuri.org/SaveUserInfo" style="document" />
+      <wsdl:input>
+        <soap:body use="literal" />
+      </wsdl:input>
+      <wsdl:output>
+        <soap:body use="literal" />
+      </wsdl:output>
+    </wsdl:operation>
+    <wsdl:operation name="GetTrialLanguage">
+      <soap:operation soapAction="http://tempuri.org/GetTrialLanguage" style="document" />
+      <wsdl:input>
+        <soap:body use="literal" />
+      </wsdl:input>
+      <wsdl:output>
+        <soap:body use="literal" />
+      </wsdl:output>
+    </wsdl:operation>
+    <wsdl:operation name="GetAllSecretQuestionFromConfigFile">
+      <soap:operation soapAction="http://tempuri.org/GetAllSecretQuestionFromConfigFile" style="document" />
+      <wsdl:input>
+        <soap:body use="literal" />
+      </wsdl:input>
+      <wsdl:output>
+        <soap:body use="literal" />
+      </wsdl:output>
+    </wsdl:operation>
+    <wsdl:operation name="GetDataFromConfigFile">
+      <soap:operation soapAction="http://tempuri.org/GetDataFromConfigFile" style="document" />
+      <wsdl:input>
+        <soap:body use="literal" />
+      </wsdl:input>
+      <wsdl:output>
+        <soap:body use="literal" />
+      </wsdl:output>
+    </wsdl:operation>
+    <wsdl:operation name="TransformSREXML">
+      <soap:operation soapAction="http://tempuri.org/TransformSREXML" style="document" />
+      <wsdl:input>
+        <soap:body use="literal" />
+      </wsdl:input>
+      <wsdl:output>
+        <soap:body use="literal" />
+      </wsdl:output>
+    </wsdl:operation>
+    <wsdl:operation name="GetFieldsHTML">
+      <soap:operation soapAction="http://tempuri.org/GetFieldsHTML" style="document" />
+      <wsdl:input>
+        <soap:body use="literal" />
+      </wsdl:input>
+      <wsdl:output>
+        <soap:body use="literal" />
+      </wsdl:output>
+    </wsdl:operation>
+    <wsdl:operation name="CreateRole">
+      <soap:operation soapAction="http://tempuri.org/CreateRole" style="document" />
+      <wsdl:input>
+        <soap:body use="literal" />
+      </wsdl:input>
+      <wsdl:output>
+        <soap:body use="literal" />
+      </wsdl:output>
+    </wsdl:operation>
+    <wsdl:operation name="DeleteRole">
+      <soap:operation soapAction="http://tempuri.org/DeleteRole" style="document" />
+      <wsdl:input>
+        <soap:body use="literal" />
+      </wsdl:input>
+      <wsdl:output>
+        <soap:body use="literal" />
+      </wsdl:output>
+    </wsdl:operation>
+    <wsdl:operation name="GetMailList">
+      <soap:operation soapAction="http://tempuri.org/GetMailList" style="document" />
+      <wsdl:input>
+        <soap:body use="literal" />
+      </wsdl:input>
+      <wsdl:output>
+        <soap:body use="literal" />
+      </wsdl:output>
+    </wsdl:operation>
+    <wsdl:operation name="ShowMsgDetail">
+      <soap:operation soapAction="http://tempuri.org/ShowMsgDetail" style="document" />
+      <wsdl:input>
+        <soap:body use="literal" />
+      </wsdl:input>
+      <wsdl:output>
+        <soap:body use="literal" />
+      </wsdl:output>
+    </wsdl:operation>
+    <wsdl:operation name="SubmitCRF">
+      <soap:operation soapAction="http://tempuri.org/SubmitCRF" style="document" />
+      <wsdl:input>
+        <soap:body use="literal" />
+      </wsdl:input>
+      <wsdl:output>
+        <soap:body use="literal" />
+      </wsdl:output>
+    </wsdl:operation>
+    <wsdl:operation name="GetAllsection">
+      <soap:operation soapAction="http://tempuri.org/GetAllsection" style="document" />
+      <wsdl:input>
+        <soap:body use="literal" />
+      </wsdl:input>
+      <wsdl:output>
+        <soap:body use="literal" />
+      </wsdl:output>
+    </wsdl:operation>
+    <wsdl:operation name="GetExportData">
+      <soap:operation soapAction="http://tempuri.org/GetExportData" style="document" />
+      <wsdl:input>
+        <soap:body use="literal" />
+      </wsdl:input>
+      <wsdl:output>
+        <soap:body use="literal" />
+      </wsdl:output>
+    </wsdl:operation>
+    <wsdl:operation name="UploadFile">
+      <soap:operation soapAction="http://tempuri.org/UploadFile" style="document" />
+      <wsdl:input>
+        <soap:body use="literal" />
+      </wsdl:input>
+      <wsdl:output>
+        <soap:body use="literal" />
+      </wsdl:output>
+    </wsdl:operation>
+    <wsdl:operation name="CreateSubjects">
+      <soap:operation soapAction="http://tempuri.org/CreateSubjects" style="document" />
+      <wsdl:input>
+        <soap:body use="literal" />
+      </wsdl:input>
+      <wsdl:output>
+        <soap:body use="literal" />
+      </wsdl:output>
+    </wsdl:operation>
+    <wsdl:operation name="CRFObjectIdSequence">
+      <soap:operation soapAction="http://tempuri.org/CRFObjectIdSequence" style="document" />
+      <wsdl:input>
+        <soap:body use="literal" />
+      </wsdl:input>
+      <wsdl:output>
+        <soap:body use="literal" />
+      </wsdl:output>
+    </wsdl:operation>
+    <wsdl:operation name="GetSubjectList">
+      <soap:operation soapAction="http://tempuri.org/GetSubjectList" style="document" />
+      <wsdl:input>
+        <soap:body use="literal" />
+      </wsdl:input>
+      <wsdl:output>
+        <soap:body use="literal" />
+      </wsdl:output>
+    </wsdl:operation>
+    <wsdl:operation name="GetAllVisitSectionList">
+      <soap:operation soapAction="http://tempuri.org/GetAllVisitSectionList" style="document" />
+      <wsdl:input>
+        <soap:body use="literal" />
+      </wsdl:input>
+      <wsdl:output>
+        <soap:body use="literal" />
+      </wsdl:output>
+    </wsdl:operation>
+    <wsdl:operation name="GetSubjectSiteList">
+      <soap:operation soapAction="http://tempuri.org/GetSubjectSiteList" style="document" />
+      <wsdl:input>
+        <soap:body use="literal" />
+      </wsdl:input>
+      <wsdl:output>
+        <soap:body use="literal" />
+      </wsdl:output>
+    </wsdl:operation>
+    <wsdl:operation name="TrialCreation">
+      <soap:operation soapAction="http://tempuri.org/TrialCreation" style="document" />
+      <wsdl:input>
+        <soap:body use="literal" />
+      </wsdl:input>
+      <wsdl:output>
+        <soap:body use="literal" />
+      </wsdl:output>
+    </wsdl:operation>
+  </wsdl:binding>
+  <wsdl:binding name="AcceliantAPIServiceSoap12" type="tns:AcceliantAPIServiceSoap">
+    <soap12:binding transport="http://schemas.xmlsoap.org/soap/http" />
+    <wsdl:operation name="ValidateUserLogin">
+      <soap12:operation soapAction="http://tempuri.org/ValidateUserLogin" style="document" />
+      <wsdl:input>
+        <soap12:body use="literal" />
+      </wsdl:input>
+      <wsdl:output>
+        <soap12:body use="literal" />
+      </wsdl:output>
+    </wsdl:operation>
+    <wsdl:operation name="UserInformation">
+      <soap12:operation soapAction="http://tempuri.org/UserInformation" style="document" />
+      <wsdl:input>
+        <soap12:body use="literal" />
+      </wsdl:input>
+      <wsdl:output>
+        <soap12:body use="literal" />
+      </wsdl:output>
+    </wsdl:operation>
+    <wsdl:operation name="VersionInformation">
+      <soap12:operation soapAction="http://tempuri.org/VersionInformation" style="document" />
+      <wsdl:input>
+        <soap12:body use="literal" />
+      </wsdl:input>
+      <wsdl:output>
+        <soap12:body use="literal" />
+      </wsdl:output>
+    </wsdl:operation>
+    <wsdl:operation name="GetTrialType">
+      <soap12:operation soapAction="http://tempuri.org/GetTrialType" style="document" />
+      <wsdl:input>
+        <soap12:body use="literal" />
+      </wsdl:input>
+      <wsdl:output>
+        <soap12:body use="literal" />
+      </wsdl:output>
+    </wsdl:operation>
+    <wsdl:operation name="PortalProcess">
+      <soap12:operation soapAction="http://tempuri.org/PortalProcess" style="document" />
+      <wsdl:input>
+        <soap12:body use="literal" />
+      </wsdl:input>
+      <wsdl:output>
+        <soap12:body use="literal" />
+      </wsdl:output>
+    </wsdl:operation>
+    <wsdl:operation name="GetSiteList">
+      <soap12:operation soapAction="http://tempuri.org/GetSiteList" style="document" />
+      <wsdl:input>
+        <soap12:body use="literal" />
+      </wsdl:input>
+      <wsdl:output>
+        <soap12:body use="literal" />
+      </wsdl:output>
+    </wsdl:operation>
+    <wsdl:operation name="GetUserList">
+      <soap12:operation soapAction="http://tempuri.org/GetUserList" style="document" />
+      <wsdl:input>
+        <soap12:body use="literal" />
+      </wsdl:input>
+      <wsdl:output>
+        <soap12:body use="literal" />
+      </wsdl:output>
+    </wsdl:operation>
+    <wsdl:operation name="ValidateUserName">
+      <soap12:operation soapAction="http://tempuri.org/ValidateUserName" style="document" />
+      <wsdl:input>
+        <soap12:body use="literal" />
+      </wsdl:input>
+      <wsdl:output>
+        <soap12:body use="literal" />
+      </wsdl:output>
+    </wsdl:operation>
+    <wsdl:operation name="GetSecretQuestions">
+      <soap12:operation soapAction="http://tempuri.org/GetSecretQuestions" style="document" />
+      <wsdl:input>
+        <soap12:body use="literal" />
+      </wsdl:input>
+      <wsdl:output>
+        <soap12:body use="literal" />
+      </wsdl:output>
+    </wsdl:operation>
+    <wsdl:operation name="ValidateSecretQuestionAnswer">
+      <soap12:operation soapAction="http://tempuri.org/ValidateSecretQuestionAnswer" style="document" />
+      <wsdl:input>
+        <soap12:body use="literal" />
+      </wsdl:input>
+      <wsdl:output>
+        <soap12:body use="literal" />
+      </wsdl:output>
+    </wsdl:operation>
+    <wsdl:operation name="IsLMSActive">
+      <soap12:operation soapAction="http://tempuri.org/IsLMSActive" style="document" />
+      <wsdl:input>
+        <soap12:body use="literal" />
+      </wsdl:input>
+      <wsdl:output>
+        <soap12:body use="literal" />
+      </wsdl:output>
+    </wsdl:operation>
+    <wsdl:operation name="UpdateUserPassword">
+      <soap12:operation soapAction="http://tempuri.org/UpdateUserPassword" style="document" />
+      <wsdl:input>
+        <soap12:body use="literal" />
+      </wsdl:input>
+      <wsdl:output>
+        <soap12:body use="literal" />
+      </wsdl:output>
+    </wsdl:operation>
+    <wsdl:operation name="GetOptionalSectionList">
+      <soap12:operation soapAction="http://tempuri.org/GetOptionalSectionList" style="document" />
+      <wsdl:input>
+        <soap12:body use="literal" />
+      </wsdl:input>
+      <wsdl:output>
+        <soap12:body use="literal" />
+      </wsdl:output>
+    </wsdl:operation>
+    <wsdl:operation name="CreateNewSite">
+      <soap12:operation soapAction="http://tempuri.org/CreateNewSite" style="document" />
+      <wsdl:input>
+        <soap12:body use="literal" />
+      </wsdl:input>
+      <wsdl:output>
+        <soap12:body use="literal" />
+      </wsdl:output>
+    </wsdl:operation>
+    <wsdl:operation name="UpdateSite">
+      <soap12:operation soapAction="http://tempuri.org/UpdateSite" style="document" />
+      <wsdl:input>
+        <soap12:body use="literal" />
+      </wsdl:input>
+      <wsdl:output>
+        <soap12:body use="literal" />
+      </wsdl:output>
+    </wsdl:operation>
+    <wsdl:operation name="DeleteSite">
+      <soap12:operation soapAction="http://tempuri.org/DeleteSite" style="document" />
+      <wsdl:input>
+        <soap12:body use="literal" />
+      </wsdl:input>
+      <wsdl:output>
+        <soap12:body use="literal" />
+      </wsdl:output>
+    </wsdl:operation>
+    <wsdl:operation name="UpdateUserInfo">
+      <soap12:operation soapAction="http://tempuri.org/UpdateUserInfo" style="document" />
+      <wsdl:input>
+        <soap12:body use="literal" />
+      </wsdl:input>
+      <wsdl:output>
+        <soap12:body use="literal" />
+      </wsdl:output>
+    </wsdl:operation>
+    <wsdl:operation name="GetSiteInfo">
+      <soap12:operation soapAction="http://tempuri.org/GetSiteInfo" style="document" />
+      <wsdl:input>
+        <soap12:body use="literal" />
+      </wsdl:input>
+      <wsdl:output>
+        <soap12:body use="literal" />
+      </wsdl:output>
+    </wsdl:operation>
+    <wsdl:operation name="GetUserInfo">
+      <soap12:operation soapAction="http://tempuri.org/GetUserInfo" style="document" />
+      <wsdl:input>
+        <soap12:body use="literal" />
+      </wsdl:input>
+      <wsdl:output>
+        <soap12:body use="literal" />
+      </wsdl:output>
+    </wsdl:operation>
+    <wsdl:operation name="LogoutSession">
+      <soap12:operation soapAction="http://tempuri.org/LogoutSession" style="document" />
+      <wsdl:input>
+        <soap12:body use="literal" />
+      </wsdl:input>
+      <wsdl:output>
+        <soap12:body use="literal" />
+      </wsdl:output>
+    </wsdl:operation>
+    <wsdl:operation name="SessionExpiryTime">
+      <soap12:operation soapAction="http://tempuri.org/SessionExpiryTime" style="document" />
+      <wsdl:input>
+        <soap12:body use="literal" />
+      </wsdl:input>
+      <wsdl:output>
+        <soap12:body use="literal" />
+      </wsdl:output>
+    </wsdl:operation>
+    <wsdl:operation name="UpdatePassword">
+      <soap12:operation soapAction="http://tempuri.org/UpdatePassword" style="document" />
+      <wsdl:input>
+        <soap12:body use="literal" />
+      </wsdl:input>
+      <wsdl:output>
+        <soap12:body use="literal" />
+      </wsdl:output>
+    </wsdl:operation>
+    <wsdl:operation name="GetGlobalResource">
+      <soap12:operation soapAction="http://tempuri.org/GetGlobalResource" style="document" />
+      <wsdl:input>
+        <soap12:body use="literal" />
+      </wsdl:input>
+      <wsdl:output>
+        <soap12:body use="literal" />
+      </wsdl:output>
+    </wsdl:operation>
+    <wsdl:operation name="GetAllTimeZone">
+      <soap12:operation soapAction="http://tempuri.org/GetAllTimeZone" style="document" />
+      <wsdl:input>
+        <soap12:body use="literal" />
+      </wsdl:input>
+      <wsdl:output>
+        <soap12:body use="literal" />
+      </wsdl:output>
+    </wsdl:operation>
+    <wsdl:operation name="GetAllRoles">
+      <soap12:operation soapAction="http://tempuri.org/GetAllRoles" style="document" />
+      <wsdl:input>
+        <soap12:body use="literal" />
+      </wsdl:input>
+      <wsdl:output>
+        <soap12:body use="literal" />
+      </wsdl:output>
+    </wsdl:operation>
+    <wsdl:operation name="GetPrivilege">
+      <soap12:operation soapAction="http://tempuri.org/GetPrivilege" style="document" />
+      <wsdl:input>
+        <soap12:body use="literal" />
+      </wsdl:input>
+      <wsdl:output>
+        <soap12:body use="literal" />
+      </wsdl:output>
+    </wsdl:operation>
+    <wsdl:operation name="GetGroupPriviledge">
+      <soap12:operation soapAction="http://tempuri.org/GetGroupPriviledge" style="document" />
+      <wsdl:input>
+        <soap12:body use="literal" />
+      </wsdl:input>
+      <wsdl:output>
+        <soap12:body use="literal" />
+      </wsdl:output>
+    </wsdl:operation>
+    <wsdl:operation name="GetGroupList">
+      <soap12:operation soapAction="http://tempuri.org/GetGroupList" style="document" />
+      <wsdl:input>
+        <soap12:body use="literal" />
+      </wsdl:input>
+      <wsdl:output>
+        <soap12:body use="literal" />
+      </wsdl:output>
+    </wsdl:operation>
+    <wsdl:operation name="SaveUserInfo">
+      <soap12:operation soapAction="http://tempuri.org/SaveUserInfo" style="document" />
+      <wsdl:input>
+        <soap12:body use="literal" />
+      </wsdl:input>
+      <wsdl:output>
+        <soap12:body use="literal" />
+      </wsdl:output>
+    </wsdl:operation>
+    <wsdl:operation name="GetTrialLanguage">
+      <soap12:operation soapAction="http://tempuri.org/GetTrialLanguage" style="document" />
+      <wsdl:input>
+        <soap12:body use="literal" />
+      </wsdl:input>
+      <wsdl:output>
+        <soap12:body use="literal" />
+      </wsdl:output>
+    </wsdl:operation>
+    <wsdl:operation name="GetAllSecretQuestionFromConfigFile">
+      <soap12:operation soapAction="http://tempuri.org/GetAllSecretQuestionFromConfigFile" style="document" />
+      <wsdl:input>
+        <soap12:body use="literal" />
+      </wsdl:input>
+      <wsdl:output>
+        <soap12:body use="literal" />
+      </wsdl:output>
+    </wsdl:operation>
+    <wsdl:operation name="GetDataFromConfigFile">
+      <soap12:operation soapAction="http://tempuri.org/GetDataFromConfigFile" style="document" />
+      <wsdl:input>
+        <soap12:body use="literal" />
+      </wsdl:input>
+      <wsdl:output>
+        <soap12:body use="literal" />
+      </wsdl:output>
+    </wsdl:operation>
+    <wsdl:operation name="TransformSREXML">
+      <soap12:operation soapAction="http://tempuri.org/TransformSREXML" style="document" />
+      <wsdl:input>
+        <soap12:body use="literal" />
+      </wsdl:input>
+      <wsdl:output>
+        <soap12:body use="literal" />
+      </wsdl:output>
+    </wsdl:operation>
+    <wsdl:operation name="GetFieldsHTML">
+      <soap12:operation soapAction="http://tempuri.org/GetFieldsHTML" style="document" />
+      <wsdl:input>
+        <soap12:body use="literal" />
+      </wsdl:input>
+      <wsdl:output>
+        <soap12:body use="literal" />
+      </wsdl:output>
+    </wsdl:operation>
+    <wsdl:operation name="CreateRole">
+      <soap12:operation soapAction="http://tempuri.org/CreateRole" style="document" />
+      <wsdl:input>
+        <soap12:body use="literal" />
+      </wsdl:input>
+      <wsdl:output>
+        <soap12:body use="literal" />
+      </wsdl:output>
+    </wsdl:operation>
+    <wsdl:operation name="DeleteRole">
+      <soap12:operation soapAction="http://tempuri.org/DeleteRole" style="document" />
+      <wsdl:input>
+        <soap12:body use="literal" />
+      </wsdl:input>
+      <wsdl:output>
+        <soap12:body use="literal" />
+      </wsdl:output>
+    </wsdl:operation>
+    <wsdl:operation name="GetMailList">
+      <soap12:operation soapAction="http://tempuri.org/GetMailList" style="document" />
+      <wsdl:input>
+        <soap12:body use="literal" />
+      </wsdl:input>
+      <wsdl:output>
+        <soap12:body use="literal" />
+      </wsdl:output>
+    </wsdl:operation>
+    <wsdl:operation name="ShowMsgDetail">
+      <soap12:operation soapAction="http://tempuri.org/ShowMsgDetail" style="document" />
+      <wsdl:input>
+        <soap12:body use="literal" />
+      </wsdl:input>
+      <wsdl:output>
+        <soap12:body use="literal" />
+      </wsdl:output>
+    </wsdl:operation>
+    <wsdl:operation name="SubmitCRF">
+      <soap12:operation soapAction="http://tempuri.org/SubmitCRF" style="document" />
+      <wsdl:input>
+        <soap12:body use="literal" />
+      </wsdl:input>
+      <wsdl:output>
+        <soap12:body use="literal" />
+      </wsdl:output>
+    </wsdl:operation>
+    <wsdl:operation name="GetAllsection">
+      <soap12:operation soapAction="http://tempuri.org/GetAllsection" style="document" />
+      <wsdl:input>
+        <soap12:body use="literal" />
+      </wsdl:input>
+      <wsdl:output>
+        <soap12:body use="literal" />
+      </wsdl:output>
+    </wsdl:operation>
+    <wsdl:operation name="GetExportData">
+      <soap12:operation soapAction="http://tempuri.org/GetExportData" style="document" />
+      <wsdl:input>
+        <soap12:body use="literal" />
+      </wsdl:input>
+      <wsdl:output>
+        <soap12:body use="literal" />
+      </wsdl:output>
+    </wsdl:operation>
+    <wsdl:operation name="UploadFile">
+      <soap12:operation soapAction="http://tempuri.org/UploadFile" style="document" />
+      <wsdl:input>
+        <soap12:body use="literal" />
+      </wsdl:input>
+      <wsdl:output>
+        <soap12:body use="literal" />
+      </wsdl:output>
+    </wsdl:operation>
+    <wsdl:operation name="CreateSubjects">
+      <soap12:operation soapAction="http://tempuri.org/CreateSubjects" style="document" />
+      <wsdl:input>
+        <soap12:body use="literal" />
+      </wsdl:input>
+      <wsdl:output>
+        <soap12:body use="literal" />
+      </wsdl:output>
+    </wsdl:operation>
+    <wsdl:operation name="CRFObjectIdSequence">
+      <soap12:operation soapAction="http://tempuri.org/CRFObjectIdSequence" style="document" />
+      <wsdl:input>
+        <soap12:body use="literal" />
+      </wsdl:input>
+      <wsdl:output>
+        <soap12:body use="literal" />
+      </wsdl:output>
+    </wsdl:operation>
+    <wsdl:operation name="GetSubjectList">
+      <soap12:operation soapAction="http://tempuri.org/GetSubjectList" style="document" />
+      <wsdl:input>
+        <soap12:body use="literal" />
+      </wsdl:input>
+      <wsdl:output>
+        <soap12:body use="literal" />
+      </wsdl:output>
+    </wsdl:operation>
+    <wsdl:operation name="GetAllVisitSectionList">
+      <soap12:operation soapAction="http://tempuri.org/GetAllVisitSectionList" style="document" />
+      <wsdl:input>
+        <soap12:body use="literal" />
+      </wsdl:input>
+      <wsdl:output>
+        <soap12:body use="literal" />
+      </wsdl:output>
+    </wsdl:operation>
+    <wsdl:operation name="GetSubjectSiteList">
+      <soap12:operation soapAction="http://tempuri.org/GetSubjectSiteList" style="document" />
+      <wsdl:input>
+        <soap12:body use="literal" />
+      </wsdl:input>
+      <wsdl:output>
+        <soap12:body use="literal" />
+      </wsdl:output>
+    </wsdl:operation>
+    <wsdl:operation name="TrialCreation">
+      <soap12:operation soapAction="http://tempuri.org/TrialCreation" style="document" />
+      <wsdl:input>
+        <soap12:body use="literal" />
+      </wsdl:input>
+      <wsdl:output>
+        <soap12:body use="literal" />
+      </wsdl:output>
+    </wsdl:operation>
+  </wsdl:binding>
+  <wsdl:service name="AcceliantAPIService">
+    <wsdl:port name="AcceliantAPIServiceSoap" binding="tns:AcceliantAPIServiceSoap">
+      <soap:address location="http://172.16.50.71/acceliant/acceliantapi/AcceliantAPIService.asmx" />
+    </wsdl:port>
+    <wsdl:port name="AcceliantAPIServiceSoap12" binding="tns:AcceliantAPIServiceSoap12">
+      <soap12:address location="http://172.16.50.71/acceliant/acceliantapi/AcceliantAPIService.asmx" />
+    </wsdl:port>
+  </wsdl:service>
+</wsdl:definitions>

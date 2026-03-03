@@ -1,0 +1,689 @@
+﻿/*Used for Validations*/
+.mandatory
+{
+    FONT-FAMILY: Tahoma;
+    COLOR: red;
+    FONT-SIZE: 12px;
+    FONT-WEIGHT: normal;
+}
+
+.ValidtionStyle
+{
+	border-color:#F08080;
+	border-style:solid;
+	border-width:thin;
+}
+.ErrorMessage
+{
+    FONT-FAMILY: Calibri;
+    COLOR: red;
+    FONT-SIZE: 12px;
+    FONT-WEIGHT: bold;    
+}
+.bodySmall
+{
+    FONT-FAMILY: Verdana, Arial, Helvetica, sans-serif;
+    FONT-SIZE: 10px;
+    color:#BBDDFF;
+    font-weight:normal;    
+}
+.textBox
+{
+	border-color:#61AFDA;
+	border-style:solid;
+	border-width:thin;
+}
+/*Validations Ends Here*/
+/*used for Legend*/
+.Headerfont
+{
+    FONT-FAMILY: Tahoma;
+    FONT-SIZE: 12px;
+    FONT-WEIGHT: bold;
+    color:Black;
+}
+/*used for Legend*/
+.copyrights
+{
+    FONT-FAMILY: Calibri;
+    FONT-SIZE: 9px;
+    FONT-WEIGHT: lighter;
+}
+.Legend
+{
+	color: Black;
+	font-family:Calibri;
+	font-size:14px;
+	font-weight:bold;	
+}
+.search
+{
+	background: white url(../image/icon_mglassb.png) right no-repeat;
+	padding-left:10px;
+}
+.scheduleHour {  font-family: Verdana, Arial, Helvetica, sans-serif; font-size: 10px; font-weight: bold; background-color: #CCCCFF}
+.scheduleTimeBusy { font-family: Verdana, Arial, Helvetica, sans-serif; font-size: 10px; background-color: #FFF2F2}
+.scheduleTimeFree { font-family: Verdana, Arial, Helvetica, sans-serif; font-size: 10px; background-color: #E3E3E3 }
+.data_group_bottom_image{display:block;position:relative;border:2px;width:199px; height:33px;float:left;}
+.data_group_bottom_text{position:absolute;font: normal 12px Verdana, Arial, Helvetica, sans-serif;min-width:3px;top:10px;color:black;left:40px;text-decoration:none;float:left;}
+.admin_left_bottom_image{display:block;position:relative;border:2px;width:199px; height:33px;float:left;}
+.admin_left_bottom_text{position:absolute;min-width:3px;top:10px;color:black;left:40px;text-decoration:none;float:left;font: normal 12px Verdana, Arial, Helvetica, sans-serif;}
+.doc_left_bottom_text{position:relative;cursor:default;font: normal 12px Verdana, Arial, Helvetica, sans-serif;min-width:3px;top:-26px;color:black;left:40px;text-decoration:none;float:left;}
+.leftTopCultureImageInfo{display:block;position:relative; height:28px;float:left;}
+.leftTopCultureTextInfo{position:absolute;overflow:auto; float: left;padding-left: 20px;left:0px; top:6px;color:black;width:175px;font: bold 12px Verdana, Arial, Helvetica, sans-serif;}
+.homePageTextCultureInfo{position: absolute; margin: 0px; padding-right: 0px; float: left; color: black; font-size: 10px; top: 38px; font-weight: bold;}
+.epro_bottom_image{display:block;position:relative;border:2px;width:199px; height:33px;float:left;}
+.epro_bottom_text{position:absolute;min-width:3px;top:10px;color:black;left:40px;text-decoration:none;float:left;font: normal 12px Verdana, Arial, Helvetica, sans-serif;}
+
+TD.color
+{
+    FONT-FAMILY: Tahoma;
+    COLOR: #6699cc;
+    FONT-SIZE: 12px;
+    FONT-WEIGHT: bold
+}
+
+TD.login
+{
+    FONT-FAMILY: arial;
+    BACKGROUND-POSITION: center 50%;
+    COLOR: #999999;
+    FONT-SIZE: 10px;
+    VERTICAL-ALIGN: bottom;
+    FONT-WEIGHT: bolder
+}
+TD.loginscreen
+{
+    FONT-FAMILY: Verdana;
+    FONT-SIZE: 12px;
+    FONT-WEIGHT: bold;
+    COLOR:Black;
+}
+.trheader
+{
+    BACKGROUND-IMAGE: url(../Images/bluebarbg_createrole.jpg);
+    TEXT-ALIGN: justify;
+    FONT-FAMILY: Tahoma;
+    COLOR: #000000;
+    FONT-SIZE: 12px;
+    FONT-WEIGHT: bold
+}
+.fontalert
+{
+    FONT-FAMILY: Tahoma;
+    COLOR: #ff4500;
+    FONT-SIZE: 12px;
+    FONT-WEIGHT: 600
+}
+.trBgcolorFontBlue
+{
+    TEXT-ALIGN: left;
+    BACKGROUND-COLOR: #f1f5f8;
+    FONT-FAMILY: Tahoma;
+    FONT-SIZE: 12px;
+    FONT-WEIGHT: normal
+}
+/* Start Top Menu Styles */
+.menuClinicalInfo
+{
+	position: relative; 
+	display: block; 
+	float: left;
+	color: black; 
+	font: 500 10px Verdana, Arial, Helvetica, sans-serif; 
+	top: -3px; 
+	left: 50px; 
+	clear: both;
+	width:55px;
+}
+.menuDataInfo
+{
+	position: relative; 
+    display: block; 
+    float: left; 
+    color: black;
+    font: 500 10px Verdana, Arial, Helvetica, sans-serif; 
+    top: -3px; 
+    left: 50px; 
+    clear: both;
+    width:55px;
+}
+.menuDocsInfo
+{
+	position: relative; 
+    display: block; 
+    float: left; 
+    color: black; 
+    font: 500 10px Verdana, Arial, Helvetica, sans-serif; 
+    top: -3px; 
+    left: 0px; 
+    clear: both;
+    width:50px;
+}
+.menuLMSInfo
+{
+	position: relative; 
+	display: block; 
+	float: left;  
+	color: black;  
+	font: 500 10px Verdana, Arial, Helvetica, sans-serif; 
+	top: -3px; 
+	left: 0px; 
+	clear: both;
+	width:50px;
+}
+.menuEPROInfo
+{
+	position: relative; 
+    display: block; 
+    float: left; 
+    color: black; 
+    font: 500 10px Verdana, Arial, Helvetica, sans-serif; 
+    top: -3px; 
+    left: 0px; 
+    clear: both;width:50px;
+}
+.menuAdminInfo
+{
+	position: relative; 
+	display: block; 
+	float: left; 
+	color: black; 
+	font: 500 10px Verdana, Arial, Helvetica, sans-serif; 
+	top: -3px; 
+	left: 25px; 
+	clear: both;
+	width:50px;
+}
+.menuTeamSiteInfo
+{
+	position: absolute; 
+    display: block; 
+    float: left; 
+    color: black;
+    font: 500 9px Verdana, Arial, Helvetica, sans-serif; 
+    top: 84px; 
+    left: 200px; 
+    clear: both;
+    width:55px;
+}
+.topRightMenuCultureTextInfo
+{
+	position: absolute;
+	padding:2px;
+	padding-top:0px;
+	display: block;
+	text-decoration:none;
+	color:black; 
+	float: left; 
+	top: 11px; 
+	left: 4px;
+	font: 500 10px Arial, Helvetica, sans-serif;
+	TEXT-TRANSFORM: none;
+    FONT-SIZE: 10px;
+    TEXT-DECORATION: none;
+    text-decoration:none;
+    color:#EEEEEE;
+}
+.topRightMenuCultureInfo
+{
+	position: relative; 
+	display: block;
+	min-width:34px;
+	float: left;
+	left:0px;
+	top:0px;
+	margin-left:4px;
+	font: 500 10px Verdana, Arial, Helvetica, sans-serif;
+}
+.teamclinical_group_bottom_image
+{
+	display:block;
+	position:relative;
+	border:2px;
+	width:199px;
+	padding:0px; 
+	height:33px;
+	float:left;
+}
+.teamclinical_group_bottom_text
+{
+	position:absolute;
+	font: normal 12px Verdana, Arial, Helvetica, sans-serif;
+	width:100px;
+	top:10px;
+	color:black;
+	left:40px;
+	text-decoration:none;
+	float:left;
+	z-index:1;
+}
+.subjectLeftBottomInfo
+{
+	display:block;
+	position:relative;
+	padding:0px;
+	margin:0px;
+	width:199px;
+	top:0px; 
+	height:33px;
+	float:left;
+}
+.subjectLeftBottomTextInfo
+{
+	position: absolute; 
+	float: left; 
+	left: 40px;
+	font: normal 12px Verdana, Arial, Helvetica, sans-serif;
+	top:8px;
+	text-decoration:none;
+	color:black;
+	z-index:-10px;
+}
+
+.topLeftMenuCultureInfo
+{
+	display:block;
+	top:-2px;
+	position:relative;
+	margin-left:4px;
+	padding:0px;
+	min-width:42px; 
+	height:51px;
+	float:left;
+	left:1px;
+	z-index:0;
+}
+.topLeftMenuCultureTextInfo
+{
+	position:absolute;
+    padding:0px;
+    float:left;
+    font: normal 10px Verdana, Arial, Helvetica, sans-serif;
+    min-height:3px;
+    min-width:3px;
+    top:35px;
+    color:black;
+    left:12%;
+    text-decoration:none;
+    z-index:0;
+}
+
+.topLeftMenuCultureTextInfo1
+{
+    font: bold 10px Verdana, Arial, Helvetica, sans-serif;
+	font-style:italic;
+    color:black;
+    text-decoration:none;
+    z-index:0;
+}
+.topLeftMenuCultureTextInfo2
+{
+	font-family: Calibri;
+	font-size: 12px; 
+	font-weight: bold; 
+	color: #003366;
+	background-color: #E1B5FF;
+	text-decoration: none;
+	z-index: 0;
+}
+.topMenuBorder
+{
+	font: bold 9px Verdana, Arial, Helvetica, sans-serif;
+	color: #003399;
+	text-decoration: none;
+	border : 1px solid #AF5EFF;
+	border-radius: 5px;	
+}
+.HomeLinks
+{
+    TEXT-TRANSFORM: none;
+    FONT-FAMILY: Tahoma;
+    COLOR: gray;
+    FONT-SIZE: 11px;
+    TEXT-DECORATION: none
+}
+.TopMenuHdr
+{
+	FONT-FAMILY: Calibri;
+    FONT-SIZE: 16px;
+    FONT-WEIGHT: bold;
+}
+.font2
+{
+    FONT-FAMILY: Tahoma;
+    FONT-SIZE: 12px;
+    FONT-WEIGHT: normal
+}
+/* End Top Menu Styles */
+
+/* Start - For Home Page */
+.boxWhite
+{
+    BACKGROUND-COLOR: #ffffff;
+    FONT-FAMILY: Verdana, Arial, Helvetica, sans-serif;
+    COLOR: gray;
+    FONT-SIZE: 10px;
+    TEXT-DECORATION: none
+}
+/*New CSS*/
+.TableBorder
+{
+	border: 1px solid #AF5EFF;
+	background-color: White;
+	/*height: 510px;*/
+}
+.TopTableBorder
+{
+	BACKGROUND-COLOR:#AF5EFF;
+	height: 1px;
+}
+.TableBorderwithoutTopLine
+{
+    border: 1px solid #6DBCD0;
+    border-top-color:White;
+    background-color: White;
+}
+.TableContent
+{
+	border: 1px solid #B97BE3;
+	background-color: White;
+}
+.PageText
+{
+	color: Purple;
+	font-family: Calibri;
+	font-size: 13px; 
+	font-weight: normal;
+	font-style:italic;
+}
+.LinkStyle
+{
+	color: #003366;
+	TEXT-ALIGN: left;
+	text-decoration:none;
+}
+
+.LinkStyleSmall
+{
+	font-family: tahoma; 
+	font-size: 11px; 
+	color: #003366;
+	TEXT-ALIGN: left;
+	text-decoration:none;
+}
+
+.LinkStyleBold
+{
+	font-family: tahoma; 
+	font-size: 11px; 
+	font-weight: bold;
+	color: #003366;
+	TEXT-ALIGN: left;
+	text-decoration:none;
+}
+
+.ContentHeader
+{
+	background-color: #AF7BE3;
+	font-family: Calibri;
+	font-size: 11px; 
+	font-weight:bold;
+	color: #003366;
+	TEXT-ALIGN: left;
+	text-decoration: none;
+}
+.leftTableHeaderTop
+{
+	font-family: Calibri; 
+	font-size: 12px; 
+	font-weight: bold; 
+	color: #003366;
+	background-color:#F7F8F9
+}
+.RightTableHeaderTop
+{
+	font-family: Calibri;
+	font-size: 16px; 
+	font-weight: bold; 
+	color: #003366;
+}
+.leftMenuFont
+{
+	font-family: Calibri;
+	font-size: 14px; 
+	font-weight: normal;
+}
+.leftMenuFilterFont
+{
+	font-family: Calibri;
+	font-size: 12px; 
+	font-weight: normal; 
+	color: #000000;
+}
+.RightHeaderSubFont1
+{
+	width:10%; 
+	font-family: Calibri; 
+	font-size: 14px; 
+	font-weight: normal; 
+	color: #30511E;
+}
+.dropDownStyle
+{
+	font-family: tahoma; 
+	font-size: 11px; 
+	font-weight: normal; 
+	color: black;
+	height:18px;
+}
+.TextBoxStyle
+{
+	border: 1px solid #AF5EFF; 
+	font-family: tahoma; 
+	font-size: 11px; 
+	font-style: normal; 
+	color: #000000;
+}
+.FilterTableBgColor
+{
+	background-color:#F0E0FF;
+}
+.ButtonStyle
+{
+	border: 1px solid #AF5EFF; 
+	background-color:#DAB5FF; 
+	color: #000000; 
+	font-size: 13px; 
+	font-family: Calibri;
+	font-weight: bold;
+}
+.mandatoryText
+{
+	font-family: Calibri;
+	font-size: 14px; 
+	font-weight: bold; 
+	color: Red;
+}
+.ImageColumnWidth
+{
+	width:3%;	
+}
+.NoteText
+{
+	font-family: tahoma; 
+	font-size: 13px; 
+	font-weight: normal; 
+	color : Purple;
+	font-style:italic;
+}
+.SearchMsg
+{
+	font-family: tahoma; 
+	font-size: 14px; 
+	font-weight: bolder; 
+	color : Black;
+}
+.line
+{
+	color : Black;
+}
+.BackGroundColor
+{	
+	background-color: #F0E0FF;
+}
+.ImageBackGroundColor
+{
+	color: Green;
+}
+/*Below css added for Gridview*/
+.GridViewStyle
+{    
+    border: 1px solid #B97BE3;
+	background-color: White; 	  
+}
+.GridViewStyle a
+{
+    color: Black;
+}
+.GridViewHeaderStyle th
+{
+	vertical-align:middle;
+	text-align:left;	
+    border-left: 0px solid #EBE9ED;
+    border-right: 0px solid #EBE9ED;
+}
+.GridViewHeaderStyle
+{
+    background-color: #AF7BE3;
+	font-family: tahoma; 
+	font-size: 11px; 
+	font-weight:bold;
+	color: #003366;
+	TEXT-ALIGN: left;
+	text-decoration: none;
+}
+.GridViewFooterStyle
+{
+	border-style: none;
+}
+
+.GridViewRowStyle
+{
+	font-family: tahoma; 
+	font-size: 11px; 
+	font-weight: normal; 	
+	background-color: white;
+	text-align:left;
+}
+
+.GridViewAlternatingRowStyle 
+{
+    font-family: tahoma; 
+	font-size: 11px; 
+	font-weight: normal; 	
+	background-color: #F3E0FF;
+	text-align:left;
+}
+
+.GridViewRowStyle td, .GridViewAlternatingRowStyle td
+{
+    border: 0px solid #EBE9ED;
+}
+
+.GridViewSelectedRowStyle
+{
+    background-color: #E2DED6;
+    font-weight: bold;
+    color: #333333;
+}
+
+.GridViewPagerStyle
+{
+    background-color: #284775;
+    color: #FFFFFF;
+}
+
+.GridViewPagerStyle table 
+{
+    margin: 0 auto 0 auto;
+}
+/*Gridview css ends*/
+/*Added for Coding Suggestions*/
+.PrefTerm0
+{
+	color:Maroon;
+	font-size:12px;
+	font-weight:bold;
+}
+.PrefTerm1
+{
+	color: Olive;
+	font-size:11px;
+	font-weight:bold;
+}
+.PrefTerm2
+{
+	color: Navy;
+	font-size:10px;
+	font-weight:bold;
+}
+.PrefTerm3
+{
+	color: Red;
+	font-size:10px;
+	font-weight:bold;
+}
+.PrefTerm4
+{
+	color: Blue;
+	font-size:10px;
+	font-weight: normal;
+}
+.PrefTerm5
+{
+	color: Black;
+	font-size:10px;
+	font-weight: normal;
+}
+/*Added for Coding Suggestions*/
+.TableBorderwithoutTopLine
+{
+    border: 1px solid #6DBCD0;
+    border-top-color:White;
+    background-color: White;
+}
+.OnMouseOver
+{
+	background-color: #9B6DC9;
+}
+
+.scheduleHour {  font-family: Verdana, Arial, Helvetica, sans-serif; font-size: 10px; font-weight: bold; background-color: #CCCCFF}
+.scheduleTimeBusy { font-family: Verdana, Arial, Helvetica, sans-serif; font-size: 10px; background-color: #FFF2F2}
+.scheduleTimeFree { font-family: Verdana, Arial, Helvetica, sans-serif; font-size: 10px; background-color: #E3E3E3 }
+
+
+.overlay 
+{ 
+    position: absolute; 
+    top: 0; 
+    left:0; 
+    width: 100%; 
+    height: 100%; 
+    background: #5A565D; 
+    display: none; 
+    opacity: 0.8; 
+    filter: alpha(opacity=50); 
+    -ms-filter:"progid:DXImageTransform.Microsoft.Alpha(Opacity=50)"; 
+} 
+.popup 
+{ 
+    position: absolute; 
+    top: 30%; 
+    left:35%; 
+    margin-left: -150px; 
+    margin-top: -100px; 
+    display: none; 
+    background: White; 
+} 
+

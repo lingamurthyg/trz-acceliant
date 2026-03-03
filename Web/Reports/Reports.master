@@ -1,0 +1,184 @@
+﻿<%@ Master Language="C#" MasterPageFile="~/MasterFiles/Main.Master" AutoEventWireup="true" CodeBehind="Reports.master.cs" Inherits="Acceliant.Reports.ReportMaster" %>
+
+<%@ Register Src="~/UserControls/HeaderControl.ascx" TagName="HeaderControl" TagPrefix="uc1" %>
+<asp:Content ID="AdminContent" ContentPlaceHolderID="cphMain" runat="server">
+    <script type="text/javascript" language="javascript">
+    </script>
+    <table style="width: 100%;" border="0" cellpadding="0" cellspacing="0">
+        <tr>
+           <td class="<%=Convert.ToString(Session["ALLOWSCROLL"])%> dyn-color">
+                <table cellpadding="0" cellspacing="0" border="0" width="100%">
+                    <tr>
+                        <td align="left">
+                            <table style="margin-top: 0px;" cellpadding="0" cellspacing="0" border="0">
+                                <tr>
+                                    <td align="left">
+                                        <table cellpadding="0" cellspacing="0" border="0">
+                                            <tr>
+                                                <td style="width: 1%">&nbsp;</td>
+                                                <td class="<%=strBackFillReportList%>">
+                                                    <table style="width: 100%" cellpadding="2" cellspacing="0" border="0" align="center">
+                                                        <tr>
+                                                            <td style="width: 5px"></td>
+                                                            <td valign="middle">
+                                                                <asp:Image ID="Image1" runat="server" ImageAlign="AbsMiddle" ImageUrl="../images/reportlist.png" />
+                                                            </td>
+                                                            <td class="tdnowrap" valign="middle" align="left">
+                                                                <asp:HyperLink ID="lnkReportList" runat="server" NavigateUrl="ReportList.aspx?PageSelected=ReportList"
+                                                                    SkinID="SubMenu"></asp:HyperLink>
+                                                            </td>
+                                                            <td style="width: 5px"></td>
+                                                        </tr>
+                                                    </table>
+                                                </td>
+                                                <td valign="middle">
+                                                    <table width="100%" cellpadding="2" cellspacing="0" border="0">
+                                                        <tr>
+                                                            <td>&nbsp;&nbsp;&nbsp;&nbsp;</td>
+                                                        </tr>
+                                                    </table>
+                                                </td>
+                                                <%if (strCreateAndModify == "1")
+                                                  {%>
+                                                <td class="<%=strBackFillCreateReport%>">
+                                                    <table style="width: 100%" cellpadding="2" cellspacing="0" border="0">
+                                                        <tr>
+                                                            <td style="width: 5px"></td>
+                                                            <td valign="middle">
+                                                                <asp:Image ID="imgCreateUser" runat="server" ImageAlign="AbsMiddle" ImageUrl="../images/createreport.png" />
+                                                            </td>
+                                                            <td class="tdnowrap" valign="middle" align="left">
+                                                                <asp:HyperLink ID="lnkCreateReport" runat="server" NavigateUrl="CreateReportList.aspx?PageSelected=CreateReport"
+                                                                    SkinID="SubMenu"></asp:HyperLink>
+                                                            </td>
+                                                            <td style="width: 5px"></td>
+                                                        </tr>
+                                                    </table>
+                                                </td>
+                                                <%}%>
+                                                <td valign="middle">
+                                                    <table width="100%" cellpadding="2" cellspacing="0" border="0">
+                                                        <tr>
+                                                            <td>&nbsp;&nbsp;&nbsp;&nbsp;</td>
+                                                        </tr>
+                                                    </table>
+                                                </td>
+                                                <%if (strViewReportDefn == "1")
+                                                  {%>
+                                                <td class="<%=strBackFillDefinitions%>">
+                                                    <table style="width: 100%" cellpadding="2" cellspacing="0" border="0">
+                                                        <tr>
+                                                            <td style="width: 5px"></td>
+                                                            <td valign="middle">
+                                                                <asp:Image ID="imgUserList" runat="server" ImageAlign="AbsMiddle" ImageUrl="../images/reportdefinition.png" />
+                                                            </td>
+                                                            <td class="tdnowrap" valign="middle" align="left">
+                                                                <asp:HyperLink ID="lnkReportDefinitions" runat="server" NavigateUrl="ReportDefinitions.aspx?PageSelected=ReportDefinitions"
+                                                                    SkinID="SubMenu"></asp:HyperLink>
+                                                            </td>
+                                                            <td style="width: 5px"></td>
+                                                        </tr>
+                                                    </table>
+                                                </td>
+                                                <%}%>
+                                                <td valign="middle">
+                                                    <table width="100%" cellpadding="2" cellspacing="0" border="0">
+                                                        <tr>
+                                                            <td>&nbsp;&nbsp;&nbsp;&nbsp;</td>
+                                                        </tr>
+                                                    </table>
+                                                </td>
+                                                <%if ((strImportDefinition == "1" && strUploadCRFTempPermission == "1") || (strImportDefinition == "1"))
+                                                  {%>
+                                                <td class="<%=strBackFillImportDefinition%>">
+                                                    <table style="width: 100%" cellpadding="2" cellspacing="0" border="0">
+                                                        <tr>
+                                                            <td style="width: 5px"></td>
+                                                            <td valign="middle">
+                                                                <asp:Image ID="imgRoleList" runat="server" ImageAlign="AbsMiddle" ImageUrl="../images/importdefinition.png" />
+                                                            </td>
+                                                            <td class="tdnowrap" valign="middle" align="left">
+                                                                <asp:HyperLink ID="lnkImportDefinition" runat="server" NavigateUrl="ImportReportDefinitions.aspx?PageSelected=ImportReportDefinitions"
+                                                                    SkinID="SubMenu"></asp:HyperLink>
+                                                            </td>
+                                                            <td style="width: 5px"></td>
+                                                        </tr>
+                                                    </table>
+                                                </td>
+                                                <%}%>
+                                                  <%else if (strUploadCRFTempPermission == "1")
+                                                  {%>
+                                                <td class="<%=strBackFillImportDefinition%>">
+                                                    <table style="width: 100%" cellpadding="2" cellspacing="0" border="0">
+                                                        <tr>
+                                                            <td style="width: 5px"></td>
+                                                            <td valign="middle">
+                                                                <asp:Image ID="Image2" runat="server" ImageAlign="AbsMiddle" ImageUrl="../images/importdefinition.png" />
+                                                            </td>
+                                                            <td class="tdnowrap" valign="middle" align="left">
+                                                                <asp:HyperLink ID="lnkCRFUpload" runat="server" NavigateUrl="UploadCRFReport.aspx?PageSelected=UploadCRFReport"
+                                                                    SkinID="SubMenu"></asp:HyperLink>
+                                                            </td>
+                                                            <td style="width: 5px"></td>
+                                                        </tr>
+                                                    </table>
+                                                </td>
+                                                <%}%>
+                                                <td style="width: 10%">
+                                                    <table style="width: 100%" cellpadding="2" cellspacing="0" border="0">
+                                                        <tr>
+                                                            <td valign="middle" style="width: 5%"></td>
+
+                                                            <td style="width: 95%" class="tdnowrap" valign="middle" align="left"></td>
+
+                                                        </tr>
+                                                    </table>
+                                                </td>
+                                                <td style="width: 40%">
+                                                    <table style="width: 100%" cellpadding="2" cellspacing="0" border="0">
+                                                        <tr>
+                                                            <td valign="middle" style="width: 5%"></td>
+
+                                                            <td style="width: 50%" class="tdnowrap"></td>
+
+                                                        </tr>
+                                                    </table>
+                                                </td>
+                                            </tr>
+                                        </table>
+                                    </td>
+
+                                </tr>
+                            </table>
+                        </td>
+                        <td align="right" style="width: 12%">
+                            <uc1:HeaderControl ID="HeaderControl2" runat="server" />
+                        </td>
+                    </tr>
+                </table>
+            </td>
+        </tr>
+       <%if (Convert.ToString(Session["ALLOWSCROLL"]) == "scroll")
+          {
+        %>
+        <tr style="height: 50px">
+            <td>&nbsp;
+            </td>
+        </tr>
+        <%} %>
+        <tr>
+            <td>
+                <table style="width: 100%" cellpadding="0" cellspacing="0" border="0">
+                    <tr>
+                        <td valign="top">
+                            <!-- Place your right hand content here. Change the content only -->
+                            <asp:ContentPlaceHolder ID="cphAdmin" runat="server">
+                            </asp:ContentPlaceHolder>
+                        </td>
+                    </tr>
+                </table>
+            </td>
+        </tr>
+    </table>
+    <asp:HiddenField ID="hinhDisplayFlag" runat="server" />
+</asp:Content>

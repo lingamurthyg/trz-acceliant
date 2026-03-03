@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="utf-8"?>
+<discovery xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:xsd="http://www.w3.org/2001/XMLSchema" xmlns="http://schemas.xmlsoap.org/disco/">
+  <contractRef ref="http://172.16.50.38/GyaanService/gyaanservices/gyaanservice.asmx?wsdl" docRef="http://172.16.50.38/GyaanService/gyaanservices/gyaanservice.asmx" xmlns="http://schemas.xmlsoap.org/disco/scl/" />
+  <soap address="http://172.16.50.38/GyaanService/gyaanservices/gyaanservice.asmx" xmlns:q1="http://gyaanedu.com/" binding="q1:GyaanEdu_x005F_x0020_TRIANZ_x005F_x0020_ServicesSoap" xmlns="http://schemas.xmlsoap.org/disco/soap/" />
+  <soap address="http://172.16.50.38/GyaanService/gyaanservices/gyaanservice.asmx" xmlns:q2="http://gyaanedu.com/" binding="q2:GyaanEdu_x005F_x0020_TRIANZ_x005F_x0020_ServicesSoap12" xmlns="http://schemas.xmlsoap.org/disco/soap/" />
+</discovery>

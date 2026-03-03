@@ -1,0 +1,269 @@
+﻿<%@ Master Language="C#" MasterPageFile="~/MasterFiles/Main.Master" AutoEventWireup="true" CodeBehind="CRF.master.cs" Inherits="Acceliant.CRF.CRFMaster" %>
+<%@ Register src="~/UserControls/HeaderControl.ascx" tagname="HeaderControl" tagprefix="uc1" %>
+<asp:Content ID="AdminContent" ContentPlaceHolderID="cphMain" runat="server">
+
+    <script language="javascript" type="text/javascript">
+    function Showhidetree() {
+        var spanTree = document.getElementById("cphMain_spanTree");
+        var tdExpand = document.getElementById("cphMain_tdExpand");
+        //var imbArrow = document.getElementById("imbArrow");
+
+        if (spanTree.style.display == "block") {
+            spanTree.style.display = "none";
+            tdExpand.style.display = "none";
+           // imbArrow.src = "../images/arrowshow.png";
+        }
+        else {
+            spanTree.style.display = "block";
+            tdExpand.style.display = "";
+           // imbArrow.src = "../images/arrowhide.png";
+        }
+    }
+    </script>
+
+    <script type="text/javascript" language="javascript" src="Scripts/CRF.js"></script>
+    <asp:ScriptManager ID="scriptMgr" runat="server"></asp:ScriptManager>
+    <table width="100%" border="0" cellpadding="1" cellspacing="0" id="tblCRFMaster" >
+            <tr>
+            <td class="dyn-color" colspan="4">
+                <table style="width:100%; margin-top:0px;" cellpadding="0" cellspacing="0" border="0"> 
+                    <tr  style="height:50px">
+                        <td style="width: 87%" align="left">
+                            <table width="100%" cellpadding="2" cellspacing="0" border="0">
+                                <tr>
+                                    <td style="width:1%">&nbsp;</td>
+                                    <td  style="width: 13%;height:15px" valign="middle" class="<%=strBackFillCRFDet%>" >
+                                        <table width="100%" cellpadding="2" cellspacing="0" border="0">
+                                            <tr>
+                                               <td style="width:2px">
+                                                </td>       
+                                                <td valign="middle" style="width:26px">
+                                                   <asp:Image ID="imgCRFDet" runat="server" ImageAlign="AbsMiddle" ImageUrl="../images/crfdet.png"   />
+                                                </td>
+                                                <td  style="width:100px" align="left" class="tdnowrap" valign="middle">
+                                                 <asp:LinkButton ID="lkbCRFDet" SkinID="SubHeader" runat="server" Wrap="False" 
+                                                        onclick="lkbCRFDet_Click" CausesValidation="False"></asp:LinkButton>
+                                                </td>  
+                                                <td style="width:3px">
+                                                </td>                                          
+                                            </tr>
+                                        </table>
+                                    </td>
+                                    <td  style="width:13%"  align="left"  class="<%=strBackFillSubDet%>">
+                                        <table width="100%" cellpadding="2" cellspacing="0" border="0">
+                                            <tr>
+                                             <td style="width:2px">
+                                                </td>  
+                                                  <td valign="middle" style="width:24px" align="left">
+                                                    <asp:Image ID="imgSubject" runat="server" ImageAlign="AbsMiddle" ImageUrl="../images/subjectdet.png" />
+                                                    </td>
+                                                 <td  style="width:120px" align="left" class="tdnowrap" valign="middle">
+                                                    <asp:LinkButton ID="lkbSubject" SkinID="SubHeader" runat="server" Wrap="False" 
+                                                         onclick="lkbSubject_Click" CausesValidation="False"
+                                                        ></asp:LinkButton>
+                                                </td>
+                                                 <td style="width:3px">
+                                                </td> 
+                                         </tr>
+                                        </table>
+                                    </td>
+                                    <td  style="width:17%" align="left" class="<%=strBackFillUnsch%>">
+                                        <table width="100%" cellpadding="2" cellspacing="0" border="0" runat="server" ID="tblUnsch">
+                                            <tr>
+                                             <td style="width:2px">
+                                                </td>  
+                                               <td valign="middle" style="width:24px" align="left">
+                                                    <asp:Image ID="imgAddUnsch" runat="server"  ImageAlign="AbsMiddle" ImageUrl="../images/addunsch.png" />
+                                                </td>
+                                                <td style="width:120px" class="tdnowrap">
+                                                    <asp:LinkButton ID="lkbAddUnsch" SkinID="SubHeader" NavigateUrl="Home.aspx" 
+                                                        runat="server" Wrap="False" onclick="lkbAddUnsch_Click" CausesValidation="False"
+                                                        ></asp:LinkButton>
+                                                </td>
+                                                 <td style="width:3px">
+                                                </td> 
+                                            </tr>
+                                        </table>
+                                    </td>
+                                    <td  style="width:17%" align="left" class="<%=strBackFillFollow%>">
+                                        <table width="100%" cellpadding="2" cellspacing="0" border="0" runat="server" ID="tblFollow">
+                                            <tr>
+                                             <td style="width:2px">
+                                                </td>  
+                                                 <td valign="middle" style="width:24px">
+                                                    <asp:Image ID="imgAddFollow" runat="server" ImageAlign="AbsMiddle" ImageUrl="../images/addfollow.png" />
+                                                    </td>   
+                                                <td style="width:120px" class="tdnowrap">
+                                                    <asp:LinkButton ID="lkbAddFollow" SkinID="SubHeader" NavigateUrl="Home.aspx" 
+                                                        runat="server" Wrap="False" onclick="lkbAddFollow_Click" CausesValidation="False"
+                                                        ></asp:LinkButton>
+                                                </td>
+                                                 <td style="width:3px">
+                                                </td> 
+                                            </tr>
+                                        </table>
+                                    </td>
+                                    <td style="width:40%" align="left">
+                                        <table width="100%" cellpadding="2" cellspacing="0" border="0">
+                                            <tr>
+                                             <td style="width:2px">
+                                                </td>  
+                                                <td valign="middle" style="width:20px">
+                                                   
+                                                    </td>
+                                                
+                                                <td style="width:90px" class="tdnowrap">
+                                                   
+                                                </td>
+                                                 <td style="width:3px">
+                                                </td> 
+                                            </tr>
+                                        </table>
+                                    </td>
+                                    </tr>
+                            </table>
+                        </td>
+                        
+                        <td align="right" style="width:13%">
+                            <uc1:HeaderControl ID="HeaderControl1" runat="server" />
+                        </td>
+                    </tr>
+                </table> 
+            </td>
+        </tr>
+        <tr><td style="background-image:  url(../Images/spacer.png); background-repeat:repeat" colspan="4">
+        </td>
+        </tr>
+        <asp:Panel ID="pnlMsg" runat="server">
+        <tr>
+        <td>
+            <asp:Label ID="lblStatusMsg" runat="server" SkinID="MandatoryText"></asp:Label></td>
+        </tr>
+        </asp:Panel>
+        <asp:Panel ID="pnlLoadFullPage" runat="server">
+        <tr>
+            <td class="dyn-color" style="width:1%;" valign="middle" align="center">
+         <a href="javascript:void(0);" onclick="Showhidetree()">
+             <img id="imgShowHide" src="../images/arrowhide.png" alt="Show" border="0"/>
+             </a>
+            </td>
+            <td  valign="top">
+            <span style="display:block" id="spanTree" runat="server">
+                <table width="100%" cellpadding="0" cellspacing="0" border="0" >
+                    <tr> 
+                    <td class="dyn-color" style="height:39px"> <asp:Panel ID="pnlSubjectNav" runat="server">
+                                                        <table style="width:100%" cellpadding="4" cellspacing="0" border="0"><tr><td> 
+                                                                <a href="#"><asp:ImageButton ID="imgBtnPrev" runat="server" 
+                                                                        ImageUrl="~\images\prev.png" BorderStyle="None" onclick="imgBtnPrev_Click" CausesValidation="False"/></a></td>
+                                                                <td><a href="#"><asp:ImageButton ID="imgBtnNext" runat="server" 
+                                                                        ImageUrl="~\images\next.png"  BorderStyle="None" onclick="imgBtnNext_Click" CausesValidation="False"/></a></td>
+                                                                <td><asp:Label ID="lblSubjectID" runat="server" SkinID="CrfFontWhite" Text="Subject ID"></asp:Label></td>
+                                                                <td>
+                                                                    <asp:TextBox ID="txtSubjectID" runat="server" Width="50px"></asp:TextBox></td>
+                                                                <td align="right">
+                                                                    <asp:Button ID="btnGo" runat="server" Text="GO" onclick="btnGo_Click" SkinID="CRFButtonStyle" CausesValidation="False"/></td>
+                                                            
+                                                    </tr>
+                                                </table>
+                                                </asp:Panel>  
+                       </td>
+                    </tr>
+                       <tr>
+                       <td>
+                            <div id="divTree">
+                            <table width="100%" cellpadding="0" cellspacing="0">
+                                <tr>
+                                    <td  valign="top">
+                                        <!--Place your Left Hand menu content here -->
+                                        <table width="100%" cellpadding="2" cellspacing="0" border="0" style="height: 490px;" >
+                                                 <tr  style="height:2px" ><td  colspan="2" align="right"  valign="top">
+                                                     <asp:ImageButton ID="imgShowTree" ImageUrl="~\images\show.png" 
+                                                    runat="server" onclick="imgShowTree_Click"/></td>
+                                                 <td  align="center" style="width:20px;" valign="top">
+                                               <asp:ImageButton ID="imgUpDown"  ImageUrl="~\images\up.png" 
+                                                    runat="server" onclick="imgShowHide_Click"/>
+                                            </td></tr>
+                                             <tr>
+                                                <td colspan="3" valign="top" class="crfTreeBackGroundColor">
+                                         
+                                                <div id="divVisits" class="overflowdiv" runat="server" style=" background-image:url('../images/subjects.png'); 
+                                                    background-repeat:no-repeat; background-position:center; overflow: auto; height:490px;width:205px;">
+                                                <table width="100%"> <tr>
+                                                <td style="width:10px"></td>
+                                                <td>
+                                                             <asp:UpdatePanel ID="pnlUpdate" runat="server">
+                                                   <ContentTemplate>
+
+                                                    <asp:TreeView ID="tvVisits" runat="server" 
+                                                        Font-Names="Tahoma" ForeColor="#005A82" 
+                                                        CollapseImageUrl="~\images\collapse.png" 
+                                                        ExpandImageUrl="~\images\expand.png" onload="tvVisits_Load" 
+                                                        ShowExpandCollapse="False" OnSelectedNodeChanged="tvVisits_SelectedNodeChanged">
+                                                        <HoverNodeStyle Font-Underline="True" ForeColor="#009933" />
+                                                        <LeafNodeStyle Font-Names="Tahoma" Font-Size="7pt" ForeColor="#003300"  
+                                                            Font-Bold="false" HorizontalPadding="5px" NodeSpacing="3px" VerticalPadding="0px"/>
+                                                        <NodeStyle Font-Names="Tahoma" Font-Size="8pt" ForeColor="#003366" 
+                                                            HorizontalPadding="6px" NodeSpacing="3px" VerticalPadding="2px" />
+                                                        <SelectedNodeStyle Font-Underline="false" ForeColor="#FF7700" 
+                                                            HorizontalPadding="6px" VerticalPadding="2px" Font-Bold="True" 
+                                                            NodeSpacing="3px" />
+                                                    </asp:TreeView>
+                                                   </ContentTemplate>
+                                                </asp:UpdatePanel>
+                                                </td>
+                                                </tr>
+                                                <tr>
+                                                <td colspan="2">
+                                                    <asp:LinkButton ID="lnkSignForm" runat="server" Visible="false"></asp:LinkButton>
+                                                </td>
+                                                </tr>
+                                                </table>
+                                                </div>
+                                                </td>
+                                            </tr>
+                                         
+                                         
+                                           
+                                        </table>
+                                    </td>
+                                </tr>
+                            </table>
+                            </div>
+                        </td>
+                    </tr>
+                    <tr>
+                                            <td colspan="3" class="dyn-color" style="height:200px"></td>
+                                            </tr>
+                </table> 
+                </span>
+            </td>
+             <td class="dyn-color" style="width:1%;" valign="middle" align="center" id="tdExpand"  runat="server">
+         <a href="javascript:void(0);" onclick="Showhidetree()">
+             <img id="imgShowHide1" src="../images/arrowhide.png" alt="Hide" border="0"/>
+             </a>
+            </td>
+            <td valign="top"  style="width:100%">
+                <table width="100%" cellpadding="0" cellspacing="0" border="0">
+                    <tr>
+                        <td style="width:1%"></td>
+                        <td valign="top">
+                            <!-- Place your right hand content here. Change the content only -->
+                            <asp:ContentPlaceHolder ID="cphPageContent" runat="server">
+                            </asp:ContentPlaceHolder>
+                        </td>
+                    </tr>
+                </table>
+            </td>
+        </tr>
+        </asp:Panel>
+    </table>
+    <asp:HiddenField ID="hinhCurrMenu" runat="server"/>
+    	<script>
+    	    $(document).ready(function () {
+    	        var TreeviewId = document.getElementById('<%=tvVisits.ClientID%>').id;
+    TreeviewId = TreeviewId + "_SelectedNode";
+    var TreeviewSelectedId = document.getElementById(TreeviewId).value;
+    document.getElementById(TreeviewSelectedId).scrollIntoView(true);
+});
+		</script>
+</asp:Content>

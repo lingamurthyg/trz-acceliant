@@ -1,0 +1,178 @@
+﻿<%@ Master Language="C#" MasterPageFile="~/MasterFiles/Main.Master" AutoEventWireup="true" CodeBehind="Users.master.cs" Inherits="Acceliant.Users.UserMaster" %>
+<asp:Content ID="TitleContent" ContentPlaceHolderID="cphHeadContent" runat="server">
+    <style type="text/css">
+    </style>
+</asp:Content>
+<asp:Content ID="AdminContent" ContentPlaceHolderID="cphMain" runat="server">
+    <script type="text/javascript" language="javascript">
+        function roll_over(img1, img2) 
+        {
+             if (document[img1] != null)
+             {
+                 document[img1].src = img2;
+                 SetCurrentMenuImage(img1, img2);               
+             }
+         }
+
+        function SetCurrentMenuImage(img1, img2) {
+            var CurrMenu = document.getElementById('<%=hinhCurrMenu.ClientID%>').value;
+            //alert("CurrMenu=" + CurrMenu);
+            //document['UserList'].src = '/image/lnb_userlist_h.jpg';
+            if (CurrMenu == '' || CurrMenu == 'UserList')
+                document.getElementById['divUserList'].cssclass = 'NavigationMenu:hover';
+            if (document.getElementById['CreateUser'] != null)
+                if (CurrMenu == 'CreateUser')
+                    document.getElementById['divCreateUser'].cssclass = 'NavigationMenu:hover';
+            if (CurrMenu == 'RoleList')
+                document['RoleList'].src = '/image/lnb_rolelist_h.jpg';
+            if (document['CreateRole'] != null)
+                if (CurrMenu == 'CreateRole')
+                    document['CreateRole'].src = '/image/lnb_createrole_h.jpg';
+            if (document['NotifyGroupList'] != null)
+                if (CurrMenu == 'NotifyGroupList')
+                    document['NotifyGroupList'].src = '/image/lnb_notify_h.jpg';
+            if (document['NotifyMailList'] != null)
+                if (CurrMenu == 'NotifyMailList')
+                    document['NotifyMailList'].src = '/image/lnb_renotify_h.jpg';
+        }
+
+    </script>
+    
+    <table width="100%" border="1" cellspacing="0" cellpadding="0" bordercolor="#4F87D4">
+    <tr>
+        <td width="14%" valign="top">
+        <table width="100%" border="0" cellspacing="0" cellpadding="0" height="526">
+        <tr>
+        <td valign="top">
+        <table width="100%" border="0" cellspacing="0" cellpadding="0" height="326">
+            <tr>
+                <td valign="top">
+                <table width="100%" border="0" cellspacing="0" cellpadding="0">
+                    <tr class="HeaderStyle">
+				        <td height="23" valign="middle">
+                            <div class="LeftTopMenu">
+                                <asp:Label ID="lblModuleName" runat="server" CssClass="leftMenuTopFont"></asp:Label>
+                            </div>
+                        </td>
+			        </tr>
+                    <tr class="HeaderStyle">
+				        <td height="10" valign="middle">
+                            <div class="LeftTopMenu1">
+                                <asp:Label ID="lblPageSelected" runat="server" CssClass="leftMenuTopFont"></asp:Label>
+                            </div>
+                        </td>
+			        </tr>
+                </table>
+                </td>
+            </tr>
+            <tr>
+                <td valign="top">
+                    <asp:Panel ID="pnlUserFilter" runat="server">
+                    <table width="100%" border="0" cellspacing="3" cellpadding="5">
+                        <tr>
+                          <td align="left" class="crfLink1" >
+                              <asp:Label ID="lblStatus" runat="server"></asp:Label>
+                          </td>
+                        </tr>
+                        <tr>
+                            <td align="center">
+                                <table width="100%" border="0" cellspacing="0" cellpadding="3">
+                                    <tr>
+                                        <td width="30%"></td>
+                                        <td width="70%" align="left" >
+                                            <asp:HyperLink ID="lnkAll" runat="server" SkinID="HyperLink" NavigateUrl="~/UserList.aspx?PageSelected=UserList&SearchStatus=-1000&SearchValue=All"></asp:HyperLink>
+                                        </td>
+                                    </tr>
+                                    <tr>
+                                        <td width="20%"></td>
+                                        <td width="70%" align="left">
+                                            <asp:HyperLink ID="lnkActive" runat="server" SkinID="HyperLink" NavigateUrl="~/UserList.aspx?PageSelected=UserList&SearchStatus=-1000&SearchValue=1"></asp:HyperLink>
+                                        </td>
+                                    </tr>
+                                    <tr>
+                                        <td width="20%"></td>
+                                        <td width="70%" align="left">
+                                            <asp:HyperLink ID="lnkDeleted" runat="server" SkinID="HyperLink" NavigateUrl="~/UserList.aspx?PageSelected=UserList&SearchStatus=-1000&SearchValue=1"></asp:HyperLink>
+                                        </td>
+                                    </tr>
+                                    <tr>
+                                        <td width="20%"></td>
+                                        <td width="70%" align="left">
+                                            <asp:HyperLink ID="lnkSuspended" runat="server" SkinID="HyperLink" NavigateUrl="~/UserList.aspx?PageSelected=UserList&SearchStatus=-1000&SearchValue=1"></asp:HyperLink>
+                                        </td>
+                                    </tr>
+                                </table>
+                            </td>
+                        
+                        </tr>
+                    </table>    
+                    </asp:Panel>        
+				 </td>
+            </tr>            
+        </table>
+        </td>
+        </tr>
+        <tr>
+        <td>
+        <table width="100%" border="0" cellspacing="0" cellpadding="0" height="200">
+            <tr>
+                <td height="5"><img src="../images/leftframe_dotbar.jpg" /></td>
+            </tr>
+            <tr>
+                <td valign="top">
+                    <div class="NavigationMenu" id="divUserList">
+                         <asp:HyperLink ID="lnkUserList" runat="server" CssClass="leftMenuBottomFont" NavigateUrl="~/UserList.aspx?PageSelected=UserList&SearchStatus=-1000&SearchValue=All"></asp:HyperLink>
+                    </div>
+                </td>
+            </tr>
+            <tr>
+                <td valign="top">
+                    <div class="NavigationMenu" id="divCreateUser">
+                        <asp:HyperLink ID="lnkCreateUser" runat="server" CssClass="leftMenuBottomFont" NavigateUrl="CreateUpdateUser.aspx?PageSelected=CreateUser"></asp:HyperLink>
+                    </div> 
+                 </td>  
+            </tr>
+            <tr>
+                <td valign="top" >
+                    <div class="NavigationMenu">
+                       <asp:HyperLink ID="lnkRoleList" runat="server" CssClass="leftMenuBottomFont" NavigateUrl="RoleList.aspx?PageSelected=RoleList"></asp:HyperLink>
+                    </div>  
+                </td>
+            </tr>
+            <tr>
+                <td valign="top">
+                    <div class="NavigationMenu">
+                           <asp:HyperLink ID="lnkCreateRole" runat="server" CssClass="leftMenuBottomFont" NavigateUrl="CreateUpdateRole.aspx?PageSelected=CreateRole"></asp:HyperLink>
+                    </div>  
+                </td>
+            </tr>
+            <tr>
+                <td valign="top">
+                    <div class="NavigationMenu">
+                          <asp:HyperLink ID="lnkNotifyGroupList" runat="server" CssClass="leftMenuBottomFont" NavigateUrl="NotifyGroupList.aspx?PageSelected=NotifyGroupList"></asp:HyperLink>
+                    </div>  
+                </td>
+            </tr>
+            <tr>
+                <td valign="top">
+                    <div class="NavigationMenu" align="left">
+                          <asp:HyperLink ID="lnkNotifyMailList" runat="server" CssClass="leftMenuBottomFont" NavigateUrl="NotifyMailList.aspx?PageSelected=NotifyMailList"></asp:HyperLink>
+                    </div>
+                </td>
+            </tr>
+        </table>
+        </td>
+        </tr>
+        </table>
+        </td>
+        <td width="86%" align="left" valign="top">
+            <asp:Panel id="pnlContent" runat="server" Height="526" ScrollBars="Auto">
+                <asp:ContentPlaceHolder ID="cphAdmin" runat="server">
+                </asp:ContentPlaceHolder>
+            </asp:Panel>
+        </td>
+    </tr>
+    </table>
+    <asp:HiddenField ID="hinhDisplayFlag" runat="server"/>
+    <asp:HiddenField ID="hinhCurrMenu" runat="server"/>
+</asp:Content>

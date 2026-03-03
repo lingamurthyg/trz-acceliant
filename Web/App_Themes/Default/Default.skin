@@ -1,0 +1,101 @@
+﻿<%--
+Default skin template. The following skins are provided as examples only.
+
+1. Named control skin. The SkinId should be uniquely defined because
+   duplicate SkinId's per control type are not allowed in the same theme.
+
+<asp:GridView runat="server" SkinId="gridviewSkin" BackColor="White" >
+   <AlternatingRowStyle BackColor="Blue" />
+</asp:GridView>
+
+2. Default skin. The SkinId is not defined. Only one default 
+   control skin per control type is allowed in the same theme.
+
+<asp:Image runat="server" ImageUrl="~/images/image1.jpg" />
+--%>
+<asp:Label SkinId="MainHeading" runat="server" CssClass="mainheading-txt"></asp:Label>
+<asp:Label SkinId="SubHeaderCount" runat="server" CssClass="bg-itxt"></asp:Label>
+<asp:Label SkinId="TrialName" runat="server" CssClass="trialname"></asp:Label>
+<asp:Label SkinId="QueriesList" runat="server" CssClass="querytext"></asp:Label>
+<asp:LinkButton SkinId="SubHeader" runat="server" CssClass="bg-itxt"></asp:LinkButton>
+<asp:Label SkinId="UserDetails" runat="server" CssClass="userdetails-txt"></asp:Label>
+<asp:Image SkinId="UserDetailsIcon" runat="server" CssClass="userdetails-icon" />
+<asp:Label SkinId="DashboardText" runat="server" CssClass="dashboard_text"></asp:Label>
+<asp:Label SkinId="OnMouseOverevent" runat="server" CssClass="OnMouseOver"></asp:Label>
+<asp:Label SkinId="OnMouseOutevent" runat="server" CssClass="OnMouseOut"></asp:Label>
+<asp:Label SkinId="HomePage" runat="server" CssClass="Home"></asp:Label>
+<asp:HyperLink SkinId="HomeLink" runat="server" CssClass="HomeLinks"></asp:HyperLink>
+
+<%-- For Login Page- Start    --%>
+<asp:Label SkinId="LoginTrialName" runat="server" CssClass="TrialText"></asp:Label>
+<asp:Label SkinId="ClinicalTrialSol" runat="server" CssClass="ClinicalTrial"></asp:Label>
+<asp:Label SkinId="LoginFooter" runat="server" CssClass="loginfooter"></asp:Label>
+<asp:Label SkinId="Trial" runat="server" CssClass="TrialFont"></asp:Label>
+<asp:Label SkinId="LoginHeader" runat="server" CssClass="loginscreen"></asp:Label>
+<asp:Label SkinId="ContactQqueries" runat="server" CssClass="ForQueries"></asp:Label>
+<asp:Label SkinId="Phone" runat="server" CssClass="Phone"></asp:Label>
+<asp:LinkButton SkinId="ForgotPasword" runat="server" CssClass="LnkForgotPassword"></asp:LinkButton>
+<asp:HyperLink SkinId="EMail" runat="server" CssClass="EMail"></asp:HyperLink>
+<asp:Label SkinId="MandatoryText" runat="server" CssClass="mandatory"></asp:Label>
+<asp:CheckBox runat="server" SkinID="CodingChkBox" CssClass="Codingcheckbox"></asp:CheckBox>
+<asp:CheckBox runat="server" SkinID="ChkBox" CssClass="checkbox"></asp:CheckBox>
+<asp:Button SkinId="LoginButton" runat="server" CssClass="loginbutton" />
+<asp:Label SkinId="CopyRights" runat="server" CssClass="copyrights"></asp:Label>
+<asp:TextBox SkinId="UserName" runat="server" CssClass="username"></asp:TextBox>
+<asp:TextBox SkinId="Password" runat="server" CssClass="password"></asp:TextBox>
+<asp:Label SkinId="VersionNo" runat="server" CssClass="version"></asp:Label>
+<asp:TextBox SkinId="CrfTextBoxSmall" runat="server" CssClass="crfTextBoxSmall"></asp:TextBox>
+<%-- For Login Page- End  --%>
+
+<asp:HyperLink SkinId="SubMenu" runat="server" CssClass="bg-itxt1"></asp:HyperLink>
+<asp:GridView BackColor="#d5d5d5" CssClass="GridViewStyle" runat="server" SkinID="RegularGridView" CellPadding="1" CellSpacing="1" GridLines="None" BorderStyle="Solid" BorderWidth="0px" AutoGenerateColumns="False">
+    <FooterStyle CssClass="GridViewFooterStyle" />
+    <RowStyle CssClass="GridViewRowStyle" />    
+    <SelectedRowStyle CssClass="GridViewSelectedRowStyle" />
+    <PagerStyle CssClass="GridViewPagerStyle" />
+    <AlternatingRowStyle CssClass="GridViewAlternatingRowStyle" />
+    <HeaderStyle CssClass="GridViewHeaderStyle" />
+    <EmptyDataRowStyle CssClass="GridViewEmptyRowStyle" />
+</asp:GridView>
+<asp:Label SkinId="PageHeading" runat="server" CssClass="page-heading"></asp:Label>
+<asp:Label SkinId="SubHeading" runat="server" CssClass="subheading"></asp:Label>
+<asp:Button runat="server" CssClass="ButtonStyle" />
+<asp:Label runat="server" SkinID="FieldText" CssClass="field-text"></asp:Label>
+<asp:Label runat="server" SkinID="FieldBoldText" CssClass="field-textbold"></asp:Label>
+<asp:CheckBoxList runat="server" CssClass="checkbox"></asp:CheckBoxList>
+<asp:LinkButton runat="server" SkinID="GridHeaderLink" CssClass="GridHeaderLink"></asp:LinkButton>
+<asp:Label runat="server" SkinID="GridHeaderText" CssClass="GridHeaderLink"></asp:Label>
+<asp:Label SkinId="Note" runat="server" CssClass="NoteText"></asp:Label>
+<asp:Label SkinId="HeaderText" runat="server" CssClass="page-heading"></asp:Label>
+<asp:TextBox runat="server" CssClass="text-feild"></asp:TextBox>
+<asp:RadioButton runat="server" CssClass="radiobutton"></asp:RadioButton>
+<asp:Label SkinId="ListStatus" runat="server" CssClass="ListStatus"></asp:Label>
+<asp:Label SkinId="PaginationText" runat="server" CssClass="PaginationText"></asp:Label>
+<asp:LinkButton runat="server" SkinID="PaginationLink" CssClass="PaginationText"></asp:LinkButton>
+<asp:Label SkinId="GridRowLabel" runat="server" CssClass="GridRowLabel"></asp:Label>
+<asp:DropDownList runat="server" CssClass="dropDownStyle"></asp:DropDownList>
+<asp:DropDownList runat="server" CssClass="PageDropDown" SkinID="PageDropDown"></asp:DropDownList>
+<asp:LinkButton runat="server" SkinID="GridRowLink" CssClass="GridRowLink"></asp:LinkButton>
+<asp:BulletedList runat="server" SkinID="Bullet" CssClass="field-text"></asp:BulletedList>
+<asp:radiobuttonlist runat="server" SkinID="RadioButtonList" CssClass="field-text"></asp:radiobuttonlist>
+<asp:LinkButton runat="server" SkinID="LinkButton" CssClass="hyperlink"></asp:LinkButton>
+<asp:Calendar runat="server" SkinID="CalendarStyle" FirstDayOfWeek="Sunday" TodayDayStyle-Font-Bold="True" 
+    PrevMonthText="<<" NextMonthText=">>" SelectionMode="DayWeekMonth" 
+    BorderStyle="Solid" BorderColor="White">
+    <TodayDayStyle Font-Bold="True" CssClass="GridViewRowStyle"></TodayDayStyle>
+    <SelectorStyle BorderStyle="None" CssClass="field-text" HorizontalAlign="center"></SelectorStyle>
+    <DayStyle BorderStyle="Solid" BorderColor="White" CssClass="GridViewAlternatingRowStyle">
+    </DayStyle>
+    <NextPrevStyle BorderStyle="None"></NextPrevStyle>
+    <DayHeaderStyle BorderStyle="Solid" BorderColor="White" CssClass="GridViewHeaderStyle">
+    </DayHeaderStyle>
+    <SelectedDayStyle Font-Bold="True" CssClass="GridViewAlternatingRowStyle"></SelectedDayStyle>
+    <TitleStyle BorderStyle="None" CssClass="field-textbold">
+    </TitleStyle>
+    <WeekendDayStyle></WeekendDayStyle>
+    <OtherMonthDayStyle>
+    </OtherMonthDayStyle>
+</asp:Calendar>
+<asp:Label SkinId="CrfFontWhite" runat="server" CssClass="crffontwhite"></asp:Label>
+<asp:Button runat="server" SkinId="CRFButtonStyle" CssClass="CRFButtonStyle" />
+<asp:ImageButton runat="server" CssClass="imgButton"></asp:ImageButton>

@@ -1,0 +1,725 @@
+﻿<%@ Master Language="C#" AutoEventWireup="true" CodeBehind="Main.master.cs" Inherits="Acceliant.AcceliantMaster.MainMaster" %>
+
+<!DOCTYPE html PUBLIC "-//W3C//DTD XHTML 1.0 Transitional//EN" "http://www.w3.org/TR/xhtml1/DTD/xhtml1-transitional.dtd">
+<html xmlns="http://www.w3.org/1999/xhtml">
+<head runat="server">
+    <link rel="shortcut icon" href="../images/favicon.ico">
+    <title></title>
+    <script type="text/javascript" src="../Scripts/jquery.min.js"></script>
+    <script type="text/javascript" src="../Scripts/Common.js"></script>
+    <script type="text/javascript" src="../Scripts/Validation.js"></script>
+    <style type="text/css">
+        .auto-style1 {
+            height: 1px;
+        }
+    </style>
+</head>
+<body style="margin-top: 0px; margin-bottom: 0px; margin-left: 0px; margin-right: 0px;">
+    <script type="text/javascript">
+        $(document).ready(function () {
+            /*dialogue box center align code*/
+            jQuery.fn.center = function () {
+
+                this.css("position", "absolute");
+                this.css("top", Math.max(0, (($(window).height() - $(this).outerHeight()) / 2) + $(window).scrollTop()) + "px");
+                this.css("left", Math.max(0, (($(window).width() - $(this).outerWidth()) / 2) + $(window).scrollLeft()) + "px");
+                return this;
+            }
+            $(".dyn-color").css("background-color", "<%=strColor%>");
+            $(".dyn-fore-color").css("color", "<%=strColor%>");
+        });
+    </script>
+
+    <script language="javascript" type="text/javascript">
+        function openHelpWindow() {
+            var _fileName;
+            _fileName = document.getElementById('hinhHelpFileName').value;
+            window.open('/WebHelp/' + _fileName + '', 'windowhelp', 'width=800,height=600 ,scrollbars,resizable')
+        }
+        function openInaWindow() {
+            var _objPath;
+            _objPath = document.getElementById('hinhProtocolInfoPath').value;
+            window.open('../DownloadFile.aspx?FilePath=' + _objPath, 'protocolhelp', 'width=530,height=450,scrollbars,resizable');
+        }
+        function showLabel(imgid, lblid, from) {
+            if (from == '')
+                document.getElementById(lblid).className = "OnMouseOver";
+            else {
+                document.getElementById(lblid).className = "NavigateOver";
+                document.getElementById(imgid).src = from;
+            }
+
+        }
+        function hidelabel(imgid, lblid, from) {
+            if (from == '')
+                document.getElementById(lblid).className = "OnMouseOut";
+            else {
+                document.getElementById(lblid).className = "NavigateOut";
+                document.getElementById(imgid).src = from;
+            }
+
+        }
+
+        function RedirectToLMS() {
+            window.open("<%=strURLToBeRedirected%>", 'LMS', 'resizable=1,width=800,height=600')
+        }
+    </script>
+    <form id="hfrmMainMaster" runat="server" method="post">
+        <table style="width: 100%" cellpadding="0" cellspacing="0" border="0">
+            <tr>
+                <td style="background-image: url('../images/black_bg.png'); width: 5%" valign="top">
+                    <table style="width: 5%" cellpadding="0" cellspacing="0" border="0">
+                        <tr>
+                            <td align="center" valign="middle" style="background-image: url('../images/black_bg.png')">
+                                <asp:Label ID="lblVersion" runat="server" SkinID="TrialName"></asp:Label>
+                            </td>
+                        </tr>
+                        <asp:Panel ID="pnlClientList" runat="server" Visible="false">
+                            <tr style="height: 40px">
+                                <td id="tdClient" align="center"
+                                    <%if (strClientListFill == "CLIENTLIST")
+                                      { %>
+                                    style="background: url('../images/docs_2.png');" onmouseover="this.style.backgroundImage = 'url(../images/docs_2.png)';" onmouseout="this.style.backgroundImage = 'url(../images/docs_2.png)';"
+                                    <%} %>
+                                    <%else %>
+                                    <%{ %>
+                                    style="background: url('../images/docs_1.png');" onmouseover="this.style.backgroundImage = 'url(../images/docs_2.png)';showLabel('tdClient','lblDocs','');" onmouseout="this.style.backgroundImage = 'url(../images/docs_1.png)';hidelabel('tdClient','lblClientList','');"
+                                    <%} %>>
+                                    <a href="../TrialManagement/ClientList.aspx?Module=ClientList">
+                                        <table cellpadding="0" cellspacing="0" border="0">
+                                            <tr style="height: 40px">
+                                                <td align="center"></td>
+                                            </tr>
+                                            <tr>
+                                                <td align="center">
+                                                    <asp:Label ID="lblClientList" runat="server" SkinID="OnMouseOutevent" onmouseover="showLabel('tdClient','lblClientList','');" onmouseout="hidelabel('tdClient','lblClientList','');" Text="Client"></asp:Label>
+                                                </td>
+                                            </tr>
+                                        </table>
+                                    </a>
+                                </td>
+                            </tr>
+                        </asp:Panel>
+                        <asp:Panel ID="pnlTrialList" runat="server" Visible="false">
+
+                            <tr style="height: 40px">
+                                <td id="tdTrialList" align="center"
+                                    <%if (strTrialListFill == "TRIALLIST")
+                                      { %>
+                                    style="background: url('../images/docs_2.png');" onmouseover="this.style.backgroundImage = 'url(../images/docs_2.png)';" onmouseout="this.style.backgroundImage = 'url(../images/docs_2.png)';"
+                                    <%} %>
+                                    <%else %>
+                                    <%{ %>
+                                    style="background: url('../images/docs_1.png');" onmouseover="this.style.backgroundImage = 'url(../images/docs_2.png)';showLabel('tdTrialList','lblTrialList','');" onmouseout="this.style.backgroundImage = 'url(../images/docs_1.png)';hidelabel('tdTrialList','lblTrialList','');"
+                                    <%} %>>
+                                    <a href="../TrialManagement/UserTrialList.aspx?Module=TrialList">
+                                        <table cellpadding="0" cellspacing="0" border="0">
+                                            <tr style="height: 40px">
+                                                <td align="center"></td>
+                                            </tr>
+                                            <tr>
+                                                <td align="center">
+                                                    <asp:Label ID="lblTrialList" runat="server" SkinID="OnMouseOutevent" onmouseover="showLabel('tdTrialList','lblTrialList','');" onmouseout="hidelabel('tdTrialList','lblTrialList','');"></asp:Label>
+                                                </td>
+                                            </tr>
+                                        </table>
+                                    </a>
+                                </td>
+                            </tr>
+                        </asp:Panel>
+                        <asp:Panel ID="pnlSiteMaster" runat="server" Visible="false">
+                            <tr style="height: 40px">
+                                <td id="tdSiteMaster" align="center"
+                                    <%if (strSiteMasterFill == "SITEMASTER")
+                                      { %>
+                                    style="background: url('../images/sites_2.png');" onmouseover="this.style.backgroundImage = 'url(../images/sites_2.png)';" onmouseout="this.style.backgroundImage = 'url(../images/sites_2.png)';"
+                                    <%} %>
+                                    <%else %>
+                                    <%{ %>
+                                    style="background: url('../images/sites_1.png');" onmouseover="this.style.backgroundImage = 'url(../images/sites_2.png)';showLabel('tdSiteMaster','lblSiteMaster','');" onmouseout="this.style.backgroundImage = 'url(../images/sites_1.png)';hidelabel('tdSiteMaster','lblSiteMaster','');"
+                                    <%} %>>
+                                    <a href="../Sites/SiteList.aspx?Module=SiteMaster&PageSelected=SiteListMaster&FromPage=ADMIN">
+                                        <table cellpadding="0" cellspacing="0" border="0">
+                                            <tr style="height: 30px">
+                                                <td align="center"></td>
+                                            </tr>
+                                            <tr>
+                                                <td align="center">
+                                                    <asp:Label ID="lblSiteMaster" runat="server" SkinID="OnMouseOutevent" onmouseover="showLabel('tdSiteMaster','lblSiteMaster','');" onmouseout="hidelabel('tdSiteMaster','lblSiteMaster','');" Text="Sites"></asp:Label>
+                                                </td>
+                                            </tr>
+                                        </table>
+                                    </a>
+                                </td>
+                            </tr>
+                        </asp:Panel>
+                        <asp:Panel ID="pnlTrial1" runat="server">
+                            <asp:Panel ID="pnlTeamSiteImg" runat="server">
+
+                                <tr style="height: 40px">
+                                    <td id="tdTeamsite" align="center"
+                                        <%if (strTeamsiteFill == "TEAMSITE")
+                                          { %>
+                                        style="background: url('../images/teamsite_2.png');" onmouseover="this.style.backgroundImage = 'url(../images/teamsite_2.png)';" onmouseout="this.style.backgroundImage = 'url(../images/teamsite_2.png)';"
+                                        <%} %>
+                                        <%else %>
+                                        <%{ %>
+                                        style="background: url('../images/teamsite_1.png');" onmouseover="this.style.backgroundImage = 'url(../images/teamsite_2.png)';showLabel('tdTeamsite','lblTeamSite','');" onmouseout="this.style.backgroundImage = 'url(../images/teamsite_1.png)';hidelabel('tdTeamsite','lblTeamSite','');"
+                                        <%} %>>
+
+                                        <a href="../Mail/Folderdetails.aspx?PageSelected=Mail&fromFolderID=1&Module=TeamSite">
+                                            <table cellpadding="0" cellspacing="0" border="0">
+                                                <tr style="height: 30px">
+                                                    <td align="center"></td>
+                                                </tr>
+                                                <tr>
+                                                    <td align="center">
+                                                        <asp:Label ID="lblTeamSite" runat="server" SkinID="OnMouseOutevent" onmouseover="showLabel('tdteamsite','lblTeamSite','');" onmouseout="hidelabel('tdteamsite','lblTeamSite','');"></asp:Label>
+                                                    </td>
+                                                </tr>
+                                            </table>
+                                        </a>
+
+                                    </td>
+                                </tr>
+                            </asp:Panel>
+                            <asp:Panel ID="pnlSubjectImg" runat="server">
+                                <tr style="height: 40px">
+                                    <td id="tdSubject" align="center"
+                                        <%if (strSubjectsFill == "SUBJECTS")
+                                          { %>
+                                        style="background: url('../images/subject_2.png');" onmouseover="this.style.backgroundImage = 'url(../images/subject_2.png)';" onmouseout="this.style.backgroundImage = 'url(../images/subject_2.png)';"
+                                        <%} %>
+                                        <%else %>
+                                        <%{ %>
+                                        style="background: url('../images/subject_1.png');" onmouseover="this.style.backgroundImage = 'url(../images/subject_2.png)';showLabel('tdSubject','lblSubject','');" onmouseout="this.style.backgroundImage = 'url(../images/subject_1.png)';hidelabel('tdSubject','lblSubject','');"
+                                        <%} %>>
+                                        <asp:LinkButton runat="server" ID="LinkButton2" />
+                                        <a href="../Subjects/SubjectList.aspx?PageSelected=SubjectList&TRANID=CTP006&Module=Subjects">
+                                            <table cellpadding="0" cellspacing="0" border="0">
+                                                <tr style="height: 30px">
+                                                    <td align="center"></td>
+                                                </tr>
+                                                <tr>
+                                                    <td align="center">
+                                                        <asp:Label ID="lblSubject" runat="server" SkinID="OnMouseOutevent" onmouseover="showLabel('tdsubject','lblSubject','');" onmouseout="hidelabel('tdsubject','lblSubject','');"></asp:Label>
+                                                    </td>
+                                                </tr>
+                                            </table>
+                                        </a>
+                                    </td>
+                                </tr>
+                            </asp:Panel>
+                            <asp:Panel ID="pnlQueriesImg" runat="server">
+                                <tr style="height: 40px">
+                                    <td id="tdQueries" align="center"
+                                        <%if (strQueriesFill == "QUERIES")
+                                          { %>
+                                        style="background: url('../images/queries_2.png');" onmouseover="this.style.backgroundImage = 'url(../images/queries_2.png)';" onmouseout="this.style.backgroundImage = 'url(../images/queries_2.png)';"
+                                        <%} %>
+                                        <%else %>
+                                        <%{ %>
+                                        style="background: url('../images/queries_1.png');" onmouseover="this.style.backgroundImage = 'url(../images/queries_2.png)';showLabel('tdQueries','lblQueries','');" onmouseout="this.style.backgroundImage = 'url(../images/queries_1.png)';hidelabel('tdQueries','lblQueries','');"
+                                        <%} %>>
+                                        <a href="../Queries/QueryList.aspx?PageSelected=Sites&SearchValue=ALL&Module=Queries">
+                                            <table cellpadding="0" cellspacing="0" border="0">
+                                                <tr style="height: 30px">
+                                                    <td align="center"></td>
+                                                </tr>
+                                                <tr>
+                                                    <td align="center">
+                                                        <asp:Label ID="lblQueries" runat="server" SkinID="OnMouseOutevent" onmouseover="showLabel('tdQueries','lblQueries','');" onmouseout="hidelabel('tdQueries','lblQueries','');"></asp:Label>
+                                                    </td>
+                                                </tr>
+                                            </table>
+                                        </a>
+                                    </td>
+                                </tr>
+                            </asp:Panel>
+                            <asp:Panel ID="pnlCodingImg" runat="server">
+                                <tr style="height: 40px">
+                                    <td id="tdCoding" align="center"
+                                        <%if (strCodingFill == "CODING")
+                                          { %>
+                                        style="background: url('../images/coding_2.png');" onmouseover="this.style.backgroundImage = 'url(../images/coding_2.png)';" onmouseout="this.style.backgroundImage = 'url(../images/coding_2.png)';"
+                                        <%} %>
+                                        <%else %>
+                                        <%{ %>
+                                        style="background: url('../images/coding_1.png');" onmouseover="this.style.backgroundImage = 'url(../images/coding_2.png)';showLabel('tdCoding','lblCoding','');" onmouseout="this.style.backgroundImage = 'url(../images/coding_1.png)';hidelabel('tdCoding','lblCoding','');"
+                                        <%} %>>
+                                        <a href="../Coding/JobList.aspx?PageSelected=JobList&TRANID=CTP006&Module=Coding">
+                                            <table cellpadding="0" cellspacing="0" border="0">
+                                                <tr style="height: 30px">
+                                                    <td align="center"></td>
+                                                </tr>
+                                                <tr>
+                                                    <td align="center">
+                                                        <asp:Label ID="lblCoding" runat="server" SkinID="OnMouseOutevent" onmouseover="showLabel('tdCoding','lblCoding','');" onmouseout="hidelabel('tdCoding','lblCoding','');"></asp:Label>
+                                                    </td>
+                                                </tr>
+                                            </table>
+                                        </a>
+                                    </td>
+                                </tr>
+                            </asp:Panel>
+                            <asp:Panel ID="pnlExportImg" runat="server">
+                                <tr style="height: 40px">
+                                    <td id="tdExport" align="center"
+                                        <%if (strExportFill == "EXPORT")
+                                          { %>
+                                        style="background: url('../images/export_2.png');" onmouseover="this.style.backgroundImage = 'url(../images/export_2.png)';" onmouseout="this.style.backgroundImage = 'url(../images/export_2.png)';"
+                                        <%} %>
+                                        <%else %>
+                                        <%{ %>
+                                        style="background: url('../images/export_1.png');" onmouseover="this.style.backgroundImage = 'url(../images/export_2.png)';showLabel('tdExport','lblExport','');" onmouseout="this.style.backgroundImage = 'url(../images/export_1.png)';hidelabel('tdExport','lblExport','');"
+                                        <%} %>>
+                                        <a href="../Export/CreateModifiyExport.aspx?PageSelected=Export&Type=D&Module=Export">
+                                            <table cellpadding="0" cellspacing="0" border="0">
+                                                <tr style="height: 30px">
+                                                    <td align="center"></td>
+                                                </tr>
+                                                <tr>
+                                                    <td align="center">
+                                                        <asp:Label ID="lblExport" runat="server" SkinID="OnMouseOutevent" onmouseover="showLabel('tdExport','lblExport','');" onmouseout="hidelabel('tdExport','lblExport','');"></asp:Label>
+                                                    </td>
+                                                </tr>
+                                            </table>
+                                        </a>
+                                    </td>
+                                </tr>
+                            </asp:Panel>
+                            <asp:Panel ID="pnlSpiderImg" runat="server">
+                                <tr style="height: 40px">
+                                    <td id="tdSpider" align="center"
+                                        <%if (strSpiderFill == "SPIDER")
+                                          { %>
+                                        style="background: url('../images/spider_2.png');" onmouseover="this.style.backgroundImage = 'url(../images/spider_2.png)';" onmouseout="this.style.backgroundImage = 'url(../images/spider_2.png)';"
+                                        <%} %>
+                                        <%else %>
+                                        <%{ %>
+                                        style="background: url('../images/spider_1.png');" onmouseover="this.style.backgroundImage = 'url(../images/spider_2.png)';showLabel('tdSpider','lblSpider','');" onmouseout="this.style.backgroundImage = 'url(../images/spider_1.png)';hidelabel('tdSpider','lblSpider','');"
+                                        <%} %>>
+                                        <a href="../Spider/content.aspx?PageSelected=Spider&Module=Spider">
+                                            <table cellpadding="0" cellspacing="0" border="0">
+                                                <tr style="height: 30px">
+                                                    <td align="center"></td>
+                                                </tr>
+                                                <tr>
+                                                    <td align="center">
+                                                        <asp:Label ID="lblSpider" runat="server" SkinID="OnMouseOutevent" onmouseover="showLabel('tdSpider','lblSpider','');" onmouseout="hidelabel('tdSpider','lblSpider','');"></asp:Label>
+                                                    </td>
+                                                </tr>
+                                            </table>
+                                        </a>
+                                    </td>
+                                </tr>
+                            </asp:Panel>
+                            <asp:Panel ID="pnlReportImg" runat="server">
+                                <tr style="height: 40px">
+                                    <td id="tdReports" align="center"
+                                        <%if (strReportsFill == "REPORTS")
+                                          { %>
+                                        style="background: url('../images/reports_2.png');" onmouseover="this.style.backgroundImage = 'url(../images/reports_2.png)';" onmouseout="this.style.backgroundImage = 'url(../images/reports_2.png)';"
+                                        <%} %>
+                                        <%else %>
+                                        <%{ %>
+                                        style="background: url('../images/reports_1.png');" onmouseover="this.style.backgroundImage = 'url(../images/reports_2.png)';showLabel('tdReports','lblReport','');" onmouseout="this.style.backgroundImage = 'url(../images/reports_1.png)';hidelabel('tdReports','lblReport','');"
+                                        <%} %>>
+                                        <a href="../Reports/ReportList.aspx?PageSelected=ReportList&Module=Reports">
+                                            <table cellpadding="0" cellspacing="0" border="0">
+                                                <tr style="height: 30px">
+                                                    <td align="center"></td>
+                                                </tr>
+                                                <tr>
+                                                    <td align="center">
+                                                        <asp:Label ID="lblReport" runat="server" SkinID="OnMouseOutevent" onmouseover="showLabel('tdReports','lblReport','');" onmouseout="hidelabel('tdReports','lblReport','');"></asp:Label>
+                                                    </td>
+                                                </tr>
+                                            </table>
+                                        </a>
+                                    </td>
+                                </tr>
+                            </asp:Panel>
+                            <asp:Panel ID="pnlDocsImg" runat="server">
+                                <tr style="height: 40px">
+                                    <td id="tdDocs" align="center"
+                                        <%if (strDocsFill == "DOCS")
+                                          { %>
+                                        style="background: url('../images/docs_2.png');" onmouseover="this.style.backgroundImage = 'url(../images/docs_2.png)';" onmouseout="this.style.backgroundImage = 'url(../images/docs_2.png)';"
+                                        <%} %>
+                                        <%else %>
+                                        <%{ %>
+                                        style="background: url('../images/docs_1.png');" onmouseover="this.style.backgroundImage = 'url(../images/docs_2.png)';showLabel('tdDocs','lblDocs','');" onmouseout="this.style.backgroundImage = 'url(../images/docs_1.png)';hidelabel('tdDocs','lblDocs','');"
+                                        <%} %>>
+                                        <a href="../Document/MasterContent.aspx?Module=Docs">
+                                            <table cellpadding="0" cellspacing="0" border="0">
+                                                <tr style="height: 40px">
+                                                    <td align="center"></td>
+                                                </tr>
+                                                <tr>
+                                                    <td align="center">
+                                                        <asp:Label ID="lblDocs" runat="server" SkinID="OnMouseOutevent" onmouseover="showLabel('tdDocs','lblDocs','');" onmouseout="hidelabel('tdDocs','lblDocs','');"></asp:Label>
+                                                    </td>
+                                                </tr>
+                                            </table>
+                                        </a>
+                                    </td>
+                                </tr>
+                            </asp:Panel>
+                            <asp:Panel ID="pnlSiteImg" runat="server">
+                                <tr style="height: 40px">
+                                    <td id="tdSites" align="center"
+                                        <%if (strSiteFill == "SITE")
+                                          { %>
+                                        style="background: url('../images/sites_2.png');" onmouseover="this.style.backgroundImage = 'url(../images/sites_2.png)';" onmouseout="this.style.backgroundImage = 'url(../images/sites_2.png)';"
+                                        <%} %>
+                                        <%else %>
+                                        <%{ %>
+                                        style="background: url('../images/sites_1.png');" onmouseover="this.style.backgroundImage = 'url(../images/sites_2.png)';showLabel('tdSites','lblSites','');" onmouseout="this.style.backgroundImage = 'url(../images/sites_1.png)';hidelabel('tdSites','lblSites','');"
+                                        <%} %>>
+                                        <a href="../Sites/SiteList.aspx?Module=Site">
+                                            <table cellpadding="0" cellspacing="0" border="0">
+                                                <tr style="height: 30px">
+                                                    <td align="center"></td>
+                                                </tr>
+                                                <tr>
+                                                    <td align="center">
+                                                        <asp:Label ID="lblSites" runat="server" SkinID="OnMouseOutevent" onmouseover="showLabel('tdSites','lblSites','');" onmouseout="hidelabel('tdSites','lblSites','');"></asp:Label>
+                                                    </td>
+                                                </tr>
+                                            </table>
+                                        </a>
+                                    </td>
+                                </tr>
+                            </asp:Panel>
+                        </asp:Panel>
+                        <asp:Panel ID="pnlUserImg" runat="server" Visible="false">
+                            <tr style="height: 40px">
+                                <td id="tdUser" align="center"
+                                    <%if (strUsersFill == "USER")
+                                      { %>
+                                    style="background: url('../images/users_2.png');" onmouseover="this.style.backgroundImage = 'url(../images/users_2.png)';" onmouseout="this.style.backgroundImage = 'url(../images/users_2.png)';"
+                                    <%} %>
+                                    <%else %>
+                                    <%{ %>
+                                    style="background: url('../images/users_1.png');" onmouseover="this.style.backgroundImage = 'url(../images/users_2.png)';showLabel('tdUser','lblUser','');" onmouseout="this.style.backgroundImage = 'url(../images/users_1.png)';hidelabel('tdUser','lblUser','');"
+                                    <%} %>>
+                                    <a href="../Users/UserList.aspx?PageSelected=UserList&Module=User&FromPage=ADMIN">
+                                        <table cellpadding="0" cellspacing="0" border="0">
+                                            <tr style="height: 30px">
+                                                <td align="center"></td>
+                                            </tr>
+                                            <tr>
+                                                <td align="center">
+                                                    <asp:Label ID="lblUser" runat="server" SkinID="OnMouseOutevent" onmouseover="showLabel('tdUser','lblUser','');" onmouseout="hidelabel('tdUser','lblUser','');"></asp:Label>
+                                                </td>
+                                            </tr>
+                                        </table>
+                                    </a>
+                                </td>
+                            </tr>
+                        </asp:Panel>
+                        <asp:Panel ID="pnlTrial2" runat="server">
+                            <asp:Panel ID="pnlGroupsImg" runat="server">
+                                <tr style="height: 40px">
+                                    <td id="tdUsers" align="center"
+                                        <%if (strUserFill == "USERS")
+                                          { %>
+                                        style="background: url('../images/users_2.png');" onmouseover="this.style.backgroundImage = 'url(../images/users_2.png)';" onmouseout="this.style.backgroundImage = 'url(../images/users_2.png)';"
+                                        <%} %>
+                                        <%else %>
+                                        <%{ %>
+                                        style="background: url('../images/users_1.png');" onmouseover="this.style.backgroundImage = 'url(../images/users_2.png)';showLabel('tdUsers','lblUsers','');" onmouseout="this.style.backgroundImage = 'url(../images/users_1.png)';hidelabel('tdUsers','lblUsers','');"
+                                        <%} %>>
+                                        <a href="../Users/UserList.aspx?PageSelected=SuperProxy&Module=USERS&FromPage=USERS">
+                                            <table cellpadding="0" cellspacing="0" border="0">
+                                                <tr style="height: 30px">
+                                                    <td align="center"></td>
+                                                </tr>
+                                                <tr>
+                                                    <td align="center">
+                                                        <asp:Label ID="lblUsers" runat="server" SkinID="OnMouseOutevent" onmouseover="showLabel('tdUsers','lblUsers','');" onmouseout="hidelabel('tdUsers','lblUsers','');"></asp:Label>
+                                                    </td>
+                                                </tr>
+                                            </table>
+                                        </a>
+                                    </td>
+                                </tr>
+                            </asp:Panel>
+                            <asp:Panel ID="pnlePROImg" runat="server">
+                                <tr style="height: 40px">
+                                    <td id="tdePRO" align="center"
+                                        <%if (strEproFill == "EPRO")
+                                          { %>
+                                        style="background: url('../images/epro_2.png');" onmouseover="this.style.backgroundImage = 'url(../images/epro_2.png)';" onmouseout="this.style.backgroundImage = 'url(../images/epro_2.png)';"
+                                        <%} %>
+                                        <%else %>
+                                        <%{ %>
+                                        style="background: url('../images/epro_1.png');" onmouseover="this.style.backgroundImage = 'url(../images/epro_2.png)';showLabel('tdePRO','lblePRO','');" onmouseout="this.style.backgroundImage = 'url(../images/epro_1.png)';hidelabel('tdePRO','lblePRO','');"
+                                        <%} %>>
+                                        <a href="../AccePRO/EProPatientlist.aspx?PageSelected=Enrollment&Module=Epro">
+                                            <table cellpadding="0" cellspacing="0" border="0">
+                                                <tr style="height: 30px">
+                                                    <td align="center"></td>
+                                                </tr>
+                                                <tr>
+                                                    <td align="center">
+                                                        <asp:Label ID="lblePRO" runat="server" SkinID="OnMouseOutevent" onmouseover="showLabel('tdePRO','lblePRO','');" onmouseout="hidelabel('tdePRO','lblePRO','');"></asp:Label>
+                                                    </td>
+                                                </tr>
+                                            </table>
+                                        </a>
+                                    </td>
+                                </tr>
+                            </asp:Panel>
+                            <%if (StrLMSActive == "YES")
+                              { %>
+                            <asp:Panel ID="pnlLMSImg" runat="server">
+                                <tr style="height: 40px">
+                                    <td id="tdLMS" align="center"
+                                        <%if (strLMSFill == "LMS")
+                                          { %>
+                                        style="background: url('../images/lms_2.png');" onmouseover="this.style.backgroundImage = 'url(../images/lms_2.png)';" onmouseout="this.style.backgroundImage = 'url(../images/lms_2.png)';"
+                                        <%} %>
+                                        <%else %>
+                                        <%{ %>
+                                        style="background: url('../images/lms_1.png');" onmouseover="this.style.backgroundImage = 'url(../images/lms_2.png)';showLabel('tdLMS','lblLMS','');" onmouseout="this.style.backgroundImage = 'url(../images/lms_1.png)';hidelabel('tdLMS','lblLMS','');"
+                                        <%} %>>
+                                        <a href="#" onclick="RedirectToLMS();">
+                                            <table cellpadding="0" cellspacing="0" border="0">
+                                                <tr style="height: 30px">
+                                                    <td align="center"></td>
+                                                </tr>
+                                                <tr>
+                                                    <td align="center">
+                                                        <asp:Label ID="lblLMS" runat="server" SkinID="OnMouseOutevent" onmouseover="showLabel('tdLMS','lblLMS','');" onmouseout="hidelabel('tdLMS','lblLMS','');"></asp:Label>
+                                                    </td>
+                                                </tr>
+                                            </table>
+                                        </a>
+                                    </td>
+                                </tr>
+                            </asp:Panel>
+                            <%} %>
+                            <asp:Panel ID="pnlImport" runat="server">
+                                <tr style="height: 40px">
+                                    <td id="tdImp" align="center"
+                                        <%if (strImportFill == "IMPORT")
+                                          { %>
+                                        style="background: url('../images/lms_2.png');" onmouseover="this.style.backgroundImage = 'url(../images/lms_2.png)';" onmouseout="this.style.backgroundImage = 'url(../images/lms_2.png)';"
+                                        <%} %>
+                                        <%else %>
+                                        <%{ %>
+                                        style="background: url('../images/lms_1.png');" onmouseover="this.style.backgroundImage = 'url(../images/lms_2.png)';showLabel('tdImp','lblImport','');" onmouseout="this.style.backgroundImage = 'url(../images/lms_1.png)';hidelabel('tdImp','lblImport','');"
+                                        <%} %>>
+                                        <a href="#">
+                                            <table cellpadding="0" cellspacing="0" border="0">
+                                                <tr style="height: 30px">
+                                                    <td align="center"></td>
+                                                </tr>
+                                                <tr>
+                                                    <td align="center">
+                                                        <asp:Label ID="lblImport" runat="server" SkinID="OnMouseOutevent" onmouseover="showLabel('tdImp','lblImport','');" onmouseout="hidelabel('tdImp','lblImport','');"></asp:Label>
+                                                    </td>
+                                                </tr>
+                                            </table>
+                                        </a>
+                                    </td>
+                                </tr>
+                            </asp:Panel>
+                        </asp:Panel>
+                        <tr>
+                            <td align="left">
+                                <asp:Image ID="Image1" runat="server" ImageUrl="../images/plain_bg.png" />
+                            </td>
+                        </tr>
+                    </table>
+                </td>
+                <td style="width: 95%" rowspan="12" valign="top">
+                    <asp:ContentPlaceHolder ID="cphMain" runat="server">
+                    </asp:ContentPlaceHolder>
+                </td>
+            </tr>
+            <tr>
+                <td valign="top" colspan="3" class="footer">
+                    <table style="width: 100%" cellpadding="2" cellspacing="0" border="0">
+                        <tr>
+                            <td style="width: 30%">
+                                <table style="width: 100%" cellpadding="0" cellspacing="0" border="0">
+                                    <tr>
+                                        <td>&#160;</td>
+                                        <td class="tdnowrap">
+                                            <asp:Label ID="lblLogin" SkinID="CopyRights" runat="server"></asp:Label>
+                                        </td>
+                                    </tr>
+                                </table>
+                            </td>
+                            <td style="width: 45%" align="center" valign="middle">
+                                <asp:Label ID="lblTrialName" SkinID="CopyRights" runat="server"></asp:Label>
+                            </td>
+                            <td class="tdnowrap">
+                                <table style="width: 90%" cellpadding="0" cellspacing="0" border="0">
+                                    <tr>
+                                        <asp:Panel ID="PanelTrial4" runat="server">
+                                            <%if (strHomeFill == "HOME")
+                                              { %>
+                                            <td>
+                                                <%} %>
+                                                <%else
+                                              {%>
+                                                <td onmouseover="showLabel('imgHome','lblHome','../images/homeicon2.png');" onmouseout="hidelabel('imgHome','lblHome','../images/homeicon1.png');">
+                                                    <%} %>
+                                                    <a href="../TrialManagement/DashBoard.aspx?Module=Home">
+                                                        <table style="width: 70%" cellpadding="0" cellspacing="0" border="0">
+                                                            <tr align="center">
+                                                                <td>
+                                                                    <table style="width: 100%" cellpadding="0" cellspacing="2" border="0">
+                                                                        <tr>
+                                                                            <td align="right">
+                                                                                <asp:Label ID="lblHome" Style="margin-top: 3px" runat="server"></asp:Label>
+                                                                            </td>
+                                                                        </tr>
+                                                                    </table>
+                                                                </td>
+                                                                <td align="left">
+                                                                    <asp:Image ID="imgHome" ImageUrl='../images/homeicon1.png' Style="border: 0px" runat="server" />
+                                                                </td>
+                                                            </tr>
+                                                        </table>
+                                                    </a>
+                                                </td>
+                                        </asp:Panel>
+                                        <asp:Panel ID="pnlTrial3" runat="server">
+                                            <%if (strDashBoardFill == "DASHBOARD")
+                                              { %>
+                                            <td>
+                                                <%} %>
+                                                <%else
+                                              {%>
+                                                <td onmouseover="showLabel('ImgDashBoard','lblDashBoard','../images/homeicon2.png');" onmouseout="hidelabel('ImgDashBoard','lblDashBoard','../images/homeicon1.png');">
+                                                    <%} %>
+                                                    <a href="../Portal/Home.aspx?Module=Dashboard">
+                                                        <table style="width: 100%" cellpadding="0" cellspacing="0" border="0">
+                                                            <tr>
+                                                                <td>
+                                                                    <asp:Label ID="lblDashBoard" Style="margin-top: 6px" runat="server"></asp:Label>
+                                                                    &nbsp;
+                                                                    <asp:Image ID="ImgDashBoard" ImageUrl='../images/homeicon1.png' Style="border: 0px" runat="server" />
+                                                                </td>
+                                                            </tr>
+                                                        </table>
+
+                                                    </a>
+                                                </td>
+                                            </td>
+                                            <%if (strProtocolFill == "PROTOCOL")
+                                              { %>
+                                            <td>
+                                                <%} %>
+                                                <%else
+                                              {%>
+                                                <td onmouseover="showLabel('imgProtocol','lblProtocol','../images/protocolicon2.png');" onmouseout="hidelabel('imgProtocol','lblProtocol','../images/protocolicon1.png');">
+                                                    <%} %>
+                                                    <a href="../TrialManagement/DashBoard.aspx?Module=Protocol" onclick="openInaWindow()">
+                                                        <table style="width: 100%" cellpadding="0" cellspacing="0" border="0">
+                                                            <tr>
+                                                                <td>
+                                                                    <asp:Label ID="lblProtocol" Style="margin-top: 3px" SkinID="HomePage" runat="server"></asp:Label>
+                                                                </td>
+                                                                <td>
+                                                                    <asp:Image ID="imgProtocol" ImageUrl='../images/protocolicon1.png' Style="border: 0px" runat="server" />
+                                                                </td>
+                                                            </tr>
+                                                        </table>
+                                                    </a>
+                                                </td>
+                                        </asp:Panel>
+                                        <%if (strHelpFill == "HELP")
+                                          { %>
+                                        <td>
+                                            <%} %>
+                                            <%else
+                                          {%>
+                                            <td onmouseover="showLabel('imgHelp','lblHelp','../images/helpicon2.png');" onmouseout="hidelabel('imgHelp','lblHelp','../images/helpicon1.png');">
+                                                <%} %>
+                                                <a href="../TrialManagement/DashBoard.aspx?Module=Help" onclick="openHelpWindow()">
+                                                    <table style="width: 100%" cellpadding="0" cellspacing="0" border="0">
+                                                        <tr>
+                                                            <td>
+                                                                <asp:Label ID="lblHelp" Style="margin-top: 3px" SkinID="HomePage" runat="server"></asp:Label>
+                                                            </td>
+                                                            <td>
+                                                                <asp:Image ID="imgHelp" ImageUrl='../images/helpicon1.png' Style="border: 0px" runat="server" />
+                                                            </td>
+                                                        </tr>
+                                                    </table>
+                                                </a>
+                                            </td>
+                                            <td>&nbsp;</td>
+                                            <td onmouseover="showLabel('imgLogout','lblLogout','../images/logouticon2.png');" onmouseout="hidelabel('imgLogout','lblLogout','../images/logouticon1.png');">
+                                                <a href="../Portal/LogoutSession.aspx?Module=Logout">
+                                                    <table style="width: 100%" cellpadding="0" cellspacing="0" border="0">
+                                                        <tr>
+                                                            <td>
+                                                                <asp:Label ID="lblLogout" Style="margin-top: 3px" SkinID="HomePage" runat="server"></asp:Label>
+                                                            </td>
+                                                            <td>
+                                                                <asp:Image ID="imgLogout" ImageUrl='../images/logouticon1.png' Style="border: 0px" runat="server" />
+                                                            </td>
+                                                        </tr>
+                                                    </table>
+                                                </a>
+                                            </td>
+                                    </tr>
+                                </table>
+                            </td>
+                        </tr>
+                    </table>
+                </td>
+            </tr>
+        </table>
+        <div id="overlay" class="overlay"></div>
+        <div id="popup" class="popup">
+            <table cellpadding="0" cellspacing="0" class="popuptable">
+                <tr class="crftreetopbg">
+                    <td style="height: 25px" align="right"><a href="#">
+                        <img src="../images/close.png" border="0" onclick="ClosePopup()" /></a>&nbsp;</td>
+                </tr>
+                <tr>
+                    <td>
+                        <iframe id="ifrmPopup" frameborder="0" scrolling="auto"></iframe>
+                    </td>
+                </tr>
+                <tr class="crfTDLineStyle" style="height: 10px">
+                    <td></td>
+                </tr>
+            </table>
+        </div>
+        <div id="tooltipper" style="display: none" class="tooltip"></div>
+        <asp:HiddenField ID="hinhLoginID" runat="server" />
+        <asp:HiddenField ID="hinhTrialName" runat="server" />
+        <asp:HiddenField ID="hinhSessionID" runat="server" />
+        <asp:HiddenField ID="hinhTimeZone" runat="server" />
+        <asp:HiddenField ID="hinhRoleId" runat="server" />
+        <asp:HiddenField ID="hinhLanguage" runat="server" />
+        <asp:HiddenField ID="hinhAppTheme" runat="server" />
+        <asp:HiddenField ID="hinhTeamSite" runat="server" />
+        <asp:HiddenField ID="hinhSubjects" runat="server" />
+        <asp:HiddenField ID="hinhQueries" runat="server" />
+        <asp:HiddenField ID="hinhCoding" runat="server" />
+        <asp:HiddenField ID="hinhExport" runat="server" />
+        <asp:HiddenField ID="hinhSpider" runat="server" />
+        <asp:HiddenField ID="hinhReport" runat="server" />
+        <asp:HiddenField ID="hinhDocs" runat="server" />
+        <asp:HiddenField ID="hinhSites" runat="server" />
+        <asp:HiddenField ID="hinhUsers" runat="server" />
+        <asp:HiddenField ID="hinhReports" runat="server" />
+        <asp:HiddenField ID="hinhePRO" runat="server" />
+        <asp:HiddenField ID="hinhLMS" runat="server" />
+        <asp:HiddenField ID="hinhHelpFileName" runat="server" />
+        <asp:HiddenField ID="hinhProtocolInfoPath" runat="server" />
+        <script type="text/javascript" language="javascript">
+        </script>
+    </form>
+</body>
+</html>

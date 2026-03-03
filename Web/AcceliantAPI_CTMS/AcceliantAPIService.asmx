@@ -1,0 +1,1 @@
+﻿<%@ WebService Language="C#" CodeBehind="AcceliantAPIService.asmx.cs" Class="AcceliantAPI.AcceliantAPIService" %>

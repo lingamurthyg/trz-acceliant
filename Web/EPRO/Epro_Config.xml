@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="utf-8" ?>
+<Trials>
+  <DefaultTrial>
+    <DataFilesPath>\\ipaddress\AcceliantData\datafiles\DefaultTrial\</DataFilesPath>
+    <Videos>
+      <Video Name="1st Video">intro.wmv</Video>
+      <Video Name="2nd Video">myFirstWorkflow.wmv</Video>
+    </Videos>
+    <Documents>
+      <Document Name="Why Eectronic patient reported outcomes">Why_Eectronic_patient_reported_outcomes.pdf</Document>
+      <Document Name="Use Of ePro">Use_Of_ePro.pdf</Document>
+    </Documents>
+    <HelpDeskMailID>helpdesk.afferenz@com</HelpDeskMailID>
+  </DefaultTrial>
+</Trials>

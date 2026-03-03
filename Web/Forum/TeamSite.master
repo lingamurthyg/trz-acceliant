@@ -1,0 +1,136 @@
+﻿<%@ Master Language="C#" MasterPageFile="~/MasterFiles/Main.Master" AutoEventWireup="true" CodeBehind="TeamSite.master.cs" Inherits="Acceliant.Mail.TeamSiteMaster" %>
+<asp:Content ID="TitleContent" ContentPlaceHolderID="cphHeadContent" runat="server">
+    <style type="text/css">
+    </style>
+</asp:Content>
+<asp:Content ID="AdminContent" ContentPlaceHolderID="cphMain" runat="server">
+    <script type="text/javascript" language="javascript">
+
+    </script>
+    <table width="100%" border="0" cellpadding="0" cellspacing="0" style="background-color: #DFECF7;">
+        <tr>
+            <td style="width: 16%" valign="top">
+                <table width="100%" cellpadding="4" cellspacing="0" border="0">
+                    <tr>
+                        <td>
+                            <table width="100%" cellpadding="0" cellspacing="0" class="TableBorder">
+                                <tr>
+                                    <td class="leftTableHeaderTop">
+                                        <!--Place your Left Hand menu content here -->
+                                        <table width="100%" cellpadding="0" cellspacing="0" border="0" style="height: 507px;">
+                                            <tr style="height: 28px; background-image: url(../Images/BackFill.png);" valign="middle">
+                                                <td valign="top" align="left" style="width: 15%">
+                                                    &nbsp;<img alt="" height="25px" src="../Images/lnb_message_n.png" />
+                                                </td>
+                                                <td valign="middle">
+                                                    <asp:Label ID="lblModuleName" runat="server" CssClass="PageText" Font-Bold="true"></asp:Label>
+                                                </td>
+                                            </tr>
+                                            <tr style="height: 255px; background-image: ../Images/lnb_message_n.png">
+                                                <td style="width: 15%" valign="top">
+                                                    &nbsp;
+                                                </td>
+                                                <td valign="top" style="background-image: url(../Images/lnb_message_n.png); background-repeat: no-repeat;
+                                                    background-position: center">
+                                                    <br />
+                                                    <br />
+                                                    <asp:Panel ID="pnlNews" runat="server">
+                                                    <table>
+                                                    <tr>
+                                                    <td>
+                                                        <asp:LinkButton ID="lnkPublishedNews" runat="server"></asp:LinkButton>
+                                                    </td>
+                                                    </tr>
+                                                    <tr>
+                                                    <td>
+                                                        <asp:LinkButton ID="lnkMyDraftArticles" runat="server"></asp:LinkButton>
+                                                    </td>
+                                                    </tr>
+                                                    <tr>
+                                                    <td>
+                                                        <asp:LinkButton ID="lnkCreateArticle" runat="server"></asp:LinkButton>
+                                                    </td>
+                                                    </tr>
+                                                    <tr>
+                                                    <td>
+                                                        <asp:LinkButton ID="lnkReviewandPublish" runat="server"></asp:LinkButton>
+                                                    </td>
+                                                    </tr>
+                                                    </table>
+                                                    </asp:Panel>
+                                                </td>
+                                            </tr>
+                                            <tr style="height: 28px; background-image: url(<%=strBackFillMail%>);" valign="middle"
+                                                class="leftMenuFont">
+                                                <td valign="top" align="left" style="width: 15%">
+                                                    &nbsp;<img alt="" height="25px" src="../Images/lnb_message_n.png" />
+                                                </td>
+                                                <td valign="middle">
+                                                    <asp:HyperLink ID="lnkMail" runat="server" NavigateUrl="~/Mail/MailList.aspx?PageSelected=Mail"
+                                                        CssClass="LinkStyle"></asp:HyperLink>
+                                                </td>
+                                            </tr>
+                                            <tr style="height: 28px; background-image: url(<%=strBackFillCalendar%>);" valign="middle" 
+                                                class="leftMenuFont">
+                                                <td valign="top" align="left" style="width: 15%">
+                                                    &nbsp;<img alt="" height="25px" src="../Images/lnb_calendar_n.png" />
+                                                </td>
+                                                <td valign="middle">
+                                                    <asp:HyperLink ID="lnkCalendar" runat="server" NavigateUrl="~/Calendar/DayEvents.aspx?PageSelected=Calendar"
+                                                        CssClass="LinkStyle"></asp:HyperLink>
+                                                </td>
+                                            </tr>
+                                            <tr style="height: 28px; background-image: url(<%=strBackFillTasks%>);" valign="middle"
+                                                class="leftMenuFont">
+                                                <td valign="top" align="left" style="width: 15%">
+                                                    &nbsp;<img alt="" height="25px" src="../Images/lnb_tasks_n.png" />
+                                                </td>
+                                                <td valign="middle">
+                                                    <asp:HyperLink ID="lnkTasks" runat="server" NavigateUrl="~/Tasks/TaskList.aspx?PageSelected=Tasks"
+                                                        CssClass="LinkStyle"></asp:HyperLink>
+                                                </td>
+                                            </tr>
+                                            <tr style="height: 28px; background-image: url(<%=strBackFillForum%>);" valign="middle"
+                                                class="leftMenuFont">
+                                                <td valign="top" align="left" style="width: 15%">
+                                                    &nbsp;<img alt="" height="25px" src="../Images/lnb_forum_n.png" />
+                                                </td>
+                                                <td valign="middle">
+                                                    <asp:HyperLink ID="lnkForum" runat="server" NavigateUrl="TopicList.aspx?PageSelected=Forum"
+                                                        CssClass="LinkStyle"></asp:HyperLink>
+                                                </td>
+                                            </tr>
+                                            <tr style="height: 28px; background-image: url(<%=strBackFillNews%>);" valign="middle"
+                                                class="leftMenuFont">
+                                                <td valign="top" align="left" style="width: 15%">
+                                                    &nbsp;<img alt="" height="25px" src="../Images/lnb_news_n.png" />
+                                                </td>
+                                                <td valign="middle">
+                                                    <asp:HyperLink ID="lnkNews" runat="server" NavigateUrl="~/News/PublishedNews.aspx?PageSelected=News"
+                                                        CssClass="LinkStyle"></asp:HyperLink>
+                                                </td>
+                                            </tr>
+                                        </table>
+                                    </td>
+                                </tr>
+                            </table>
+                        </td>
+                    </tr>
+                </table>
+            </td>
+            <td style="width: 84%; height: 100%" valign="top">
+                <table width="100%" cellpadding="4" cellspacing="0" border="0">
+                    <tr>
+                        <td valign="top">
+                            <!-- Place your right hand content here. Change the content only -->
+                            <asp:ContentPlaceHolder ID="cphTeamSite" runat="server">
+                            </asp:ContentPlaceHolder>
+                        </td>
+                    </tr>
+                </table>
+            </td>
+        </tr>
+    </table>
+    <asp:HiddenField ID="hinhDisplayFlag" runat="server"/>
+    <asp:HiddenField ID="hinhCurrMenu" runat="server"/>
+</asp:Content>

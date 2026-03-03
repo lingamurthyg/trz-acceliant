@@ -1,0 +1,1245 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<Project ToolsVersion="4.0" DefaultTargets="Build" xmlns="http://schemas.microsoft.com/developer/msbuild/2003">
+  <Import Project="$(MSBuildExtensionsPath)\$(MSBuildToolsVersion)\Microsoft.Common.props" Condition="Exists('$(MSBuildExtensionsPath)\$(MSBuildToolsVersion)\Microsoft.Common.props')" />
+  <PropertyGroup>
+    <Configuration Condition=" '$(Configuration)' == '' ">Debug</Configuration>
+    <Platform Condition=" '$(Platform)' == '' ">AnyCPU</Platform>
+    <ProductVersion>
+    </ProductVersion>
+    <SchemaVersion>2.0</SchemaVersion>
+    <ProjectGuid>{49D85D5F-79F1-419D-8786-A487F1E1EB98}</ProjectGuid>
+    <ProjectTypeGuids>{349c5851-65df-11da-9384-00065b846f21};{fae04ec0-301f-11d3-bf4b-00c04f79efbc}</ProjectTypeGuids>
+    <OutputType>Library</OutputType>
+    <AppDesignerFolder>Properties</AppDesignerFolder>
+    <RootNamespace>Acceliant.EPRO</RootNamespace>
+    <AssemblyName>EPRO</AssemblyName>
+    <TargetFrameworkVersion>v4.0</TargetFrameworkVersion>
+    <SccProjectName>SAK</SccProjectName>
+    <SccLocalPath>SAK</SccLocalPath>
+    <SccAuxPath>SAK</SccAuxPath>
+    <SccProvider>SAK</SccProvider>
+    <FileUpgradeFlags>
+    </FileUpgradeFlags>
+    <UpgradeBackupLocation>
+    </UpgradeBackupLocation>
+    <OldToolsVersion>4.0</OldToolsVersion>
+    <UseIISExpress>false</UseIISExpress>
+    <IISExpressSSLPort />
+    <IISExpressAnonymousAuthentication />
+    <IISExpressWindowsAuthentication />
+    <IISExpressUseClassicPipelineMode />
+  </PropertyGroup>
+  <PropertyGroup Condition=" '$(Configuration)|$(Platform)' == 'Debug|AnyCPU' ">
+    <DebugSymbols>true</DebugSymbols>
+    <DebugType>full</DebugType>
+    <Optimize>false</Optimize>
+    <OutputPath>bin\</OutputPath>
+    <DefineConstants>DEBUG;TRACE</DefineConstants>
+    <ErrorReport>prompt</ErrorReport>
+    <WarningLevel>4</WarningLevel>
+  </PropertyGroup>
+  <PropertyGroup Condition=" '$(Configuration)|$(Platform)' == 'Release|AnyCPU' ">
+    <DebugType>pdbonly</DebugType>
+    <Optimize>true</Optimize>
+    <OutputPath>bin\</OutputPath>
+    <DefineConstants>TRACE</DefineConstants>
+    <ErrorReport>prompt</ErrorReport>
+    <WarningLevel>4</WarningLevel>
+  </PropertyGroup>
+  <ItemGroup>
+    <Reference Include="AjaxControlToolkit, Version=4.1.60623.0, Culture=neutral, PublicKeyToken=28f01b0e84b6d53e, processorArchitecture=MSIL">
+      <SpecificVersion>False</SpecificVersion>
+      <HintPath>bin\AjaxControlToolkit.dll</HintPath>
+    </Reference>
+    <Reference Include="CrystalDecisions.CrystalReports.Engine, Version=13.0.2000.0, Culture=neutral, PublicKeyToken=692fbea5521e1304, processorArchitecture=MSIL" />
+    <Reference Include="CrystalDecisions.Shared, Version=13.0.2000.0, Culture=neutral, PublicKeyToken=692fbea5521e1304, processorArchitecture=MSIL" />
+    <Reference Include="Microsoft.CSharp" />
+    <Reference Include="Microsoft.Practices.EnterpriseLibrary.Caching, Version=5.0.414.0, Culture=neutral, PublicKeyToken=31bf3856ad364e35, processorArchitecture=MSIL">
+      <SpecificVersion>False</SpecificVersion>
+      <HintPath>bin\Microsoft.Practices.EnterpriseLibrary.Caching.dll</HintPath>
+    </Reference>
+    <Reference Include="Microsoft.Practices.EnterpriseLibrary.Common, Version=5.0.414.0, Culture=neutral, PublicKeyToken=31bf3856ad364e35, processorArchitecture=MSIL">
+      <SpecificVersion>False</SpecificVersion>
+      <HintPath>bin\Microsoft.Practices.EnterpriseLibrary.Common.dll</HintPath>
+    </Reference>
+    <Reference Include="Microsoft.Practices.ServiceLocation, Version=1.0.0.0, Culture=neutral, PublicKeyToken=31bf3856ad364e35, processorArchitecture=MSIL">
+      <SpecificVersion>False</SpecificVersion>
+      <HintPath>bin\Microsoft.Practices.ServiceLocation.dll</HintPath>
+    </Reference>
+    <Reference Include="Microsoft.Practices.Unity, Version=2.0.414.0, Culture=neutral, PublicKeyToken=31bf3856ad364e35, processorArchitecture=MSIL">
+      <SpecificVersion>False</SpecificVersion>
+      <HintPath>bin\Microsoft.Practices.Unity.dll</HintPath>
+    </Reference>
+    <Reference Include="System" />
+    <Reference Include="System.Data" />
+    <Reference Include="System.Core" />
+    <Reference Include="System.Data.DataSetExtensions" />
+    <Reference Include="System.Web.Extensions" />
+    <Reference Include="System.Xml.Linq" />
+    <Reference Include="System.Drawing" />
+    <Reference Include="System.Web" />
+    <Reference Include="System.Xml" />
+    <Reference Include="System.Configuration" />
+    <Reference Include="System.Web.Services" />
+    <Reference Include="System.EnterpriseServices" />
+    <Reference Include="System.Web.DynamicData" />
+    <Reference Include="System.Web.Entity" />
+    <Reference Include="System.Web.ApplicationServices" />
+  </ItemGroup>
+  <ItemGroup>
+    <Content Include="Account\ChangePassword.aspx" />
+    <Content Include="Account\ChangePasswordSuccess.aspx" />
+    <Content Include="Account\ForgotPassword.aspx" />
+    <Content Include="Account\Login.aspx" />
+    <Content Include="AddressBook.aspx" />
+    <Content Include="Admin\ExternalLinks.aspx" />
+    <Content Include="App_Themes\Default\Default.css" />
+    <Content Include="ComposeMessage.aspx" />
+    <Content Include="ContactUs.aspx" />
+    <Content Include="CRF\Scripts\CRF.js" />
+    <Content Include="CRF\SectionCRF.aspx" />
+    <Content Include="DataForm\DataFormEditor.aspx" />
+    <Content Include="DataForm\DataFormManager.aspx" />
+    <Content Include="Default.aspx" />
+    <Content Include="EproSite.master" />
+    <Content Include="EproSiteFooter.ascx" />
+    <Content Include="EPRO\Epro_Config.xml" />
+    <Content Include="Epro_Config.xml" />
+    <Content Include="Error.aspx" />
+    <Content Include="Global.asax" />
+    <Content Include="Help\epro online help\Activate-Link.jpg" />
+    <Content Include="Help\epro online help\Add.jpg" />
+    <Content Include="Help\epro online help\Admin.jpg" />
+    <Content Include="Help\epro online help\Calender.jpg" />
+    <Content Include="Help\epro online help\Cancel.jpg" />
+    <Content Include="Help\epro online help\Change_My_Profile.jpg" />
+    <Content Include="Help\epro online help\Change_Password.jpg" />
+    <Content Include="Help\epro online help\Change_Secret_Question.jpg" />
+    <Content Include="Help\epro online help\Contact_Help_Desk.jpg" />
+    <Content Include="Help\epro online help\Contact_Us.jpg" />
+    <Content Include="Help\epro online help\cshdat_robohelp.htm" />
+    <Content Include="Help\epro online help\cshdat_webhelp.htm" />
+    <Content Include="Help\epro online help\default.css" />
+    <Content Include="Help\epro online help\Delete-Link.jpg" />
+    <Content Include="Help\epro online help\Edit.jpg" />
+    <Content Include="Help\epro online help\ehlpdhtm.js" />
+    <Content Include="Help\epro online help\ePRO_Online_Help_System.htm" />
+    <Content Include="Help\epro online help\ePRO_Online_Help_System_csh.htm" />
+    <Content Include="Help\epro online help\ePRO_Online_Help_System_rhc.htm" />
+    <Content Include="Help\epro online help\ePRO_User_Manual_1.0.css" />
+    <Content Include="Help\epro online help\ePRO_User_Manual_1.0.htm" />
+    <Content Include="Help\epro online help\ePRO_User_Manual_1.0_files\Admin.htm" />
+    <Content Include="Help\epro online help\ePRO_User_Manual_1.0_files\Contacting_Help_Desk.htm" />
+    <Content Include="Help\epro online help\ePRO_User_Manual_1.0_files\Getting_Started.htm" />
+    <Content Include="Help\epro online help\ePRO_User_Manual_1.0_files\Home.htm" />
+    <Content Include="Help\epro online help\ePRO_User_Manual_1.0_files\Introduction.htm" />
+    <Content Include="Help\epro online help\ePRO_User_Manual_1.0_files\Patient.htm" />
+    <Content Include="Help\epro online help\ePRO_User_Manual_1.0_files\Viewing_FAQs.htm" />
+    <Content Include="Help\epro online help\ePRO_User_Manual_1.0_files\Viewing_Messages.htm" />
+    <Content Include="Help\epro online help\ePRO_User_Manual_1.0_files\Visits.htm" />
+    <Content Include="Help\epro online help\FAQ.jpg" />
+    <Content Include="Help\epro online help\First_Topic.htm" />
+    <Content Include="Help\epro online help\Forgot_Password.jpg" />
+    <Content Include="Help\epro online help\Help.jpg" />
+    <Content Include="Help\epro online help\Home.jpg" />
+    <Content Include="Help\epro online help\How_to_Use_Online_Help.htm" />
+    <Content Include="Help\epro online help\image1.gif" />
+    <Content Include="Help\epro online help\Language.jpg" />
+    <Content Include="Help\epro online help\Log_In-1.jpg" />
+    <Content Include="Help\epro online help\Log_Out.jpg" />
+    <Content Include="Help\epro online help\Manage_External_Links.jpg" />
+    <Content Include="Help\epro online help\Messages.jpg" />
+    <Content Include="Help\epro online help\Next.jpg" />
+    <Content Include="Help\epro online help\Patient.jpg" />
+    <Content Include="Help\epro online help\Patient_FAQ.jpg" />
+    <Content Include="Help\epro online help\Patient_Registration.jpg" />
+    <Content Include="Help\epro online help\Previous.jpg" />
+    <Content Include="Help\epro online help\Provider_FAQ.jpg" />
+    <Content Include="Help\epro online help\Register-1.jpg" />
+    <Content Include="Help\epro online help\Register.jpg" />
+    <Content Include="Help\epro online help\Reports.jpg" />
+    <Content Include="Help\epro online help\Reset.jpg" />
+    <Content Include="Help\epro online help\resource\resource.xml" />
+    <Content Include="Help\epro online help\Save.jpg" />
+    <Content Include="Help\epro online help\Send.jpg" />
+    <Content Include="Help\epro online help\Submit.jpg" />
+    <Content Include="Help\epro online help\Update.jpg" />
+    <Content Include="Help\epro online help\Visits.jpg" />
+    <Content Include="Help\epro online help\whbrs.xml" />
+    <Content Include="Help\epro online help\whcshdata.htm" />
+    <Content Include="Help\epro online help\whcsh_home.htm" />
+    <Content Include="Help\epro online help\whdata\whgdata.js" />
+    <Content Include="Help\epro online help\whdata\whglo.htm" />
+    <Content Include="Help\epro online help\whdata\whglo.js" />
+    <Content Include="Help\epro online help\whdata\whidata.js" />
+    <Content Include="Help\epro online help\whdata\whidx.htm" />
+    <Content Include="Help\epro online help\whdata\whidx.js" />
+    <Content Include="Help\epro online help\whdata\whtdata.js" />
+    <Content Include="Help\epro online help\whdata\whtdata0.htm" />
+    <Content Include="Help\epro online help\whdata\whtoc.htm" />
+    <Content Include="Help\epro online help\whdata\whtoc.js" />
+    <Content Include="Help\epro online help\whestart.ico" />
+    <Content Include="Help\epro online help\whfbody.htm" />
+    <Content Include="Help\epro online help\whfdhtml.htm" />
+    <Content Include="Help\epro online help\whfform.htm" />
+    <Content Include="Help\epro online help\whfhost.js" />
+    <Content Include="Help\epro online help\whform.js" />
+    <Content Include="Help\epro online help\whframes.js" />
+    <Content Include="Help\epro online help\whgbody.htm" />
+    <Content Include="Help\epro online help\whgdata\whexpbar.gif" />
+    <Content Include="Help\epro online help\whgdata\whlstf0.htm" />
+    <Content Include="Help\epro online help\whgdata\whlstf1.htm" />
+    <Content Include="Help\epro online help\whgdata\whlstf2.htm" />
+    <Content Include="Help\epro online help\whgdata\whlstf3.htm" />
+    <Content Include="Help\epro online help\whgdata\whlstf4.htm" />
+    <Content Include="Help\epro online help\whgdata\whlstf5.htm" />
+    <Content Include="Help\epro online help\whgdata\whlstf6.htm" />
+    <Content Include="Help\epro online help\whgdata\whlstfl0.htm" />
+    <Content Include="Help\epro online help\whgdata\whlstfl1.htm" />
+    <Content Include="Help\epro online help\whgdata\whlstfl10.htm" />
+    <Content Include="Help\epro online help\whgdata\whlstfl11.htm" />
+    <Content Include="Help\epro online help\whgdata\whlstfl12.htm" />
+    <Content Include="Help\epro online help\whgdata\whlstfl13.htm" />
+    <Content Include="Help\epro online help\whgdata\whlstfl14.htm" />
+    <Content Include="Help\epro online help\whgdata\whlstfl15.htm" />
+    <Content Include="Help\epro online help\whgdata\whlstfl16.htm" />
+    <Content Include="Help\epro online help\whgdata\whlstfl17.htm" />
+    <Content Include="Help\epro online help\whgdata\whlstfl18.htm" />
+    <Content Include="Help\epro online help\whgdata\whlstfl19.htm" />
+    <Content Include="Help\epro online help\whgdata\whlstfl2.htm" />
+    <Content Include="Help\epro online help\whgdata\whlstfl20.htm" />
+    <Content Include="Help\epro online help\whgdata\whlstfl21.htm" />
+    <Content Include="Help\epro online help\whgdata\whlstfl3.htm" />
+    <Content Include="Help\epro online help\whgdata\whlstfl4.htm" />
+    <Content Include="Help\epro online help\whgdata\whlstfl5.htm" />
+    <Content Include="Help\epro online help\whgdata\whlstfl6.htm" />
+    <Content Include="Help\epro online help\whgdata\whlstfl7.htm" />
+    <Content Include="Help\epro online help\whgdata\whlstfl8.htm" />
+    <Content Include="Help\epro online help\whgdata\whlstfl9.htm" />
+    <Content Include="Help\epro online help\whgdata\whlstg0.htm" />
+    <Content Include="Help\epro online help\whgdata\whlsti0.htm" />
+    <Content Include="Help\epro online help\whgdata\whlstt0.htm" />
+    <Content Include="Help\epro online help\whgdata\whnvf30.htm" />
+    <Content Include="Help\epro online help\whgdata\whnvf31.htm" />
+    <Content Include="Help\epro online help\whgdata\whnvf32.htm" />
+    <Content Include="Help\epro online help\whgdata\whnvf33.htm" />
+    <Content Include="Help\epro online help\whgdata\whnvl31.htm" />
+    <Content Include="Help\epro online help\whgdata\whnvl32.htm" />
+    <Content Include="Help\epro online help\whgdata\whnvl33.htm" />
+    <Content Include="Help\epro online help\whgdata\whnvp30.htm" />
+    <Content Include="Help\epro online help\whgdata\whnvp31.htm" />
+    <Content Include="Help\epro online help\whgdata\whnvp32.htm" />
+    <Content Include="Help\epro online help\whgdata\whnvp33.htm" />
+    <Content Include="Help\epro online help\whgdata\whnvt30.htm" />
+    <Content Include="Help\epro online help\whgdata\whnvt31.htm" />
+    <Content Include="Help\epro online help\whgdata\whnvt32.htm" />
+    <Content Include="Help\epro online help\whgdata\whnvt33.htm" />
+    <Content Include="Help\epro online help\whgdef.htm" />
+    <Content Include="Help\epro online help\whgdhtml.htm" />
+    <Content Include="Help\epro online help\whghost.js" />
+    <Content Include="Help\epro online help\whhost.js" />
+    <Content Include="Help\epro online help\whibody.htm" />
+    <Content Include="Help\epro online help\whidhtml.htm" />
+    <Content Include="Help\epro online help\whiform.htm" />
+    <Content Include="Help\epro online help\whihost.js" />
+    <Content Include="Help\epro online help\whlang.js" />
+    <Content Include="Help\epro online help\whmozemu.js" />
+    <Content Include="Help\epro online help\whmsg.js" />
+    <Content Include="Help\epro online help\whnjs.htm" />
+    <Content Include="Help\epro online help\whphost.js" />
+    <Content Include="Help\epro online help\whproj.htm" />
+    <Content Include="Help\epro online help\whproj.js" />
+    <Content Include="Help\epro online help\whproj.xml" />
+    <Content Include="Help\epro online help\whproxy.js" />
+    <Content Include="Help\epro online help\whres.xml" />
+    <Content Include="Help\epro online help\whrstart.ico" />
+    <Content Include="Help\epro online help\whskin_banner.htm" />
+    <Content Include="Help\epro online help\whskin_blank.htm" />
+    <Content Include="Help\epro online help\whskin_frmset01.htm" />
+    <Content Include="Help\epro online help\whskin_frmset010.htm" />
+    <Content Include="Help\epro online help\whskin_homepage.htm" />
+    <Content Include="Help\epro online help\whskin_info.htm" />
+    <Content Include="Help\epro online help\whskin_mbars.htm" />
+    <Content Include="Help\epro online help\whskin_pdhtml.htm" />
+    <Content Include="Help\epro online help\whskin_pickup.htm" />
+    <Content Include="Help\epro online help\whskin_plist.htm" />
+    <Content Include="Help\epro online help\whskin_tbars.htm" />
+    <Content Include="Help\epro online help\whskin_tw.htm" />
+    <Content Include="Help\epro online help\whstart.ico" />
+    <Content Include="Help\epro online help\whstart.js" />
+    <Content Include="Help\epro online help\whstub.js" />
+    <Content Include="Help\epro online help\whst_topics.xml" />
+    <Content Include="Help\epro online help\whtbar.js" />
+    <Content Include="Help\epro online help\whtdhtml.htm" />
+    <Content Include="Help\epro online help\whthost.js" />
+    <Content Include="Help\epro online help\whtopic.js" />
+    <Content Include="Help\epro online help\wht_abge.jpg" />
+    <Content Include="Help\epro online help\wht_abgi.jpg" />
+    <Content Include="Help\epro online help\wht_abgw.jpg" />
+    <Content Include="Help\epro online help\wht_abte.jpg" />
+    <Content Include="Help\epro online help\wht_abti.jpg" />
+    <Content Include="Help\epro online help\wht_abtw.jpg" />
+    <Content Include="Help\epro online help\wht_fts_h.gif" />
+    <Content Include="Help\epro online help\wht_fts_n.gif" />
+    <Content Include="Help\epro online help\wht_glo_h.gif" />
+    <Content Include="Help\epro online help\wht_glo_n.gif" />
+    <Content Include="Help\epro online help\wht_go.gif" />
+    <Content Include="Help\epro online help\wht_hide.gif" />
+    <Content Include="Help\epro online help\wht_idx_h.gif" />
+    <Content Include="Help\epro online help\wht_idx_n.gif" />
+    <Content Include="Help\epro online help\wht_logo1.gif" />
+    <Content Include="Help\epro online help\wht_logo2.gif" />
+    <Content Include="Help\epro online help\wht_next.gif" />
+    <Content Include="Help\epro online help\wht_next_g.gif" />
+    <Content Include="Help\epro online help\wht_prev.gif" />
+    <Content Include="Help\epro online help\wht_prev_g.gif" />
+    <Content Include="Help\epro online help\wht_spac.gif" />
+    <Content Include="Help\epro online help\wht_sync.gif" />
+    <Content Include="Help\epro online help\wht_tab0.gif" />
+    <Content Include="Help\epro online help\wht_tab1.gif" />
+    <Content Include="Help\epro online help\wht_tab2.gif" />
+    <Content Include="Help\epro online help\wht_tab3.gif" />
+    <Content Include="Help\epro online help\wht_tab4.gif" />
+    <Content Include="Help\epro online help\wht_tab5.gif" />
+    <Content Include="Help\epro online help\wht_tab6.gif" />
+    <Content Include="Help\epro online help\wht_tab7.gif" />
+    <Content Include="Help\epro online help\wht_tab8.gif" />
+    <Content Include="Help\epro online help\wht_toc1.gif" />
+    <Content Include="Help\epro online help\wht_toc2.gif" />
+    <Content Include="Help\epro online help\wht_toc3.gif" />
+    <Content Include="Help\epro online help\wht_toc4.gif" />
+    <Content Include="Help\epro online help\wht_toc_h.gif" />
+    <Content Include="Help\epro online help\wht_toc_n.gif" />
+    <Content Include="Help\epro online help\wht_ws.gif" />
+    <Content Include="Help\epro online help\wht_ws_g.gif" />
+    <Content Include="Help\epro online help\whutils.js" />
+    <Content Include="Help\epro online help\whver.js" />
+    <Content Include="Help\epro online help\whxdata\packageindex.xml" />
+    <Content Include="Help\epro online help\whxdata\package_0.xml" />
+    <Content Include="Help\epro online help\whxdata\package_1.xml" />
+    <Content Include="Help\epro online help\whxdata\package_2.xml" />
+    <Content Include="Help\epro online help\whxdata\package_3.xml" />
+    <Content Include="Help\epro online help\whxdata\package_4.xml" />
+    <Content Include="Help\epro online help\whxdata\package_5.xml" />
+    <Content Include="Help\epro online help\whxdata\package_6.xml" />
+    <Content Include="Help\epro online help\whxdata\synonym.xml" />
+    <Content Include="Help\epro online help\whxdata\topictableindex.xml" />
+    <Content Include="Help\epro online help\whxdata\topictable_0.xml" />
+    <Content Include="Help\epro online help\whxdata\whfts.xml" />
+    <Content Include="Help\epro online help\whxdata\whglo.xml" />
+    <Content Include="Help\epro online help\whxdata\whidx.xml" />
+    <Content Include="Help\epro online help\whxdata\whtdata0.xml" />
+    <Content Include="Help\epro online help\whxdata\whtoc.xml" />
+    <Content Include="Help\HelpEnglish.aspx" />
+    <Content Include="Home.aspx" />
+    <Content Include="Images\acceliant-logo-mobile.png" />
+    <Content Include="Images\acceliant-logo.png" />
+    <Content Include="Images\active.jpg" />
+    <Content Include="Images\alert.png" />
+    <Content Include="Images\arr.gif" />
+    <Content Include="Images\arr4.gif" />
+    <Content Include="Images\arr5.gif" />
+    <Content Include="Images\arr7.gif" />
+    <Content Include="Images\arr8.gif" />
+    <Content Include="Images\back.jpg" />
+    <Content Include="Images\back3.jpg" />
+    <Content Include="Images\BACK9.gif" />
+    <Content Include="Images\backr.gif" />
+    <Content Include="Images\backs.gif" />
+    <Content Include="Images\ball.gif" />
+    <Content Include="Images\banner-mobile.jpg" />
+    <Content Include="Images\banner.gif" />
+    <Content Include="Images\box-title-bot-lft-img.gif" />
+    <Content Include="Images\box-title-bot-rgt-img.gif" />
+    <Content Include="Images\box-title-lft-img.gif" />
+    <Content Include="Images\box-title-rgt-img.gif" />
+    <Content Include="Images\calendar.gif" />
+    <Content Include="Images\close.png" />
+    <Content Include="Images\cont_heading1_bg.jpg" />
+    <Content Include="Images\delete.jpg" />
+    <Content Include="Images\dot.gif" />
+    <Content Include="Images\dwbhelp.gif" />
+    <Content Include="Images\dwbnomisdata.gif" />
+    <Content Include="Images\dwbnoqry.gif" />
+    <Content Include="Images\dwbraiseqry.gif" />
+    <Content Include="Images\ePRO-Banner.swf" />
+    <Content Include="Images\ePRO-Banner_en-US.swf" />
+    <Content Include="Images\ePRO-Banner_fr-FR.swf" />
+    <Content Include="Images\epro-logo.gif" />
+    <Content Include="Images\epro-logo1.gif" />
+    <Content Include="Images\epro_logo.gif" />
+    <Content Include="Images\grad-blue-links.PNG" />
+    <Content Include="Images\grad-blue.PNG" />
+    <Content Include="Images\grad-orange-links.PNG" />
+    <Content Include="Images\HumanBody.GIF" />
+    <Content Include="Images\left-bot-blue.PNG" />
+    <Content Include="Images\left-top-blue.PNG" />
+    <Content Include="Images\navl-article.gif" />
+    <Content Include="Images\navr-article.gif" />
+    <Content Include="Images\Next.JPG" />
+    <Content Include="Images\Previous.JPG" />
+    <Content Include="Images\rad-orange-links.PNG" />
+    <Content Include="Images\read.gif" />
+    <Content Include="Images\right-bot-blue.PNG" />
+    <Content Include="Images\right-top-blue.PNG" />
+    <Content Include="Images\rounded-box-bottom-left.PNG" />
+    <Content Include="Images\rounded-box-bottom-right.PNG" />
+    <Content Include="Images\rounded-box-top-left.PNG" />
+    <Content Include="Images\rounded-box-top-right.PNG" />
+    <Content Include="Images\Search.jpg" />
+    <Content Include="Images\slider_img1.JPG" />
+    <Content Include="Images\slider_img2.JPG" />
+    <Content Include="Images\slider_img3.JPG" />
+    <Content Include="Images\slider_img4.JPG" />
+    <Content Include="Images\slider_sc1.JPG" />
+    <Content Include="Images\slider_sc2.JPG" />
+    <Content Include="Images\trianz-logo-mobile.png" />
+    <Content Include="Images\trianz-logo.png" />
+    <Content Include="Images\unread.gif" />
+    <Content Include="Images\user_photo.jpg" />
+    <Content Include="Messages.aspx" />
+    <Content Include="Mobile\Account\ChangePassword.aspx" />
+    <Content Include="Mobile\Account\ChangePasswordSuccess.aspx" />
+    <Content Include="Mobile\CapabilitiesTest.aspx" />
+    <Content Include="Mobile\ContactUs.aspx" />
+    <Content Include="Mobile\DataForm\DataFormEditor.aspx" />
+    <Content Include="Mobile\DataForm\DataFormManager.aspx" />
+    <Content Include="Mobile\Default.aspx" />
+    <Content Include="Mobile\Error.aspx" />
+    <Content Include="Mobile\ForgotPassword.aspx" />
+    <Content Include="Mobile\Help.aspx" />
+    <Content Include="Mobile\HelpPage.master" />
+    <Content Include="Mobile\Home.aspx" />
+    <Content Include="Mobile\Login.aspx" />
+    <Content Include="Mobile\sample.txt" />
+    <Content Include="Mobile\UserControls\codebase\dhtmlxcommon.js" />
+    <Content Include="Mobile\UserControls\codebase\dhtmlxslider.css" />
+    <Content Include="Mobile\UserControls\codebase\dhtmlxslider.js" />
+    <Content Include="Mobile\UserControls\codebase\ext\dhtmlxslider_start.js" />
+    <Content Include="Mobile\UserControls\codebase\imgs\skins\arrowgreen\bg.gif" />
+    <Content Include="Mobile\UserControls\codebase\imgs\skins\arrowgreen\leftside_bg.gif" />
+    <Content Include="Mobile\UserControls\codebase\imgs\skins\arrowgreen\rightside_bg.gif" />
+    <Content Include="Mobile\UserControls\codebase\imgs\skins\arrowgreen\selector.gif" />
+    <Content Include="Mobile\UserControls\codebase\imgs\skins\arrowgreen\vertical\bg.gif" />
+    <Content Include="Mobile\UserControls\codebase\imgs\skins\arrowgreen\vertical\leftside_bg.gif" />
+    <Content Include="Mobile\UserControls\codebase\imgs\skins\arrowgreen\vertical\rightside_bg.gif" />
+    <Content Include="Mobile\UserControls\codebase\imgs\skins\arrowgreen\vertical\selector.gif" />
+    <Content Include="Mobile\UserControls\codebase\imgs\skins\arrow\bg.gif" />
+    <Content Include="Mobile\UserControls\codebase\imgs\skins\arrow\leftside_bg.gif" />
+    <Content Include="Mobile\UserControls\codebase\imgs\skins\arrow\rightside_bg.gif" />
+    <Content Include="Mobile\UserControls\codebase\imgs\skins\arrow\selector.gif" />
+    <Content Include="Mobile\UserControls\codebase\imgs\skins\arrow\vertical\bg.gif" />
+    <Content Include="Mobile\UserControls\codebase\imgs\skins\arrow\vertical\leftside_bg.gif" />
+    <Content Include="Mobile\UserControls\codebase\imgs\skins\arrow\vertical\rightside_bg.gif" />
+    <Content Include="Mobile\UserControls\codebase\imgs\skins\arrow\vertical\selector.gif" />
+    <Content Include="Mobile\UserControls\codebase\imgs\skins\ball\leftside_bg.gif" />
+    <Content Include="Mobile\UserControls\codebase\imgs\skins\ball\leftzone_bg.gif" />
+    <Content Include="Mobile\UserControls\codebase\imgs\skins\ball\rightside_bg.gif" />
+    <Content Include="Mobile\UserControls\codebase\imgs\skins\ball\rightzone_bg.gif" />
+    <Content Include="Mobile\UserControls\codebase\imgs\skins\ball\selector.gif" />
+    <Content Include="Mobile\UserControls\codebase\imgs\skins\ball\vertical\leftside_bg.gif" />
+    <Content Include="Mobile\UserControls\codebase\imgs\skins\ball\vertical\leftzone_bg.gif" />
+    <Content Include="Mobile\UserControls\codebase\imgs\skins\ball\vertical\rightside_bg.gif" />
+    <Content Include="Mobile\UserControls\codebase\imgs\skins\ball\vertical\rightzone_bg.gif" />
+    <Content Include="Mobile\UserControls\codebase\imgs\skins\ball\vertical\selector.gif" />
+    <Content Include="Mobile\UserControls\codebase\imgs\skins\bar\bg.gif" />
+    <Content Include="Mobile\UserControls\codebase\imgs\skins\bar\leftside_bg.gif" />
+    <Content Include="Mobile\UserControls\codebase\imgs\skins\bar\rightside_bg.gif" />
+    <Content Include="Mobile\UserControls\codebase\imgs\skins\bar\selector.gif" />
+    <Content Include="Mobile\UserControls\codebase\imgs\skins\bar\vertical\bg.gif" />
+    <Content Include="Mobile\UserControls\codebase\imgs\skins\bar\vertical\leftside_bg.gif" />
+    <Content Include="Mobile\UserControls\codebase\imgs\skins\bar\vertical\rightside_bg.gif" />
+    <Content Include="Mobile\UserControls\codebase\imgs\skins\bar\vertical\selector.gif" />
+    <Content Include="Mobile\UserControls\codebase\imgs\skins\default\leftside_bg.gif" />
+    <Content Include="Mobile\UserControls\codebase\imgs\skins\default\leftside_bg.png" />
+    <Content Include="Mobile\UserControls\codebase\imgs\skins\default\leftzone_bg.gif" />
+    <Content Include="Mobile\UserControls\codebase\imgs\skins\default\leftzone_bg.png" />
+    <Content Include="Mobile\UserControls\codebase\imgs\skins\default\leftzone_bg_fill.gif" />
+    <Content Include="Mobile\UserControls\codebase\imgs\skins\default\rightside_bg.gif" />
+    <Content Include="Mobile\UserControls\codebase\imgs\skins\default\rightside_bg.png" />
+    <Content Include="Mobile\UserControls\codebase\imgs\skins\default\rightzone_bg.gif" />
+    <Content Include="Mobile\UserControls\codebase\imgs\skins\default\rightzone_bg.png" />
+    <Content Include="Mobile\UserControls\codebase\imgs\skins\default\selector.gif" />
+    <Content Include="Mobile\UserControls\codebase\imgs\skins\default\selector.png" />
+    <Content Include="Mobile\UserControls\codebase\imgs\skins\default\vertical\leftside_bg.gif" />
+    <Content Include="Mobile\UserControls\codebase\imgs\skins\default\vertical\leftside_bg.png" />
+    <Content Include="Mobile\UserControls\codebase\imgs\skins\default\vertical\leftzone_bg.gif" />
+    <Content Include="Mobile\UserControls\codebase\imgs\skins\default\vertical\leftzone_bg.png" />
+    <Content Include="Mobile\UserControls\codebase\imgs\skins\default\vertical\rightside_bg.gif" />
+    <Content Include="Mobile\UserControls\codebase\imgs\skins\default\vertical\rightside_bg.png" />
+    <Content Include="Mobile\UserControls\codebase\imgs\skins\default\vertical\rightzone_bg.gif" />
+    <Content Include="Mobile\UserControls\codebase\imgs\skins\default\vertical\rightzone_bg.png" />
+    <Content Include="Mobile\UserControls\codebase\imgs\skins\default\vertical\selector.gif" />
+    <Content Include="Mobile\UserControls\codebase\imgs\skins\default\vertical\selector.png" />
+    <Content Include="Mobile\UserControls\codebase\imgs\skins\dhx_skyblue\bg.gif" />
+    <Content Include="Mobile\UserControls\codebase\imgs\skins\dhx_skyblue\selector.gif" />
+    <Content Include="Mobile\UserControls\codebase\imgs\skins\dhx_skyblue\vertical\bg.gif" />
+    <Content Include="Mobile\UserControls\codebase\imgs\skins\dhx_skyblue\vertical\selector.gif" />
+    <Content Include="Mobile\UserControls\codebase\imgs\skins\simplegray\leftside_bg.gif" />
+    <Content Include="Mobile\UserControls\codebase\imgs\skins\simplegray\leftzone_bg.gif" />
+    <Content Include="Mobile\UserControls\codebase\imgs\skins\simplegray\rightside_bg.gif" />
+    <Content Include="Mobile\UserControls\codebase\imgs\skins\simplegray\rightzone_bg.gif" />
+    <Content Include="Mobile\UserControls\codebase\imgs\skins\simplegray\selector.gif" />
+    <Content Include="Mobile\UserControls\codebase\imgs\skins\simplegray\vertical\leftside_bg.gif" />
+    <Content Include="Mobile\UserControls\codebase\imgs\skins\simplegray\vertical\leftzone_bg.gif" />
+    <Content Include="Mobile\UserControls\codebase\imgs\skins\simplegray\vertical\rightside_bg.gif" />
+    <Content Include="Mobile\UserControls\codebase\imgs\skins\simplegray\vertical\rightzone_bg.gif" />
+    <Content Include="Mobile\UserControls\codebase\imgs\skins\simplegray\vertical\selector.gif" />
+    <Content Include="Mobile\UserControls\codebase\imgs\skins\simplesilver\leftside_bg.gif" />
+    <Content Include="Mobile\UserControls\codebase\imgs\skins\simplesilver\leftzone_bg.gif" />
+    <Content Include="Mobile\UserControls\codebase\imgs\skins\simplesilver\rightside_bg.gif" />
+    <Content Include="Mobile\UserControls\codebase\imgs\skins\simplesilver\rightzone_bg.gif" />
+    <Content Include="Mobile\UserControls\codebase\imgs\skins\simplesilver\selector.gif" />
+    <Content Include="Mobile\UserControls\codebase\imgs\skins\simplesilver\vertical\leftside_bg.gif" />
+    <Content Include="Mobile\UserControls\codebase\imgs\skins\simplesilver\vertical\leftzone_bg.gif" />
+    <Content Include="Mobile\UserControls\codebase\imgs\skins\simplesilver\vertical\rightside_bg.gif" />
+    <Content Include="Mobile\UserControls\codebase\imgs\skins\simplesilver\vertical\rightzone_bg.gif" />
+    <Content Include="Mobile\UserControls\codebase\imgs\skins\simplesilver\vertical\selector.gif" />
+    <Content Include="Mobile\UserControls\codebase\imgs\skins\vertical\sldr_buki.gif" />
+    <Content Include="Mobile\UserControls\codebase\imgs\skins\zipper\bg.gif" />
+    <Content Include="Mobile\UserControls\codebase\imgs\skins\zipper\leftzone_bg.gif" />
+    <Content Include="Mobile\UserControls\codebase\imgs\skins\zipper\rightzone_bg.gif" />
+    <Content Include="Mobile\UserControls\codebase\imgs\skins\zipper\selector.gif" />
+    <Content Include="Mobile\UserControls\codebase\imgs\skins\zipper\vertical\bg.gif" />
+    <Content Include="Mobile\UserControls\codebase\imgs\skins\zipper\vertical\leftzone_bg.gif" />
+    <Content Include="Mobile\UserControls\codebase\imgs\skins\zipper\vertical\rightzone_bg.gif" />
+    <Content Include="Mobile\UserControls\codebase\imgs\skins\zipper\vertical\selector.gif" />
+    <Content Include="Mobile\UserControls\Images\1.gif" />
+    <Content Include="Mobile\UserControls\Images\2.gif" />
+    <Content Include="Mobile\UserControls\Images\3.gif" />
+    <Content Include="Mobile\UserControls\Images\4.gif" />
+    <Content Include="Mobile\UserControls\Images\arr.gif" />
+    <Content Include="Mobile\UserControls\Images\arr4.gif" />
+    <Content Include="Mobile\UserControls\Images\arr5.gif" />
+    <Content Include="Mobile\UserControls\Images\arr7.gif" />
+    <Content Include="Mobile\UserControls\Images\arr8.gif" />
+    <Content Include="Mobile\UserControls\Images\back.jpg" />
+    <Content Include="Mobile\UserControls\Images\back3.jpg" />
+    <Content Include="Mobile\UserControls\Images\BACK9.GIF" />
+    <Content Include="Mobile\UserControls\Images\backr.gif" />
+    <Content Include="Mobile\UserControls\Images\backs.gif" />
+    <Content Include="Mobile\UserControls\Images\ball.gif" />
+    <Content Include="Mobile\UserControls\Images\blank.PNG" />
+    <Content Include="Mobile\UserControls\Images\blueh_bg.gif" />
+    <Content Include="Mobile\UserControls\Images\blueh_sl.gif" />
+    <Content Include="Mobile\UserControls\Images\bot-left-pink.PNG" />
+    <Content Include="Mobile\UserControls\Images\bot-right-pink.PNG" />
+    <Content Include="Mobile\UserControls\Images\box-title-bot-lft-img.gif" />
+    <Content Include="Mobile\UserControls\Images\box-title-bot-rgt-img.gif" />
+    <Content Include="Mobile\UserControls\Images\box-title-lft-img.gif" />
+    <Content Include="Mobile\UserControls\Images\box-title-rgt-img.gif" />
+    <Content Include="Mobile\UserControls\Images\dot.gif" />
+    <Content Include="Mobile\UserControls\Images\dwbhelp.gif" />
+    <Content Include="Mobile\UserControls\Images\dwbnomisdata.gif" />
+    <Content Include="Mobile\UserControls\Images\dwbnoqry.gif" />
+    <Content Include="Mobile\UserControls\Images\dwbraiseqry.gif" />
+    <Content Include="Mobile\UserControls\Images\menu-item-hover.PNG" />
+    <Content Include="Mobile\UserControls\Images\menu-item.PNG" />
+    <Content Include="Mobile\UserControls\Images\navl-article.gif" />
+    <Content Include="Mobile\UserControls\Images\navr-article.gif" />
+    <Content Include="Mobile\UserControls\Images\numeric-rating-0.PNG" />
+    <Content Include="Mobile\UserControls\Images\numeric-rating-1.PNG" />
+    <Content Include="Mobile\UserControls\Images\numeric-rating-10.PNG" />
+    <Content Include="Mobile\UserControls\Images\numeric-rating-2.PNG" />
+    <Content Include="Mobile\UserControls\Images\numeric-rating-3.PNG" />
+    <Content Include="Mobile\UserControls\Images\numeric-rating-4.PNG" />
+    <Content Include="Mobile\UserControls\Images\numeric-rating-5.PNG" />
+    <Content Include="Mobile\UserControls\Images\numeric-rating-6.PNG" />
+    <Content Include="Mobile\UserControls\Images\numeric-rating-7.PNG" />
+    <Content Include="Mobile\UserControls\Images\numeric-rating-8.PNG" />
+    <Content Include="Mobile\UserControls\Images\numeric-rating-9.PNG" />
+    <Content Include="Mobile\UserControls\Images\numeric-rating1-0.PNG" />
+    <Content Include="Mobile\UserControls\Images\numeric-rating1-1.PNG" />
+    <Content Include="Mobile\UserControls\Images\numeric-rating1-10.PNG" />
+    <Content Include="Mobile\UserControls\Images\numeric-rating1-2.PNG" />
+    <Content Include="Mobile\UserControls\Images\numeric-rating1-3.PNG" />
+    <Content Include="Mobile\UserControls\Images\numeric-rating1-4.PNG" />
+    <Content Include="Mobile\UserControls\Images\numeric-rating1-5.PNG" />
+    <Content Include="Mobile\UserControls\Images\numeric-rating1-6.PNG" />
+    <Content Include="Mobile\UserControls\Images\numeric-rating1-7.PNG" />
+    <Content Include="Mobile\UserControls\Images\numeric-rating1-8.PNG" />
+    <Content Include="Mobile\UserControls\Images\numeric-rating1-9.PNG" />
+    <Content Include="Mobile\UserControls\Images\pain-0-32x32.PNG" />
+    <Content Include="Mobile\UserControls\Images\pain-1-32x32.PNG" />
+    <Content Include="Mobile\UserControls\Images\pain-2-32x32.PNG" />
+    <Content Include="Mobile\UserControls\Images\pain-3-32x32.PNG" />
+    <Content Include="Mobile\UserControls\Images\sldr2h_bg.gif" />
+    <Content Include="Mobile\UserControls\Images\sldr2h_sl.gif" />
+    <Content Include="Mobile\UserControls\Images\slider_img1.JPG" />
+    <Content Include="Mobile\UserControls\Images\slider_img2.JPG" />
+    <Content Include="Mobile\UserControls\Images\slider_img3.JPG" />
+    <Content Include="Mobile\UserControls\Images\slider_img4.JPG" />
+    <Content Include="Mobile\UserControls\Images\slider_sc1.JPG" />
+    <Content Include="Mobile\UserControls\Images\slider_sc2.JPG" />
+    <Content Include="Mobile\UserControls\Images\top-left-pink.PNG" />
+    <Content Include="Mobile\UserControls\Images\top-left.PNG" />
+    <Content Include="Mobile\UserControls\Images\top-right-pink.PNG" />
+    <Content Include="Mobile\UserControls\Images\top-right.PNG" />
+    <Content Include="Mobile\UserControls\Images\Ugadi2.jpg" />
+    <Content Include="Mobile\UserControls\Styles\annimg.css" />
+    <Content Include="Mobile\UserControls\Styles\annimg.js" />
+    <Content Include="Mobile\UserControls\Styles\Site.css" />
+    <Content Include="Mobile\UserControls\Styles\slider.js" />
+    <Content Include="PatientFAQ.aspx" />
+    <Content Include="PatientHome.aspx" />
+    <Content Include="ProviderFAQ.aspx" />
+    <Content Include="Registration\calendar.js" />
+    <Content Include="Registration\PatientRegistration.aspx" />
+    <Content Include="Registration\PatientRegistrationView.aspx" />
+    <Content Include="Registration\RegistrationConfirmation.aspx" />
+    <Content Include="Reports\Reports.aspx" />
+    <Content Include="Reports\ReportView.aspx" />
+    <Content Include="Scripts\calendar.js" />
+    <Content Include="Scripts\Common.js" />
+    <Content Include="Scripts\CRF.js" />
+    <Content Include="Scripts\jquery.min.js" />
+    <Content Include="Scripts\jquery.miniColors.js" />
+    <Content Include="Scripts\PartialDatecalendar.js" />
+    <Content Include="Scripts\RBAC.js" />
+    <Content Include="Scripts\validation.js" />
+    <Content Include="Styles\calendar.css" />
+    <Content Include="Styles\CRFCalendar.css" />
+    <Content Include="Styles\default.css" />
+    <Content Include="Styles\Mobile.css" />
+    <Content Include="Styles\Site.css" />
+    <Content Include="TermsAndCondition.aspx" />
+    <Content Include="UserControls\codebase\dhtmlxcommon.js" />
+    <Content Include="UserControls\codebase\dhtmlxslider.css" />
+    <Content Include="UserControls\codebase\dhtmlxslider.js" />
+    <Content Include="UserControls\codebase\ext\dhtmlxslider_start.js" />
+    <Content Include="UserControls\codebase\imgs\skins\arrowgreen\bg.gif" />
+    <Content Include="UserControls\codebase\imgs\skins\arrowgreen\leftside_bg.gif" />
+    <Content Include="UserControls\codebase\imgs\skins\arrowgreen\rightside_bg.gif" />
+    <Content Include="UserControls\codebase\imgs\skins\arrowgreen\selector.gif" />
+    <Content Include="UserControls\codebase\imgs\skins\arrowgreen\vertical\bg.gif" />
+    <Content Include="UserControls\codebase\imgs\skins\arrowgreen\vertical\leftside_bg.gif" />
+    <Content Include="UserControls\codebase\imgs\skins\arrowgreen\vertical\rightside_bg.gif" />
+    <Content Include="UserControls\codebase\imgs\skins\arrowgreen\vertical\selector.gif" />
+    <Content Include="UserControls\codebase\imgs\skins\arrow\bg.gif" />
+    <Content Include="UserControls\codebase\imgs\skins\arrow\leftside_bg.gif" />
+    <Content Include="UserControls\codebase\imgs\skins\arrow\rightside_bg.gif" />
+    <Content Include="UserControls\codebase\imgs\skins\arrow\selector.gif" />
+    <Content Include="UserControls\codebase\imgs\skins\arrow\vertical\bg.gif" />
+    <Content Include="UserControls\codebase\imgs\skins\arrow\vertical\leftside_bg.gif" />
+    <Content Include="UserControls\codebase\imgs\skins\arrow\vertical\rightside_bg.gif" />
+    <Content Include="UserControls\codebase\imgs\skins\arrow\vertical\selector.gif" />
+    <Content Include="UserControls\codebase\imgs\skins\ball\leftside_bg.gif" />
+    <Content Include="UserControls\codebase\imgs\skins\ball\leftzone_bg.gif" />
+    <Content Include="UserControls\codebase\imgs\skins\ball\rightside_bg.gif" />
+    <Content Include="UserControls\codebase\imgs\skins\ball\rightzone_bg.gif" />
+    <Content Include="UserControls\codebase\imgs\skins\ball\selector.gif" />
+    <Content Include="UserControls\codebase\imgs\skins\ball\vertical\leftside_bg.gif" />
+    <Content Include="UserControls\codebase\imgs\skins\ball\vertical\leftzone_bg.gif" />
+    <Content Include="UserControls\codebase\imgs\skins\ball\vertical\rightside_bg.gif" />
+    <Content Include="UserControls\codebase\imgs\skins\ball\vertical\rightzone_bg.gif" />
+    <Content Include="UserControls\codebase\imgs\skins\ball\vertical\selector.gif" />
+    <Content Include="UserControls\codebase\imgs\skins\bar\bg.gif" />
+    <Content Include="UserControls\codebase\imgs\skins\bar\leftside_bg.gif" />
+    <Content Include="UserControls\codebase\imgs\skins\bar\rightside_bg.gif" />
+    <Content Include="UserControls\codebase\imgs\skins\bar\selector.gif" />
+    <Content Include="UserControls\codebase\imgs\skins\bar\vertical\bg.gif" />
+    <Content Include="UserControls\codebase\imgs\skins\bar\vertical\leftside_bg.gif" />
+    <Content Include="UserControls\codebase\imgs\skins\bar\vertical\rightside_bg.gif" />
+    <Content Include="UserControls\codebase\imgs\skins\bar\vertical\selector.gif" />
+    <Content Include="UserControls\codebase\imgs\skins\default\leftside_bg.gif" />
+    <Content Include="UserControls\codebase\imgs\skins\default\leftside_bg.png" />
+    <Content Include="UserControls\codebase\imgs\skins\default\leftzone_bg.gif" />
+    <Content Include="UserControls\codebase\imgs\skins\default\leftzone_bg.png" />
+    <Content Include="UserControls\codebase\imgs\skins\default\leftzone_bg_fill.gif" />
+    <Content Include="UserControls\codebase\imgs\skins\default\rightside_bg.gif" />
+    <Content Include="UserControls\codebase\imgs\skins\default\rightside_bg.png" />
+    <Content Include="UserControls\codebase\imgs\skins\default\rightzone_bg.gif" />
+    <Content Include="UserControls\codebase\imgs\skins\default\rightzone_bg.png" />
+    <Content Include="UserControls\codebase\imgs\skins\default\selector.gif" />
+    <Content Include="UserControls\codebase\imgs\skins\default\selector.png" />
+    <Content Include="UserControls\codebase\imgs\skins\default\vertical\leftside_bg.gif" />
+    <Content Include="UserControls\codebase\imgs\skins\default\vertical\leftside_bg.png" />
+    <Content Include="UserControls\codebase\imgs\skins\default\vertical\leftzone_bg.gif" />
+    <Content Include="UserControls\codebase\imgs\skins\default\vertical\leftzone_bg.png" />
+    <Content Include="UserControls\codebase\imgs\skins\default\vertical\rightside_bg.gif" />
+    <Content Include="UserControls\codebase\imgs\skins\default\vertical\rightside_bg.png" />
+    <Content Include="UserControls\codebase\imgs\skins\default\vertical\rightzone_bg.gif" />
+    <Content Include="UserControls\codebase\imgs\skins\default\vertical\rightzone_bg.png" />
+    <Content Include="UserControls\codebase\imgs\skins\default\vertical\selector.gif" />
+    <Content Include="UserControls\codebase\imgs\skins\default\vertical\selector.png" />
+    <Content Include="UserControls\codebase\imgs\skins\dhx_skyblue\bg.gif" />
+    <Content Include="UserControls\codebase\imgs\skins\dhx_skyblue\selector.gif" />
+    <Content Include="UserControls\codebase\imgs\skins\dhx_skyblue\vertical\bg.gif" />
+    <Content Include="UserControls\codebase\imgs\skins\dhx_skyblue\vertical\selector.gif" />
+    <Content Include="UserControls\codebase\imgs\skins\simplegray\leftside_bg.gif" />
+    <Content Include="UserControls\codebase\imgs\skins\simplegray\leftzone_bg.gif" />
+    <Content Include="UserControls\codebase\imgs\skins\simplegray\rightside_bg.gif" />
+    <Content Include="UserControls\codebase\imgs\skins\simplegray\rightzone_bg.gif" />
+    <Content Include="UserControls\codebase\imgs\skins\simplegray\selector.gif" />
+    <Content Include="UserControls\codebase\imgs\skins\simplegray\vertical\leftside_bg.gif" />
+    <Content Include="UserControls\codebase\imgs\skins\simplegray\vertical\leftzone_bg.gif" />
+    <Content Include="UserControls\codebase\imgs\skins\simplegray\vertical\rightside_bg.gif" />
+    <Content Include="UserControls\codebase\imgs\skins\simplegray\vertical\rightzone_bg.gif" />
+    <Content Include="UserControls\codebase\imgs\skins\simplegray\vertical\selector.gif" />
+    <Content Include="UserControls\codebase\imgs\skins\simplesilver\leftside_bg.gif" />
+    <Content Include="UserControls\codebase\imgs\skins\simplesilver\leftzone_bg.gif" />
+    <Content Include="UserControls\codebase\imgs\skins\simplesilver\rightside_bg.gif" />
+    <Content Include="UserControls\codebase\imgs\skins\simplesilver\rightzone_bg.gif" />
+    <Content Include="UserControls\codebase\imgs\skins\simplesilver\selector.gif" />
+    <Content Include="UserControls\codebase\imgs\skins\simplesilver\vertical\leftside_bg.gif" />
+    <Content Include="UserControls\codebase\imgs\skins\simplesilver\vertical\leftzone_bg.gif" />
+    <Content Include="UserControls\codebase\imgs\skins\simplesilver\vertical\rightside_bg.gif" />
+    <Content Include="UserControls\codebase\imgs\skins\simplesilver\vertical\rightzone_bg.gif" />
+    <Content Include="UserControls\codebase\imgs\skins\simplesilver\vertical\selector.gif" />
+    <Content Include="UserControls\codebase\imgs\skins\vertical\sldr_buki.gif" />
+    <Content Include="UserControls\codebase\imgs\skins\zipper\bg.gif" />
+    <Content Include="UserControls\codebase\imgs\skins\zipper\leftzone_bg.gif" />
+    <Content Include="UserControls\codebase\imgs\skins\zipper\rightzone_bg.gif" />
+    <Content Include="UserControls\codebase\imgs\skins\zipper\selector.gif" />
+    <Content Include="UserControls\codebase\imgs\skins\zipper\vertical\bg.gif" />
+    <Content Include="UserControls\codebase\imgs\skins\zipper\vertical\leftzone_bg.gif" />
+    <Content Include="UserControls\codebase\imgs\skins\zipper\vertical\rightzone_bg.gif" />
+    <Content Include="UserControls\codebase\imgs\skins\zipper\vertical\selector.gif" />
+    <Content Include="UserControls\EproFormMetaDataControl.ascx" />
+    <Content Include="UserControls\Images\1.gif" />
+    <Content Include="UserControls\Images\2.gif" />
+    <Content Include="UserControls\Images\3.gif" />
+    <Content Include="UserControls\Images\4.gif" />
+    <Content Include="UserControls\Images\arr.gif" />
+    <Content Include="UserControls\Images\arr4.gif" />
+    <Content Include="UserControls\Images\arr5.gif" />
+    <Content Include="UserControls\Images\arr7.gif" />
+    <Content Include="UserControls\Images\arr8.gif" />
+    <Content Include="UserControls\Images\back.jpg" />
+    <Content Include="UserControls\Images\back3.jpg" />
+    <Content Include="UserControls\Images\BACK9.GIF" />
+    <Content Include="UserControls\Images\backr.gif" />
+    <Content Include="UserControls\Images\backs.gif" />
+    <Content Include="UserControls\Images\ball.gif" />
+    <Content Include="UserControls\Images\blank.PNG" />
+    <Content Include="UserControls\Images\bot-left-pink.PNG" />
+    <Content Include="UserControls\Images\bot-right-pink.PNG" />
+    <Content Include="UserControls\Images\box-title-bot-lft-img.gif" />
+    <Content Include="UserControls\Images\box-title-bot-rgt-img.gif" />
+    <Content Include="UserControls\Images\box-title-lft-img.gif" />
+    <Content Include="UserControls\Images\box-title-rgt-img.gif" />
+    <Content Include="UserControls\Images\dot.gif" />
+    <Content Include="UserControls\Images\dwbhelp.gif" />
+    <Content Include="UserControls\Images\dwbnomisdata.gif" />
+    <Content Include="UserControls\Images\dwbnoqry.gif" />
+    <Content Include="UserControls\Images\dwbraiseqry.gif" />
+    <Content Include="UserControls\Images\menu-item-hover.PNG" />
+    <Content Include="UserControls\Images\menu-item.PNG" />
+    <Content Include="UserControls\Images\navl-article.gif" />
+    <Content Include="UserControls\Images\navr-article.gif" />
+    <Content Include="UserControls\Images\numeric-rating-0.PNG" />
+    <Content Include="UserControls\Images\numeric-rating-1.PNG" />
+    <Content Include="UserControls\Images\numeric-rating-10.PNG" />
+    <Content Include="UserControls\Images\numeric-rating-2.PNG" />
+    <Content Include="UserControls\Images\numeric-rating-3.PNG" />
+    <Content Include="UserControls\Images\numeric-rating-4.PNG" />
+    <Content Include="UserControls\Images\numeric-rating-5.PNG" />
+    <Content Include="UserControls\Images\numeric-rating-6.PNG" />
+    <Content Include="UserControls\Images\numeric-rating-7.PNG" />
+    <Content Include="UserControls\Images\numeric-rating-8.PNG" />
+    <Content Include="UserControls\Images\numeric-rating-9.PNG" />
+    <Content Include="UserControls\Images\numeric-rating1-0.PNG" />
+    <Content Include="UserControls\Images\numeric-rating1-1.PNG" />
+    <Content Include="UserControls\Images\numeric-rating1-10.PNG" />
+    <Content Include="UserControls\Images\numeric-rating1-2.PNG" />
+    <Content Include="UserControls\Images\numeric-rating1-3.PNG" />
+    <Content Include="UserControls\Images\numeric-rating1-4.PNG" />
+    <Content Include="UserControls\Images\numeric-rating1-5.PNG" />
+    <Content Include="UserControls\Images\numeric-rating1-6.PNG" />
+    <Content Include="UserControls\Images\numeric-rating1-7.PNG" />
+    <Content Include="UserControls\Images\numeric-rating1-8.PNG" />
+    <Content Include="UserControls\Images\numeric-rating1-9.PNG" />
+    <Content Include="UserControls\Images\pain-0-32x32.PNG" />
+    <Content Include="UserControls\Images\pain-1-32x32.PNG" />
+    <Content Include="UserControls\Images\pain-2-32x32.PNG" />
+    <Content Include="UserControls\Images\pain-3-32x32.PNG" />
+    <Content Include="UserControls\Images\slider_img1.JPG" />
+    <Content Include="UserControls\Images\slider_img2.JPG" />
+    <Content Include="UserControls\Images\slider_img3.JPG" />
+    <Content Include="UserControls\Images\slider_img4.JPG" />
+    <Content Include="UserControls\Images\slider_sc1.JPG" />
+    <Content Include="UserControls\Images\slider_sc2.JPG" />
+    <Content Include="UserControls\Images\top-left-pink.PNG" />
+    <Content Include="UserControls\Images\top-left.PNG" />
+    <Content Include="UserControls\Images\top-right-pink.PNG" />
+    <Content Include="UserControls\Images\top-right.PNG" />
+    <Content Include="UserControls\Images\Ugadi2.jpg" />
+    <Content Include="UserControls\NumericRating.ascx" />
+    <Content Include="UserControls\NumericScale.ascx" />
+    <Content Include="UserControls\NumericSlider.ascx" />
+    <Content Include="UserControls\SmileyControl.ascx" />
+    <Content Include="UserControls\Styles\annimg.css" />
+    <Content Include="UserControls\Styles\annimg.js" />
+    <Content Include="UserControls\Styles\Site.css" />
+  </ItemGroup>
+  <ItemGroup>
+    <Compile Include="Account\ChangePassword.aspx.cs">
+      <DependentUpon>ChangePassword.aspx</DependentUpon>
+      <SubType>ASPXCodeBehind</SubType>
+    </Compile>
+    <Compile Include="Account\ChangePassword.aspx.designer.cs">
+      <DependentUpon>ChangePassword.aspx</DependentUpon>
+    </Compile>
+    <Compile Include="Account\ChangePasswordSuccess.aspx.cs">
+      <DependentUpon>ChangePasswordSuccess.aspx</DependentUpon>
+      <SubType>ASPXCodeBehind</SubType>
+    </Compile>
+    <Compile Include="Account\ChangePasswordSuccess.aspx.designer.cs">
+      <DependentUpon>ChangePasswordSuccess.aspx</DependentUpon>
+    </Compile>
+    <Compile Include="Account\ForgotPassword.aspx.cs">
+      <DependentUpon>ForgotPassword.aspx</DependentUpon>
+      <SubType>ASPXCodeBehind</SubType>
+    </Compile>
+    <Compile Include="Account\ForgotPassword.aspx.designer.cs">
+      <DependentUpon>ForgotPassword.aspx</DependentUpon>
+    </Compile>
+    <Compile Include="Account\Login.aspx.cs">
+      <DependentUpon>Login.aspx</DependentUpon>
+      <SubType>ASPXCodeBehind</SubType>
+    </Compile>
+    <Compile Include="Account\Login.aspx.designer.cs">
+      <DependentUpon>Login.aspx</DependentUpon>
+    </Compile>
+    <Compile Include="AddressBook.aspx.cs">
+      <DependentUpon>AddressBook.aspx</DependentUpon>
+      <SubType>ASPXCodeBehind</SubType>
+    </Compile>
+    <Compile Include="AddressBook.aspx.designer.cs">
+      <DependentUpon>AddressBook.aspx</DependentUpon>
+    </Compile>
+    <Compile Include="Admin\ExternalLinks.aspx.cs">
+      <DependentUpon>ExternalLinks.aspx</DependentUpon>
+      <SubType>ASPXCodeBehind</SubType>
+    </Compile>
+    <Compile Include="Admin\ExternalLinks.aspx.designer.cs">
+      <DependentUpon>ExternalLinks.aspx</DependentUpon>
+    </Compile>
+    <Compile Include="ComposeMessage.aspx.cs">
+      <DependentUpon>ComposeMessage.aspx</DependentUpon>
+      <SubType>ASPXCodeBehind</SubType>
+    </Compile>
+    <Compile Include="ComposeMessage.aspx.designer.cs">
+      <DependentUpon>ComposeMessage.aspx</DependentUpon>
+    </Compile>
+    <Compile Include="ContactUs.aspx.cs">
+      <DependentUpon>ContactUs.aspx</DependentUpon>
+      <SubType>ASPXCodeBehind</SubType>
+    </Compile>
+    <Compile Include="ContactUs.aspx.designer.cs">
+      <DependentUpon>ContactUs.aspx</DependentUpon>
+    </Compile>
+    <Compile Include="CRF\SectionCRF.aspx.cs">
+      <DependentUpon>SectionCRF.aspx</DependentUpon>
+      <SubType>ASPXCodeBehind</SubType>
+    </Compile>
+    <Compile Include="CRF\SectionCRF.aspx.designer.cs">
+      <DependentUpon>SectionCRF.aspx</DependentUpon>
+    </Compile>
+    <Compile Include="DataForm\DataFormEditor.aspx.cs">
+      <DependentUpon>DataFormEditor.aspx</DependentUpon>
+      <SubType>ASPXCodeBehind</SubType>
+    </Compile>
+    <Compile Include="DataForm\DataFormEditor.aspx.designer.cs">
+      <DependentUpon>DataFormEditor.aspx</DependentUpon>
+    </Compile>
+    <Compile Include="DataForm\DataFormManager.aspx.cs">
+      <DependentUpon>DataFormManager.aspx</DependentUpon>
+      <SubType>ASPXCodeBehind</SubType>
+    </Compile>
+    <Compile Include="DataForm\DataFormManager.aspx.designer.cs">
+      <DependentUpon>DataFormManager.aspx</DependentUpon>
+    </Compile>
+    <Compile Include="Default.aspx.cs">
+      <DependentUpon>Default.aspx</DependentUpon>
+      <SubType>ASPXCodeBehind</SubType>
+    </Compile>
+    <Compile Include="Default.aspx.designer.cs">
+      <DependentUpon>Default.aspx</DependentUpon>
+    </Compile>
+    <Compile Include="EPROBasePage.cs">
+      <SubType>ASPXCodeBehind</SubType>
+    </Compile>
+    <Compile Include="EproConfigItems.cs">
+      <SubType>ASPXCodeBehind</SubType>
+    </Compile>
+    <Compile Include="EproResourceManager.cs" />
+    <Compile Include="EproSite.master.cs">
+      <DependentUpon>EproSite.master</DependentUpon>
+      <SubType>ASPXCodeBehind</SubType>
+    </Compile>
+    <Compile Include="EproSite.master.designer.cs">
+      <DependentUpon>EproSite.master</DependentUpon>
+    </Compile>
+    <Compile Include="EproSiteFooter.ascx.cs">
+      <DependentUpon>EproSiteFooter.ascx</DependentUpon>
+      <SubType>ASPXCodeBehind</SubType>
+    </Compile>
+    <Compile Include="EproSiteFooter.ascx.designer.cs">
+      <DependentUpon>EproSiteFooter.ascx</DependentUpon>
+    </Compile>
+    <Compile Include="Error.aspx.cs">
+      <DependentUpon>Error.aspx</DependentUpon>
+      <SubType>ASPXCodeBehind</SubType>
+    </Compile>
+    <Compile Include="Error.aspx.designer.cs">
+      <DependentUpon>Error.aspx</DependentUpon>
+    </Compile>
+    <Compile Include="Help\Help.master.cs">
+      <DependentUpon>Help.master</DependentUpon>
+      <SubType>ASPXCodeBehind</SubType>
+    </Compile>
+    <Compile Include="Help\Help.master.designer.cs">
+      <DependentUpon>Help.master</DependentUpon>
+    </Compile>
+    <Compile Include="Help\HelpEnglish.aspx.cs">
+      <DependentUpon>HelpEnglish.aspx</DependentUpon>
+      <SubType>ASPXCodeBehind</SubType>
+    </Compile>
+    <Compile Include="Help\HelpEnglish.aspx.designer.cs">
+      <DependentUpon>HelpEnglish.aspx</DependentUpon>
+    </Compile>
+    <Compile Include="Home.aspx.cs">
+      <DependentUpon>Home.aspx</DependentUpon>
+      <SubType>ASPXCodeBehind</SubType>
+    </Compile>
+    <Compile Include="Home.aspx.designer.cs">
+      <DependentUpon>Home.aspx</DependentUpon>
+    </Compile>
+    <Compile Include="ListOfVisitsInfo.cs" />
+    <Compile Include="ManageXMLDocument.cs" />
+    <Compile Include="Messages.aspx.cs">
+      <DependentUpon>Messages.aspx</DependentUpon>
+      <SubType>ASPXCodeBehind</SubType>
+    </Compile>
+    <Compile Include="Messages.aspx.designer.cs">
+      <DependentUpon>Messages.aspx</DependentUpon>
+    </Compile>
+    <Compile Include="Mobile\Account\ChangePassword.aspx.cs">
+      <DependentUpon>ChangePassword.aspx</DependentUpon>
+      <SubType>ASPXCodeBehind</SubType>
+    </Compile>
+    <Compile Include="Mobile\Account\ChangePassword.aspx.designer.cs">
+      <DependentUpon>ChangePassword.aspx</DependentUpon>
+    </Compile>
+    <Compile Include="Mobile\Account\ChangePasswordSuccess.aspx.cs">
+      <DependentUpon>ChangePasswordSuccess.aspx</DependentUpon>
+      <SubType>ASPXCodeBehind</SubType>
+    </Compile>
+    <Compile Include="Mobile\Account\ChangePasswordSuccess.aspx.designer.cs">
+      <DependentUpon>ChangePasswordSuccess.aspx</DependentUpon>
+    </Compile>
+    <Compile Include="Mobile\CapabilitiesTest.aspx.cs">
+      <DependentUpon>CapabilitiesTest.aspx</DependentUpon>
+      <SubType>ASPXCodeBehind</SubType>
+    </Compile>
+    <Compile Include="Mobile\CapabilitiesTest.aspx.designer.cs">
+      <DependentUpon>CapabilitiesTest.aspx</DependentUpon>
+    </Compile>
+    <Compile Include="Mobile\ContactUs.aspx.cs">
+      <DependentUpon>ContactUs.aspx</DependentUpon>
+      <SubType>ASPXCodeBehind</SubType>
+    </Compile>
+    <Compile Include="Mobile\ContactUs.aspx.designer.cs">
+      <DependentUpon>ContactUs.aspx</DependentUpon>
+    </Compile>
+    <Compile Include="Mobile\DataForm\DataFormEditor.aspx.cs">
+      <DependentUpon>DataFormEditor.aspx</DependentUpon>
+      <SubType>ASPXCodeBehind</SubType>
+    </Compile>
+    <Compile Include="Mobile\DataForm\DataFormEditor.aspx.designer.cs">
+      <DependentUpon>DataFormEditor.aspx</DependentUpon>
+    </Compile>
+    <Compile Include="Mobile\DataForm\DataFormManager.aspx.cs">
+      <DependentUpon>DataFormManager.aspx</DependentUpon>
+      <SubType>ASPXCodeBehind</SubType>
+    </Compile>
+    <Compile Include="Mobile\DataForm\DataFormManager.aspx.designer.cs">
+      <DependentUpon>DataFormManager.aspx</DependentUpon>
+    </Compile>
+    <Compile Include="Mobile\Default.aspx.cs">
+      <DependentUpon>Default.aspx</DependentUpon>
+      <SubType>ASPXCodeBehind</SubType>
+    </Compile>
+    <Compile Include="Mobile\Default.aspx.designer.cs">
+      <DependentUpon>Default.aspx</DependentUpon>
+    </Compile>
+    <Compile Include="Mobile\Error.aspx.cs">
+      <DependentUpon>Error.aspx</DependentUpon>
+      <SubType>ASPXCodeBehind</SubType>
+    </Compile>
+    <Compile Include="Mobile\Error.aspx.designer.cs">
+      <DependentUpon>Error.aspx</DependentUpon>
+    </Compile>
+    <Compile Include="Mobile\ForgotPassword.aspx.cs">
+      <DependentUpon>ForgotPassword.aspx</DependentUpon>
+      <SubType>ASPXCodeBehind</SubType>
+    </Compile>
+    <Compile Include="Mobile\ForgotPassword.aspx.designer.cs">
+      <DependentUpon>ForgotPassword.aspx</DependentUpon>
+    </Compile>
+    <Compile Include="Mobile\Help.aspx.cs">
+      <DependentUpon>Help.aspx</DependentUpon>
+      <SubType>ASPXCodeBehind</SubType>
+    </Compile>
+    <Compile Include="Mobile\Help.aspx.designer.cs">
+      <DependentUpon>Help.aspx</DependentUpon>
+    </Compile>
+    <Compile Include="Mobile\HelpPage.master.cs">
+      <DependentUpon>HelpPage.master</DependentUpon>
+      <SubType>ASPXCodeBehind</SubType>
+    </Compile>
+    <Compile Include="Mobile\HelpPage.master.designer.cs">
+      <DependentUpon>HelpPage.master</DependentUpon>
+    </Compile>
+    <Compile Include="Mobile\Home.aspx.cs">
+      <DependentUpon>Home.aspx</DependentUpon>
+      <SubType>ASPXCodeBehind</SubType>
+    </Compile>
+    <Compile Include="Mobile\Home.aspx.designer.cs">
+      <DependentUpon>Home.aspx</DependentUpon>
+    </Compile>
+    <Compile Include="Mobile\Login.aspx.cs">
+      <DependentUpon>Login.aspx</DependentUpon>
+      <SubType>ASPXCodeBehind</SubType>
+    </Compile>
+    <Compile Include="Mobile\Login.aspx.designer.cs">
+      <DependentUpon>Login.aspx</DependentUpon>
+    </Compile>
+    <Compile Include="Mobile\MobilePage.master.cs">
+      <DependentUpon>MobilePage.master</DependentUpon>
+      <SubType>ASPXCodeBehind</SubType>
+    </Compile>
+    <Compile Include="Mobile\MobilePage.master.designer.cs">
+      <DependentUpon>MobilePage.master</DependentUpon>
+    </Compile>
+    <Compile Include="PatientFAQ.aspx.cs">
+      <DependentUpon>PatientFAQ.aspx</DependentUpon>
+      <SubType>ASPXCodeBehind</SubType>
+    </Compile>
+    <Compile Include="PatientFAQ.aspx.designer.cs">
+      <DependentUpon>PatientFAQ.aspx</DependentUpon>
+    </Compile>
+    <Compile Include="PatientHome.aspx.cs">
+      <DependentUpon>PatientHome.aspx</DependentUpon>
+      <SubType>ASPXCodeBehind</SubType>
+    </Compile>
+    <Compile Include="PatientHome.aspx.designer.cs">
+      <DependentUpon>PatientHome.aspx</DependentUpon>
+    </Compile>
+    <Compile Include="ProviderFAQ.aspx.cs">
+      <DependentUpon>ProviderFAQ.aspx</DependentUpon>
+      <SubType>ASPXCodeBehind</SubType>
+    </Compile>
+    <Compile Include="ProviderFAQ.aspx.designer.cs">
+      <DependentUpon>ProviderFAQ.aspx</DependentUpon>
+    </Compile>
+    <Compile Include="Registration\PatientRegistration.aspx.cs">
+      <DependentUpon>PatientRegistration.aspx</DependentUpon>
+      <SubType>ASPXCodeBehind</SubType>
+    </Compile>
+    <Compile Include="Registration\PatientRegistration.aspx.designer.cs">
+      <DependentUpon>PatientRegistration.aspx</DependentUpon>
+    </Compile>
+    <Compile Include="Registration\PatientRegistrationView.aspx.cs">
+      <DependentUpon>PatientRegistrationView.aspx</DependentUpon>
+      <SubType>ASPXCodeBehind</SubType>
+    </Compile>
+    <Compile Include="Registration\PatientRegistrationView.aspx.designer.cs">
+      <DependentUpon>PatientRegistrationView.aspx</DependentUpon>
+    </Compile>
+    <Compile Include="Registration\RegistrationConfirmation.aspx.cs">
+      <DependentUpon>RegistrationConfirmation.aspx</DependentUpon>
+      <SubType>ASPXCodeBehind</SubType>
+    </Compile>
+    <Compile Include="Registration\RegistrationConfirmation.aspx.designer.cs">
+      <DependentUpon>RegistrationConfirmation.aspx</DependentUpon>
+    </Compile>
+    <Compile Include="Reports\Reports.aspx.cs">
+      <DependentUpon>Reports.aspx</DependentUpon>
+      <SubType>ASPXCodeBehind</SubType>
+    </Compile>
+    <Compile Include="Reports\Reports.aspx.designer.cs">
+      <DependentUpon>Reports.aspx</DependentUpon>
+    </Compile>
+    <Compile Include="Reports\ReportView.aspx.cs">
+      <DependentUpon>ReportView.aspx</DependentUpon>
+      <SubType>ASPXCodeBehind</SubType>
+    </Compile>
+    <Compile Include="Reports\ReportView.aspx.designer.cs">
+      <DependentUpon>ReportView.aspx</DependentUpon>
+    </Compile>
+    <Compile Include="TermsAndCondition.aspx.cs">
+      <DependentUpon>TermsAndCondition.aspx</DependentUpon>
+      <SubType>ASPXCodeBehind</SubType>
+    </Compile>
+    <Compile Include="TermsAndCondition.aspx.designer.cs">
+      <DependentUpon>TermsAndCondition.aspx</DependentUpon>
+    </Compile>
+    <Compile Include="Properties\AssemblyInfo.cs" />
+    <Compile Include="UserControls\EproFormMetaDataControl.ascx.cs">
+      <DependentUpon>EproFormMetaDataControl.ascx</DependentUpon>
+      <SubType>ASPXCodeBehind</SubType>
+    </Compile>
+    <Compile Include="UserControls\EproFormMetaDataControl.ascx.designer.cs">
+      <DependentUpon>EproFormMetaDataControl.ascx</DependentUpon>
+    </Compile>
+    <Compile Include="UserControls\NumericRating.ascx.cs">
+      <DependentUpon>NumericRating.ascx</DependentUpon>
+      <SubType>ASPXCodeBehind</SubType>
+    </Compile>
+    <Compile Include="UserControls\NumericRating.ascx.designer.cs">
+      <DependentUpon>NumericRating.ascx</DependentUpon>
+    </Compile>
+    <Compile Include="UserControls\NumericScale.ascx.cs">
+      <DependentUpon>NumericScale.ascx</DependentUpon>
+      <SubType>ASPXCodeBehind</SubType>
+    </Compile>
+    <Compile Include="UserControls\NumericScale.ascx.designer.cs">
+      <DependentUpon>NumericScale.ascx</DependentUpon>
+    </Compile>
+    <Compile Include="UserControls\NumericSlider.ascx.cs">
+      <DependentUpon>NumericSlider.ascx</DependentUpon>
+      <SubType>ASPXCodeBehind</SubType>
+    </Compile>
+    <Compile Include="UserControls\NumericSlider.ascx.designer.cs">
+      <DependentUpon>NumericSlider.ascx</DependentUpon>
+    </Compile>
+    <Compile Include="UserControls\SmileyControl.ascx.cs">
+      <DependentUpon>SmileyControl.ascx</DependentUpon>
+      <SubType>ASPXCodeBehind</SubType>
+    </Compile>
+    <Compile Include="UserControls\SmileyControl.ascx.designer.cs">
+      <DependentUpon>SmileyControl.ascx</DependentUpon>
+    </Compile>
+    <Compile Include="UserControls\VisualAnalogScale.ascx.cs">
+      <DependentUpon>VisualAnalogScale.ascx</DependentUpon>
+      <SubType>ASPXCodeBehind</SubType>
+    </Compile>
+    <Compile Include="UserControls\VisualAnalogScale.ascx.designer.cs">
+      <DependentUpon>VisualAnalogScale.ascx</DependentUpon>
+    </Compile>
+    <Compile Include="VisitInfo.cs" />
+  </ItemGroup>
+  <ItemGroup>
+    <Folder Include="App_Data\" />
+  </ItemGroup>
+  <ItemGroup>
+    <Content Include="App_Browsers\Devices\mobile.browser" />
+  </ItemGroup>
+  <ItemGroup>
+    <Content Include="Help\Help.master" />
+    <Content Include="App_Themes\Default\Default.skin" />
+    <None Include="Help\epro online help\ePRO Online Help System.log" />
+    <None Include="Help\epro online help\RoboHHRE.lng" />
+    <Content Include="Mobile\MobilePage.master" />
+    <None Include="Mobile\UserControls\Images\Thumbs.db" />
+    <Content Include="Mobile\Web.config" />
+    <Content Include="TrialConfigFiles\Default.Config" />
+    <None Include="UserControls\Images\Thumbs.db" />
+    <Content Include="UserControls\VisualAnalogScale.ascx" />
+    <Content Include="UserControls\WUCCustomPaging.ascx" />
+    <Content Include="Web.config">
+      <SubType>Designer</SubType>
+    </Content>
+  </ItemGroup>
+  <ItemGroup>
+    <ProjectReference Include="..\..\CommonLib\Utilities\AcceliantCoreLibrary\AcceliantCoreLibrary.csproj">
+      <Project>{DECBF797-353E-44C5-9395-D6721B817C78}</Project>
+      <Name>AcceliantCoreLibrary</Name>
+    </ProjectReference>
+    <ProjectReference Include="..\..\CommonLib\Utilities\AcceliantDataHandler\DataHandler.csproj">
+      <Project>{E5AD1678-CF38-446A-A978-17254BD099DE}</Project>
+      <Name>DataHandler</Name>
+    </ProjectReference>
+    <ProjectReference Include="..\..\CommonLib\Utilities\AcceliantEventHandler\EventHandler\EventHandler.csproj">
+      <Project>{3749AAC1-51AC-4E5A-8437-7EF697D8D42A}</Project>
+      <Name>EventHandler</Name>
+    </ProjectReference>
+    <ProjectReference Include="..\..\CommonLib\Utilities\AcceliantExceptionHandler\ExceptionHandler.csproj">
+      <Project>{4FBA7F8F-72FF-44EE-8948-AF6E0E347827}</Project>
+      <Name>ExceptionHandler</Name>
+    </ProjectReference>
+    <ProjectReference Include="..\..\CommonLib\Utilities\AcceliantGlobalization\GlobalizationHandler.csproj">
+      <Project>{092EA507-2702-4E2B-8450-B1FEE205DEEA}</Project>
+      <Name>GlobalizationHandler</Name>
+    </ProjectReference>
+    <ProjectReference Include="..\..\CommonLib\Utilities\AcceliantLogging\AcceliantLogHandler\AcceliantLogHandler.csproj">
+      <Project>{F707094E-1F75-4B4C-84CA-290DCED8453B}</Project>
+      <Name>AcceliantLogHandler</Name>
+    </ProjectReference>
+    <ProjectReference Include="..\..\CommonLib\Utilities\AcceliantNotifications\AcceliantNotifications.csproj">
+      <Project>{b4154f5e-77f6-4cb3-bf3a-92c88154d4a1}</Project>
+      <Name>AcceliantNotifications %28CommonLibraries\AcceliantNotifications\AcceliantNotifications%29</Name>
+    </ProjectReference>
+    <ProjectReference Include="..\..\CommonLib\Utilities\EProCommonLib\EProCommonLib.csproj">
+      <Project>{A9151986-5407-41AC-9F9E-6CBAC3EBE20A}</Project>
+      <Name>EProCommonLib %28CommonLibraries\EProCommonLib\EProCommonLib%29</Name>
+    </ProjectReference>
+    <ProjectReference Include="..\..\CommonLib\Utilities\EPROLibraries\AcceliantDomainEproEntities\AcceliantDomainEproEntities.csproj">
+      <Project>{52FF94EC-24E8-43EE-A946-D67462A6952D}</Project>
+      <Name>AcceliantDomainEproEntities %28CommonLibraries\EPROLibraries\AcceliantDomainEproEntities\AcceliantDomainEproEntities%29</Name>
+    </ProjectReference>
+    <ProjectReference Include="..\..\CommonLib\Utilities\EPROLibraries\AcceliantDomainEpro\AcceliantDomainEpro.csproj">
+      <Project>{BA39D1EC-DE2A-453C-BE36-7C1414A21E6D}</Project>
+      <Name>AcceliantDomainEpro %28CommonLibraries\EPROLibraries\AcceliantDomainEpro\AcceliantDomainEpro%29</Name>
+    </ProjectReference>
+    <ProjectReference Include="..\..\CommonLib\Utilities\EPROLibraries\AcceliantEproContracts\AcceliantEproContracts.csproj">
+      <Project>{2C71E10A-6D82-4384-8E7A-A91779FE2311}</Project>
+      <Name>AcceliantEproContracts %28CommonLibraries\EPROLibraries\AcceliantEproContracts\AcceliantEproContracts%29</Name>
+    </ProjectReference>
+    <ProjectReference Include="..\..\CommonLib\Utilities\EPROLibraries\AcceliantInfrastructureCrossCuttingCore\AcceliantInfrastructureCrossCuttingCore.csproj">
+      <Project>{E3A98E7A-58C3-408F-B18B-68F2E212C297}</Project>
+      <Name>AcceliantInfrastructureCrossCuttingCore %28CommonLibraries\EPROLibraries\AcceliantInfrastructureCrossCuttingCore\AcceliantInfrastructureCrossCuttingCore%29</Name>
+    </ProjectReference>
+    <ProjectReference Include="..\..\CommonLib\Utilities\EPROLibraries\AccliantInfrastructureDataEpro\AcceliantInfrastructureDataEpro.csproj">
+      <Project>{99E2A093-3888-4DAC-A907-7A3DC8421B93}</Project>
+      <Name>AcceliantInfrastructureDataEpro %28CommonLibraries\EPROLibraries\AcceliantInfrastructureDataEpro\AcceliantInfrastructureDataEpro%29</Name>
+    </ProjectReference>
+    <ProjectReference Include="..\..\CommonLib\Utilities\EPROLibraries\EproGateways\EproGateways.csproj">
+      <Project>{970F9D55-D7E8-4A3A-BE4B-29E7EEE9321C}</Project>
+      <Name>EproGateways %28CommonLibraries\EPROLibraries\EproGateways\EproGateways%29</Name>
+    </ProjectReference>
+    <ProjectReference Include="..\..\CommonLib\Utilities\EPROLibraries\EproPresenters\EproPresenters.csproj">
+      <Project>{CC75EA31-52DA-46E7-B8D6-442335C8B6D0}</Project>
+      <Name>EproPresenters %28CommonLibraries\EPROLibraries\EproPresenters\EproPresenters%29</Name>
+    </ProjectReference>
+    <ProjectReference Include="..\AcceliantMaster.csproj">
+      <Project>{1A395102-74E7-47C7-A028-3AE43FBABBC9}</Project>
+      <Name>AcceliantMaster</Name>
+    </ProjectReference>
+  </ItemGroup>
+  <PropertyGroup>
+    <VisualStudioVersion Condition="'$(VisualStudioVersion)' == ''">10.0</VisualStudioVersion>
+    <VSToolsPath Condition="'$(VSToolsPath)' == ''">$(MSBuildExtensionsPath32)\Microsoft\VisualStudio\v$(VisualStudioVersion)</VSToolsPath>
+  </PropertyGroup>
+  <Import Project="$(MSBuildBinPath)\Microsoft.CSharp.targets" />
+  <Import Project="$(VSToolsPath)\WebApplications\Microsoft.WebApplication.targets" Condition="'$(VSToolsPath)' != ''" />
+  <Import Project="$(MSBuildExtensionsPath32)\Microsoft\VisualStudio\v10.0\WebApplications\Microsoft.WebApplication.targets" Condition="false" />
+  <ProjectExtensions>
+    <VisualStudio>
+      <FlavorProperties GUID="{349c5851-65df-11da-9384-00065b846f21}">
+        <WebProjectProperties>
+          <UseIIS>False</UseIIS>
+          <AutoAssignPort>True</AutoAssignPort>
+          <DevelopmentServerPort>51683</DevelopmentServerPort>
+          <DevelopmentServerVPath>/EPRO/</DevelopmentServerVPath>
+          <IISUrl>
+          </IISUrl>
+          <NTLMAuthentication>False</NTLMAuthentication>
+          <UseCustomServer>False</UseCustomServer>
+          <CustomServerUrl>
+          </CustomServerUrl>
+          <SaveServerSettingsInUserFile>False</SaveServerSettingsInUserFile>
+        </WebProjectProperties>
+      </FlavorProperties>
+    </VisualStudio>
+  </ProjectExtensions>
+  <!-- To modify your build process, add your task inside one of the targets below and uncomment it. 
+       Other similar extension points exist, see Microsoft.Common.targets.
+  <Target Name="BeforeBuild">
+  </Target>
+  <Target Name="AfterBuild">
+  </Target>
+  -->
+</Project>

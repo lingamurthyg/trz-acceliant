@@ -1,0 +1,41 @@
+﻿<?xml version="1.0" encoding="utf-8" ?>
+<AcceliantResource>
+  <Resource ID="RES_LBL_TRIALCREATION" Value="Trial Creation" Description="Trial" />
+  <Resource ID="RES_LBL_CREATETRIAL" Value="Create Trial" Description="Create Trial" />
+  <Resource ID="RES_LBL_DBAUSERNAME" Value="DBAUserName" Description="DBAUSERNAME" />
+  <Resource ID="RES_LBL_DBAPASSWORD" Value="DBAPassword" Description="DBAPassword" />
+  <Resource ID="RES_LBL_TRIALNAME" Value="Trial Name" Description="Trial Name" />
+  <Resource ID="RES_LBL_PACESERVER" Value="Pace Server" Description="Pace Server" />
+  <Resource ID="RES_LBL_QUEUESERVER" Value="Queue Server" Description="Queue Server" />
+  <Resource ID="RES_LBL_ACCDATAFOLDERPATH" Value="Acceliant Data Folder Path" Description="Acceliant Data Folder Path" />
+  <Resource ID="RES_LBL_ACCFOLDERPATH" Value="Acceliant Installation Path" Description="Acceliant Installation Path" />
+  <Resource ID="RES_LBL_ORACLEPATH" Value="Oracle Installation Path" Description="Oracle Installation Path" />
+  <Resource ID="RES_LBL_SQLPATH" Value="SQL Server Installation Path" Description="SQL Server Installation Path" />
+  <Resource ID="RES_LBL_INSTANCENAME" Value="Instance Name" Description="Instance Name" />
+  <Resource ID="RES_LBL_CREATE" Value="Create" Description="Create" />
+  <Resource ID="RES_LBL_CANCEL" Value="Cancel" Description="Cancel" />
+  <Resource ID="RES_LBL_INDICATESMANDATORY" Value="* indicates mandatory" Description="* indicates mandatory"/>
+  <Resource ID="RES_LBL_TRIALCREATION" Value="Trial Creation" Description="Trial" />
+  <Resource ID="RES_MSG_SUMMARYHEADING" Value="Please Correct the following errors:" Description=""/>
+  <Resource ID="RES_LBL_TRIALSUCCESS" Value="Trial Created successfully" Description=""/>
+  <Resource ID="RES_LBL_INVALIDACCDATAFOLDERPATH" Value="Not a Valid AcceliantData Folder,Please Enter Valid Acceliant Data Folder" Description=""/>
+  <Resource ID="RES_LBL_INVALIDACCFOLDERPATH" Value="Not a Valid Acceliant Folder,Please Enter Valid Acceliant Folder" Description=""/>
+  <Resource ID="RES_LBL_ISTRIALCREATED" Value="is already created. Please enter new TrialName." Description=""/>
+  <Resource ID="RES_LBL_DBAUSERNAMEEMPTY" Value="DBA UserName cannot be empty." Description=""/>
+  <Resource ID="RES_LBL_DBAPWDEMPTY" Value="DBA Password cannot be empty." Description=""/>
+  <Resource ID="RES_LBL_TRIALNAMEEMPTY" Value="TrialName cannot be empty." Description=""/>
+  <Resource ID="RES_LBL_PACEEMPTY" Value="Pace Server cannot be empty." Description=""/>
+  <Resource ID="RES_LBL_QUEUEEMPTY" Value="Queue Server cannot be empty." Description=""/>
+  <Resource ID="RES_LBL_ACCDATAPATHEMPTY" Value="Acceliant Data Folder Path cannot be empty." Description=""/>
+  <Resource ID="RES_LBL_ACCFOLDERPATHEMPTY" Value="Acceliant Folder Path cannot be empty." Description=""/>
+  <Resource ID="RES_LBL_ORACLEPATHEMPTY" Value="Oracle Path cannot be empty." Description=""/>
+  <Resource ID="RES_LBL_SQLPATHEMPTY" Value="SQL Path cannot be empty." Description=""/>
+  <Resource ID="RES_LBL_INSTANCEEMPTY" Value="Instance Name cannot be empty." Description=""/>
+  <Resource ID="RES_LBL_TRIALCREATION" Value="Trial Creation." Description=""/>
+  <Resource ID="RES_LBL_USERNAME" Value="UserName" Description=""/>
+  <Resource ID="RES_LBL_PASSWORD" Value="Password" Description=""/>
+  <Resource ID="RES_LBL_USERNAMEEMPTY" Value="UserName cannot be empty." Description=""/>
+  <Resource ID="RES_LBL_PWDEMPTY" Value="Password cannot be empty." Description=""/>
+  <Resource ID="RES_LBL_INVALID" Value="Invalid UserName/Password." Description=""/>
+</AcceliantResource>
+

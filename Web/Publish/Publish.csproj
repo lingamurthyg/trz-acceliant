@@ -1,0 +1,381 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<Project ToolsVersion="4.0" DefaultTargets="Build" xmlns="http://schemas.microsoft.com/developer/msbuild/2003">
+  <Import Project="$(MSBuildExtensionsPath)\$(MSBuildToolsVersion)\Microsoft.Common.props" Condition="Exists('$(MSBuildExtensionsPath)\$(MSBuildToolsVersion)\Microsoft.Common.props')" />
+  <PropertyGroup>
+    <Configuration Condition=" '$(Configuration)' == '' ">Debug</Configuration>
+    <Platform Condition=" '$(Platform)' == '' ">AnyCPU</Platform>
+    <ProductVersion>
+    </ProductVersion>
+    <SchemaVersion>2.0</SchemaVersion>
+    <ProjectGuid>{CAE71FCA-40DB-47BD-8DE7-34CAF2ECA13B}</ProjectGuid>
+    <ProjectTypeGuids>{349c5851-65df-11da-9384-00065b846f21};{fae04ec0-301f-11d3-bf4b-00c04f79efbc}</ProjectTypeGuids>
+    <OutputType>Library</OutputType>
+    <AppDesignerFolder>Properties</AppDesignerFolder>
+    <RootNamespace>Acceliant.Publish</RootNamespace>
+    <AssemblyName>Publish</AssemblyName>
+    <TargetFrameworkVersion>v4.0</TargetFrameworkVersion>
+    <UseIISExpress>true</UseIISExpress>
+    <IISExpressSSLPort />
+    <IISExpressAnonymousAuthentication />
+    <IISExpressWindowsAuthentication />
+    <IISExpressUseClassicPipelineMode />
+    <TargetFrameworkProfile />
+  </PropertyGroup>
+  <PropertyGroup Condition=" '$(Configuration)|$(Platform)' == 'Debug|AnyCPU' ">
+    <DebugSymbols>true</DebugSymbols>
+    <DebugType>full</DebugType>
+    <Optimize>false</Optimize>
+    <OutputPath>bin\</OutputPath>
+    <DefineConstants>DEBUG;TRACE</DefineConstants>
+    <ErrorReport>prompt</ErrorReport>
+    <WarningLevel>4</WarningLevel>
+  </PropertyGroup>
+  <PropertyGroup Condition=" '$(Configuration)|$(Platform)' == 'Release|AnyCPU' ">
+    <DebugType>pdbonly</DebugType>
+    <Optimize>true</Optimize>
+    <OutputPath>bin\</OutputPath>
+    <DefineConstants>TRACE</DefineConstants>
+    <ErrorReport>prompt</ErrorReport>
+    <WarningLevel>4</WarningLevel>
+  </PropertyGroup>
+  <ItemGroup>
+    <Reference Include="Microsoft.CSharp" />
+    <Reference Include="System.Data.DataSetExtensions" />
+    <Reference Include="System.Web.DynamicData" />
+    <Reference Include="System.Web.Entity" />
+    <Reference Include="System.Web.ApplicationServices" />
+    <Reference Include="System.ComponentModel.DataAnnotations" />
+    <Reference Include="System" />
+    <Reference Include="System.Data" />
+    <Reference Include="System.Web.Extensions" />
+    <Reference Include="System.Drawing" />
+    <Reference Include="System.Web" />
+    <Reference Include="System.Xml" />
+    <Reference Include="System.Configuration" />
+    <Reference Include="System.Web.Services" />
+    <Reference Include="System.EnterpriseServices" />
+    <Reference Include="System.Xml.Linq" />
+    <Reference Include="TrialManagement">
+      <HintPath>..\TrialManagement\bin\TrialManagement.dll</HintPath>
+    </Reference>
+  </ItemGroup>
+  <ItemGroup>
+    <Content Include="App_Themes\Default\Default.css" />
+    <Content Include="Default.aspx" />
+  </ItemGroup>
+  <ItemGroup>
+    <Compile Include="Default.aspx.cs">
+      <DependentUpon>Default.aspx</DependentUpon>
+      <SubType>ASPXCodeBehind</SubType>
+    </Compile>
+    <Compile Include="Default.aspx.designer.cs">
+      <DependentUpon>Default.aspx</DependentUpon>
+    </Compile>
+    <Compile Include="Properties\AssemblyInfo.cs" />
+  </ItemGroup>
+  <ItemGroup>
+    <Folder Include="AccePRO\" />
+    <Folder Include="Calendar\" />
+    <Folder Include="Coding\" />
+    <Folder Include="CRF\Scripts\" />
+    <Folder Include="Document\" />
+    <Folder Include="DSM\" />
+    <Folder Include="EPRO\" />
+    <Folder Include="Export\" />
+    <Folder Include="Forum\" />
+    <Folder Include="GlobalUpdate\" />
+    <Folder Include="Images\" />
+    <Folder Include="LMSWebService\" />
+    <Folder Include="LockUnLock\" />
+    <Folder Include="Mail\" />
+    <Folder Include="MasterFiles\" />
+    <Folder Include="News\" />
+    <Folder Include="NotesAttachments\" />
+    <Folder Include="NotifyGroups\" />
+    <Folder Include="Portal\ChartImages\" />
+    <Folder Include="Queries\" />
+    <Folder Include="Reports\" />
+    <Folder Include="ResourceFiles\" />
+    <Folder Include="Roles\" />
+    <Folder Include="Scripts\" />
+    <Folder Include="Sites\" />
+    <Folder Include="Spider\" />
+    <Folder Include="Subjects\" />
+    <Folder Include="Tasks\" />
+    <Folder Include="TrialConfigFiles\" />
+    <Folder Include="TrialManagement\ChartImages\" />
+    <Folder Include="UserControls\" />
+    <Folder Include="Users\" />
+    <Folder Include="UTBDeploy\" />
+    <Folder Include="UTBImport\" />
+    <Folder Include="WebHelp\" />
+  </ItemGroup>
+  <ItemGroup>
+    <Content Include="App_Themes\Default\Default.skin" />
+  </ItemGroup>
+  <ItemGroup>
+    <ProjectReference Include="..\..\CommonLib\Utilities\AcceliantCoreLibrary\AcceliantCoreLibrary.csproj">
+      <Project>{decbf797-353e-44c5-9395-d6721b817c78}</Project>
+      <Name>AcceliantCoreLibrary</Name>
+    </ProjectReference>
+    <ProjectReference Include="..\..\CommonLib\Utilities\AcceliantDataHandler\DataHandler.csproj">
+      <Project>{e5ad1678-cf38-446a-a978-17254bd099de}</Project>
+      <Name>DataHandler</Name>
+    </ProjectReference>
+    <ProjectReference Include="..\..\CommonLib\Utilities\AcceliantEventHandler\EventHandler\EventHandler.csproj">
+      <Project>{3749aac1-51ac-4e5a-8437-7ef697d8d42a}</Project>
+      <Name>EventHandler</Name>
+    </ProjectReference>
+    <ProjectReference Include="..\..\CommonLib\Utilities\AcceliantExceptionHandler\ExceptionHandler.csproj">
+      <Project>{4fba7f8f-72ff-44ee-8948-af6e0e347827}</Project>
+      <Name>ExceptionHandler</Name>
+    </ProjectReference>
+    <ProjectReference Include="..\..\CommonLib\Utilities\AcceliantGlobalization\GlobalizationHandler.csproj">
+      <Project>{092ea507-2702-4e2b-8450-b1fee205deea}</Project>
+      <Name>GlobalizationHandler</Name>
+    </ProjectReference>
+    <ProjectReference Include="..\..\CommonLib\Utilities\AcceliantLogging\AcceliantLogging\AcceliantLogging.csproj">
+      <Project>{a3426871-e7b8-4af9-acae-2ea08dcb22d9}</Project>
+      <Name>AcceliantLogging %28CommonLibraries\AcceliantLogging\AcceliantLogging%29</Name>
+    </ProjectReference>
+    <ProjectReference Include="..\..\CommonLib\Utilities\AcceliantLogging\AcceliantLogHandler\AcceliantLogHandler.csproj">
+      <Project>{f707094e-1f75-4b4c-84ca-290dced8453b}</Project>
+      <Name>AcceliantLogHandler</Name>
+    </ProjectReference>
+    <ProjectReference Include="..\..\CommonLib\Utilities\AcceliantLogging\AccLoggingService\AccLoggingService.csproj">
+      <Project>{50237df5-a66a-476c-be79-0587ed57a432}</Project>
+      <Name>AccLoggingService</Name>
+    </ProjectReference>
+    <ProjectReference Include="..\AcceliantMaster.csproj">
+      <Project>{1a395102-74e7-47c7-a028-3ae43fbabbc9}</Project>
+      <Name>AcceliantMaster</Name>
+    </ProjectReference>
+    <ProjectReference Include="..\AccePRO\AccePRO.csproj">
+      <Project>{ee8e4c3c-57c4-4939-9e34-46775c06775d}</Project>
+      <Name>AccePRO %28Web\AccePRO\AccePRO%29</Name>
+    </ProjectReference>
+    <ProjectReference Include="..\Calendar\Calendar.csproj">
+      <Project>{bbe9986f-7913-4252-ad36-431c1eb618ca}</Project>
+      <Name>Calendar %28Web\Calendar\Calendar%29</Name>
+    </ProjectReference>
+    <ProjectReference Include="..\Coding\Coding.csproj">
+      <Project>{5c0dd193-5fd1-416a-bd39-aeb8f1146efb}</Project>
+      <Name>Coding %28Web\Coding\Coding%29</Name>
+    </ProjectReference>
+    <ProjectReference Include="..\CRF\CRF.csproj">
+      <Project>{0ed92d7c-4e3e-4cbe-bb24-e538c19f5f6b}</Project>
+      <Name>CRF %28Web\CRF\CRF%29</Name>
+    </ProjectReference>
+    <ProjectReference Include="..\Document\Document.csproj">
+      <Project>{d3fc030a-28a6-4dd8-b108-710a2e3948a6}</Project>
+      <Name>Document %28Web\Document\Document%29</Name>
+    </ProjectReference>
+    <ProjectReference Include="..\DSM\DSM.csproj">
+      <Project>{f19ee964-dba4-46bb-b7a7-1a67f296ac7e}</Project>
+      <Name>DSM %28Web\DSM\DSM%29</Name>
+    </ProjectReference>
+    <ProjectReference Include="..\Export\Export.csproj">
+      <Project>{db629c01-0865-4b55-9629-9995b995c4ed}</Project>
+      <Name>Export %28Web\Export\Export%29</Name>
+    </ProjectReference>
+    <ProjectReference Include="..\Forum\Forum.csproj">
+      <Project>{e852e0d1-78dd-4941-af02-a23e953f4eec}</Project>
+      <Name>Forum %28Web\Forum\Forum%29</Name>
+    </ProjectReference>
+    <ProjectReference Include="..\GlobalUpdate\GlobalUpdate.csproj">
+      <Project>{3f4d9cdf-cd3b-4ed9-b4c9-3e27cd74f22c}</Project>
+      <Name>GlobalUpdate %28Web\GlobalUpdate\GlobalUpdate%29</Name>
+    </ProjectReference>
+    <ProjectReference Include="..\LockUnLock\LockUnLock.csproj">
+      <Project>{5ee871ea-ac1b-4896-bd00-febf3ead98b9}</Project>
+      <Name>LockUnLock %28Web\LockUnLock\LockUnLock%29</Name>
+    </ProjectReference>
+    <ProjectReference Include="..\Mail\Mail.csproj">
+      <Project>{bb26eeac-4316-42c9-8f65-1a503080718b}</Project>
+      <Name>Mail %28Web\Mail\Mail%29</Name>
+    </ProjectReference>
+    <ProjectReference Include="..\News\News.csproj">
+      <Project>{245cc4aa-4faa-400d-a794-0ee248c8ec22}</Project>
+      <Name>News %28Web\News\News%29</Name>
+    </ProjectReference>
+    <ProjectReference Include="..\NotesAttachments\NotesAttachments.csproj">
+      <Project>{b4ed319d-2edf-4f64-9b04-a205f9ddd24b}</Project>
+      <Name>NotesAttachments %28Web\NotesAttachments\NotesAttachments%29</Name>
+    </ProjectReference>
+    <ProjectReference Include="..\NotifyGroups\NotifyGroups.csproj">
+      <Project>{24d26f0a-a9df-472b-9533-2b2f9085f1b0}</Project>
+      <Name>NotifyGroups %28Web\NotifyGroups\NotifyGroups%29</Name>
+    </ProjectReference>
+    <ProjectReference Include="..\Portal\Portal.csproj">
+      <Project>{f1e8e9b6-bd6e-4c30-8cec-0cf0e883ebad}</Project>
+      <Name>Portal %28Web\Portal\Portal%29</Name>
+    </ProjectReference>
+    <ProjectReference Include="..\Queries\Queries.csproj">
+      <Project>{07da165e-470b-4fb8-b702-263565aa87ea}</Project>
+      <Name>Queries %28Web\Queries\Queries%29</Name>
+    </ProjectReference>
+    <ProjectReference Include="..\Reports\Reports.csproj">
+      <Project>{3b8ab523-9232-4d26-b88a-828df17993ef}</Project>
+      <Name>Reports %28Web\Reports\Reports%29</Name>
+    </ProjectReference>
+    <ProjectReference Include="..\Roles\Roles.csproj">
+      <Project>{3c1814eb-a083-438b-9133-1835cef6d5f1}</Project>
+      <Name>Roles %28Web\Roles\Roles%29</Name>
+    </ProjectReference>
+    <ProjectReference Include="..\Sites\Sites.csproj">
+      <Project>{e882666f-353c-4c96-8545-3741b1a64617}</Project>
+      <Name>Sites %28Web\Sites\Sites%29</Name>
+    </ProjectReference>
+    <ProjectReference Include="..\Spider\Spider.csproj">
+      <Project>{e3b75f7b-40f0-4004-85ee-aaef719f6b56}</Project>
+      <Name>Spider %28Web\Spider\Spider%29</Name>
+    </ProjectReference>
+    <ProjectReference Include="..\Subjects\Subjects.csproj">
+      <Project>{9dd12a5a-6d65-4e76-905e-4e36c7b61e74}</Project>
+      <Name>Subjects %28Web\Subjects\Subjects%29</Name>
+    </ProjectReference>
+    <ProjectReference Include="..\Tasks\Tasks.csproj">
+      <Project>{5420d1e0-9e7e-4170-9373-966c9b6c1ca1}</Project>
+      <Name>Tasks %28Web\Tasks\Tasks%29</Name>
+    </ProjectReference>
+    <ProjectReference Include="..\Users\Users.csproj">
+      <Project>{b916be54-1c71-48c3-9a7b-0b9f50bc774b}</Project>
+      <Name>Users %28Web\Users\Users%29</Name>
+    </ProjectReference>
+    <ProjectReference Include="..\UTBDeploy\UTB.csproj">
+      <Project>{a90dc2ff-3069-4a28-acf1-9904e1cf0d32}</Project>
+      <Name>UTB</Name>
+    </ProjectReference>
+    <ProjectReference Include="..\UTBImport\UTBImport.csproj">
+      <Project>{cd87f3d9-0256-4eeb-83c9-464111b4d32f}</Project>
+      <Name>UTBImport %28Web\UTBImport\UTBImport%29</Name>
+    </ProjectReference>
+  </ItemGroup>
+  <ItemGroup>
+    <Content Include="TrialManagement\BackupTrial.aspx" />
+    <Content Include="TrialManagement\BackupTrialLog.aspx" />
+    <Content Include="TrialManagement\ChartPic_000001.png" />
+    <Content Include="TrialManagement\ChartPic_000002.png" />
+    <Content Include="TrialManagement\ClientList.aspx" />
+    <Content Include="TrialManagement\ClientMaster.aspx" />
+    <Content Include="TrialManagement\CreateTrial.aspx" />
+    <Content Include="TrialManagement\CreateUpdateBackupTrial.aspx" />
+    <Content Include="TrialManagement\CreateUpdateClient.aspx" />
+    <Content Include="TrialManagement\CreateUpdateTrial.aspx" />
+    <Content Include="TrialManagement\CustomError.aspx" />
+    <Content Include="TrialManagement\DashBoard.aspx" />
+    <Content Include="TrialManagement\DatabaseBackup.aspx" />
+    <Content Include="TrialManagement\UserTrialList.aspx" />
+    <Content Include="TrialManagement\UserTrialsPopup.aspx" />
+    <Content Include="Web.config">
+      <SubType>Designer</SubType>
+    </Content>
+  </ItemGroup>
+  <ItemGroup>
+    <Content Include="TrialManagement\TrialManagement.Master" />
+    <None Include="Web.Debug.config">
+      <DependentUpon>Web.config</DependentUpon>
+    </None>
+    <None Include="Web.Release.config">
+      <DependentUpon>Web.config</DependentUpon>
+    </None>
+  </ItemGroup>
+  <PropertyGroup>
+    <VisualStudioVersion Condition="'$(VisualStudioVersion)' == ''">10.0</VisualStudioVersion>
+    <VSToolsPath Condition="'$(VSToolsPath)' == ''">$(MSBuildExtensionsPath32)\Microsoft\VisualStudio\v$(VisualStudioVersion)</VSToolsPath>
+  </PropertyGroup>
+  <Import Project="$(MSBuildBinPath)\Microsoft.CSharp.targets" />
+  <Import Project="$(VSToolsPath)\WebApplications\Microsoft.WebApplication.targets" Condition="'$(VSToolsPath)' != ''" />
+  <Import Project="$(MSBuildExtensionsPath32)\Microsoft\VisualStudio\v10.0\WebApplications\Microsoft.WebApplication.targets" Condition="false" />
+  <ProjectExtensions>
+    <VisualStudio>
+      <FlavorProperties GUID="{349c5851-65df-11da-9384-00065b846f21}">
+        <WebProjectProperties>
+          <UseIIS>False</UseIIS>
+          <AutoAssignPort>True</AutoAssignPort>
+          <DevelopmentServerPort>3427</DevelopmentServerPort>
+          <DevelopmentServerVPath>/</DevelopmentServerVPath>
+          <IISUrl>http://localhost:2999/</IISUrl>
+          <NTLMAuthentication>False</NTLMAuthentication>
+          <UseCustomServer>False</UseCustomServer>
+          <CustomServerUrl>
+          </CustomServerUrl>
+          <SaveServerSettingsInUserFile>False</SaveServerSettingsInUserFile>
+        </WebProjectProperties>
+      </FlavorProperties>
+    </VisualStudio>
+  </ProjectExtensions>
+  <PropertyGroup>
+    <PreBuildEvent>copy $(SolutionDir)Web\MasterFiles\*.Master $(ProjectDir)\MasterFiles\
+copy $(SolutionDir)Web\ResourceFiles\*.xml $(ProjectDir)\ResourceFiles\
+copy $(SolutionDir)Web\App_Themes\Default\*.* $(ProjectDir)\App_Themes\Default\
+copy $(SolutionDir)Web\Images\*.* $(ProjectDir)\Images\
+copy $(SolutionDir)Web\Images\Topmenu\*.* $(ProjectDir)\Images\Topmenu\
+copy $(SolutionDir)Web\TrialConfigFiles\*.Config $(ProjectDir)\TrialConfigFiles\
+copy $(SolutionDir)Web\UserControls\*.ascx $(ProjectDir)\UserControls\
+copy $(SolutionDir)Web\Scripts\*.* $(ProjectDir)\Scripts\
+copy $(SolutionDir)Web\Document\*.Master $(ProjectDir)\Document\
+copy $(SolutionDir)Web\Document\*.aspx $(ProjectDir)\Document\
+copy $(SolutionDir)Web\Users\*.Master $(ProjectDir)\Users\
+copy $(SolutionDir)Web\Users\*.aspx $(ProjectDir)\Users\
+copy $(SolutionDir)Web\Reports\*.Master $(ProjectDir)\Reports\
+copy $(SolutionDir)Web\Reports\*.aspx $(ProjectDir)\Reports\
+copy $(SolutionDir)Web\Subjects\*.Master $(ProjectDir)\Subjects\
+copy $(SolutionDir)Web\Subjects\*.aspx $(ProjectDir)\Subjects\
+copy $(SolutionDir)Web\NotesAttachments\*.Master $(ProjectDir)\NotesAttachments\
+copy $(SolutionDir)Web\NotesAttachments\*.aspx $(ProjectDir)\NotesAttachments\
+copy $(SolutionDir)Web\LockUnLock\*.Master $(ProjectDir)\LockUnLock\
+copy $(SolutionDir)Web\LockUnLock\*.aspx $(ProjectDir)\LockUnLock\
+copy $(SolutionDir)Web\NotifyGroups\*.Master $(ProjectDir)\NotifyGroups\
+copy $(SolutionDir)Web\NotifyGroups\*.aspx $(ProjectDir)\NotifyGroups\
+copy $(SolutionDir)Web\AccePRO\*.Master $(ProjectDir)\AccePRO\
+copy $(SolutionDir)Web\AccePRO\*.aspx $(ProjectDir)\AccePRO\
+copy $(SolutionDir)Web\Calendar\*.Master $(ProjectDir)\Calendar\
+copy $(SolutionDir)Web\Calendar\*.aspx $(ProjectDir)\Calendar\
+copy $(SolutionDir)Web\Coding\*.Master $(ProjectDir)\Coding\
+copy $(SolutionDir)Web\Coding\*.aspx $(ProjectDir)\Coding\
+copy $(SolutionDir)Web\CRF\*.Master $(ProjectDir)\CRF\
+copy $(SolutionDir)Web\CRF\*.aspx $(ProjectDir)\CRF\
+copy $(SolutionDir)Web\CRF\Scripts\*.js $(ProjectDir)\CRF\Scripts\
+copy $(SolutionDir)Web\Document\*.Master $(ProjectDir)\Document\
+copy $(SolutionDir)Web\Document\*.aspx $(ProjectDir)\Document\
+copy $(SolutionDir)Web\Export\*.Master $(ProjectDir)\Export\
+copy $(SolutionDir)Web\Export\*.aspx $(ProjectDir)\Export\
+copy $(SolutionDir)Web\Forum\*.Master $(ProjectDir)\Forum\
+copy $(SolutionDir)Web\Forum\*.aspx $(ProjectDir)\Forum\
+copy $(SolutionDir)Web\GlobalUpdate\*.Master $(ProjectDir)\GlobalUpdate\
+copy $(SolutionDir)Web\globalUpdate\*.aspx $(ProjectDir)\GlobalUpdate\
+copy $(SolutionDir)Web\Mail\*.Master $(ProjectDir)\Mail\
+copy $(SolutionDir)Web\Mail\*.aspx $(ProjectDir)\Mail\
+copy $(SolutionDir)Web\News\*.Master $(ProjectDir)\News\
+copy $(SolutionDir)Web\News\*.aspx $(ProjectDir)\News\
+copy $(SolutionDir)Web\Sites\*.Master $(ProjectDir)\Sites\
+copy $(SolutionDir)Web\Sites\*.aspx $(ProjectDir)\Sites\
+copy $(SolutionDir)Web\Queries\*.Master $(ProjectDir)\Queries\
+copy $(SolutionDir)Web\Queries\*.aspx $(ProjectDir)\Queries\
+copy $(SolutionDir)Web\Spider\*.Master $(ProjectDir)\Spider\
+copy $(SolutionDir)Web\Spider\*.aspx $(ProjectDir)\Spider\
+copy $(SolutionDir)Web\Spider\*.XML $(ProjectDir)\Spider\
+copy $(SolutionDir)Web\Roles\*.Master $(ProjectDir)\Roles\
+copy $(SolutionDir)Web\Roles\*.aspx $(ProjectDir)\Roles\
+copy $(SolutionDir)Web\Tasks\*.aspx $(ProjectDir)\Tasks\
+copy $(SolutionDir)Web\Portal\*.Master $(ProjectDir)\Portal\
+copy $(SolutionDir)Web\Portal\*.aspx $(ProjectDir)\Portal\
+copy $(SolutionDir)Web\Portal\version.config $(ProjectDir)\Portal\
+copy $(SolutionDir)Web\Acceliant.config $(ProjectDir)\
+copy $(SolutionDir)Web\Portal\UserControls\*.ascx $(ProjectDir)\UserControls\
+copy $(SolutionDir)Web\web.* $(ProjectDir)\
+copy $(SolutionDir)Web\TrialManagement\*.Master $(ProjectDir)\TrialManagement\
+copy $(SolutionDir)Web\TrialManagement\*.aspx $(ProjectDir)\TrialManagement\
+copy $(SolutionDir)Web\DSM\*.Master $(ProjectDir)\DSM\
+copy $(SolutionDir)Web\DSM\*.aspx $(ProjectDir)\DSM\
+</PreBuildEvent>
+  </PropertyGroup>
+  <!-- To modify your build process, add your task inside one of the targets below and uncomment it. 
+       Other similar extension points exist, see Microsoft.Common.targets.
+  <Target Name="BeforeBuild">
+  </Target>
+  <Target Name="AfterBuild">
+  </Target>
+  -->
+</Project>

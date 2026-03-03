@@ -1,0 +1,875 @@
+TD.login
+{
+    FONT-FAMILY: arial;
+    BACKGROUND-POSITION: center 50%;
+    COLOR: #999999;
+    FONT-SIZE: 10px;
+    VERTICAL-ALIGN: bottom;
+    FONT-WEIGHT: bolder
+}
+.bgcolor
+{
+    BACKGROUND-COLOR: #f1f5f8
+}
+.border
+{
+    BORDER-BOTTOM: #ff0000;
+    BORDER-TOP-COLOR: #ff0000;
+    BORDER-RIGHT-COLOR: #ff0000;
+    BORDER-LEFT-COLOR: #ff0000
+}
+.border1
+{
+    BORDER-BOTTOM-COLOR: #ff0000;
+    BORDER-TOP-COLOR: #ff0000;
+    BORDER-RIGHT-COLOR: #ff0000;
+    BORDER-LEFT-COLOR: #ff0000
+}
+.border2
+{
+    BORDER-BOTTOM: medium none;
+    BORDER-LEFT: medium none;
+    BORDER-TOP: medium none;
+    BORDER-RIGHT: medium none
+}
+.border3
+{
+    BORDER-BOTTOM: #ff0000 thin;
+    BORDER-LEFT: #ff0000;
+    BORDER-TOP: #ff0000 thin;
+    BORDER-RIGHT: #ff0000 thin
+}
+.textBox
+{
+	border-width:1px;
+	border-color:#61afda;
+	border-style:solid;
+	font-family:Tahoma;
+	font-size:11px;
+	
+}
+.border4
+{
+    BORDER-BOTTOM: #61afda thin;
+    BORDER-LEFT: #61afda;
+    BORDER-TOP: #61afda thin;
+    BORDER-RIGHT: #61afda
+}
+.bcolor
+{
+    BORDER-BOTTOM: thin;
+    BORDER-LEFT: thin;
+    BORDER-TOP: thin;
+    BORDER-RIGHT: medium none
+}
+.plus
+{
+    BACKGROUND-IMAGE: url(../image/dd_icon.gif);
+    BACKGROUND-REPEAT: no-repeat;
+    BACKGROUND-POSITION: center 50%
+}
+.folder
+{
+    BACKGROUND-IMAGE: url(../image/icon_folder.jpg);
+    BACKGROUND-REPEAT: no-repeat;
+    BACKGROUND-POSITION: center 50%
+}
+.outloo
+{
+    BACKGROUND-IMAGE: url(../image/icon_outlook_bg.jpg);
+    BACKGROUND-REPEAT: no-repeat;
+    BACKGROUND-POSITION: center 50%
+}
+.docs1
+{
+    BACKGROUND-IMAGE: url(../image/icon_docs_bg.jpg);
+    BACKGROUND-REPEAT: no-repeat;
+    BACKGROUND-POSITION: center 50%
+}
+.background
+{
+    BACKGROUND-REPEAT: no-repeat
+}
+.pageFont
+{
+    FONT-FAMILY: Tahoma;
+    FONT-SIZE: 11px;
+    FONT-WEIGHT: lighter
+}
+.font2
+{
+    FONT-FAMILY: Tahoma;
+    FONT-SIZE: 12px;
+    FONT-WEIGHT: normal
+}
+.fonth
+{
+    FONT-FAMILY: Tahoma;
+    FONT-SIZE: 12px;
+    FONT-WEIGHT: bold
+}
+.bg
+{
+    BACKGROUND-IMAGE: url(../image/cont_heading1_bg.jpg);
+    FONT-FAMILY: Tahoma;
+    HEIGHT: 22px;
+    FONT-SIZE: 12px;
+    FONT-WEIGHT: bold
+}
+.bg1
+{
+    BACKGROUND-IMAGE: url(../image/textbox_bg.jpg)
+}
+.arrow
+{
+    BACKGROUND-IMAGE: url(../image/global_downarrow.gif);
+    BACKGROUND-REPEAT: no-repeat;
+    BACKGROUND-POSITION: right 50%
+}
+#loginfont
+{
+    COLOR: #6699cc;
+    TEXT-DECORATION: none
+}
+TH.clinical
+{
+    BACKGROUND-IMAGE: url(../image/icons_clinical_bg.jpg);
+    BACKGROUND-REPEAT: no-repeat;
+    BACKGROUND-POSITION: left 50%
+}
+TH.data
+{
+    BACKGROUND-IMAGE: url(../image/icons_data_bg.jpg);
+    BACKGROUND-REPEAT: no-repeat;
+    BACKGROUND-POSITION: left 50%
+}
+TH.admin
+{
+    BACKGROUND-IMAGE: url(../image/icons_admin_bg.jpg);
+    BACKGROUND-REPEAT: no-repeat;
+    BACKGROUND-POSITION: left 50%
+}
+TH.ePro
+{
+    BACKGROUND-IMAGE: url(../image/icon_epro_bg.jpg);
+    BACKGROUND-REPEAT: no-repeat;
+    BACKGROUND-POSITION: left 50%
+}
+TH.LMS
+{
+    BACKGROUND-IMAGE: url(../image/icon_LMS_bg.jpg);
+    BACKGROUND-REPEAT: no-repeat;
+    BACKGROUND-POSITION: left 50%
+}
+.footerimg
+{
+}
+FRAMESET.border
+{
+    BORDER-BOTTOM: #00ff00;
+    BORDER-LEFT: #00ff00;
+    BORDER-TOP: #00ff00;
+    BORDER-RIGHT: #00ff00
+}
+TD.info1
+{
+    BACKGROUND-IMAGE: url(../image/ba_heading_bg.jpg)
+}
+TD.color
+{
+    FONT-FAMILY: Tahoma;
+    COLOR: #6699cc;
+    FONT-SIZE: 12px;
+    FONT-WEIGHT: bold
+}
+TD.relogin
+{
+    FONT-FAMILY: Tahoma;
+    COLOR: #ff0000;
+    FONT-SIZE: 11px
+}
+TR.font1
+{
+    FONT-FAMILY: Tahoma;
+    FONT-SIZE: 12px;
+    FONT-WEIGHT: 600
+}
+TR.bgcolor
+{
+    BACKGROUND-COLOR: #ffffff
+}
+TR.bg
+{
+    BACKGROUND-IMAGE: url(../image/cont_heading1_bg.jpg)
+}
+.textbox
+{
+    FONT-STYLE: normal;
+    FONT-FAMILY: Verdana, Arial, Helvetica, sans-serif;
+    HEIGHT: 10px;
+    FONT-SIZE: 9px
+}
+.textbox1
+{
+    FONT-STYLE: normal;
+    FONT-FAMILY: Verdana, Arial, Helvetica, sans-serif;
+    HEIGHT: 1px;
+    FONT-SIZE: 9px
+}
+TD.plus
+{
+    BACKGROUND-IMAGE: url(../image/dd_icon.gif);
+    BACKGROUND-REPEAT: no-repeat;
+    BACKGROUND-POSITION: center 50%
+}
+TD.font
+{
+    COLOR: #39518f
+}
+TD.info
+{
+    BACKGROUND-IMAGE: url(../image/i.png);
+    BORDER-LEFT: medium none;
+    BACKGROUND-REPEAT: no-repeat;
+    BACKGROUND-POSITION: center 50%
+}
+#crfLink1
+{
+    FONT-FAMILY: Tahoma;
+    COLOR: darkblue;
+    FONT-SIZE: 11px;
+    FONT-WEIGHT: bold;
+    TEXT-DECORATION: none
+}
+.HighLight
+{
+    FONT-SIZE: 10px;
+    FONT-FAMILY: Verdana, Arial, Helvetica, sans-serif;
+    BACKGROUND-COLOR: #FFCC00
+}
+#tree
+{
+    TEXT-ALIGN: left;
+    FONT-FAMILY: Tahoma;
+    COLOR: #000000;
+    FONT-SIZE: 11px;
+    FONT-WEIGHT: normal;
+    TEXT-DECORATION: none
+}
+#treeVisit
+{
+    TEXT-ALIGN: left;
+    FONT-FAMILY: Tahoma;
+    COLOR: #000000;
+    FONT-SIZE: 11px;
+    FONT-WEIGHT: bold;
+    TEXT-DECORATION: none
+}
+.trheader
+{
+    BACKGROUND-IMAGE: url(../image/bluebarbg_createrole.jpg);
+    TEXT-ALIGN: left;
+    FONT-FAMILY: Tahoma;
+    COLOR: #000000;
+    FONT-SIZE: 10px;
+    FONT-WEIGHT: bold
+}
+.trheader1
+{
+    BACKGROUND-IMAGE: url(../image/bluebarbg_createrole.jpg);
+    TEXT-ALIGN: left;
+    FONT-FAMILY: Tahoma;
+    COLOR: #000000;
+    FONT-SIZE: 12px;
+    FONT-WEIGHT: bold
+}
+.trcrfheader
+{
+    BACKGROUND-IMAGE: url(../image/cont_heading1_bg.jpg);
+    TEXT-ALIGN: left;
+    FONT-FAMILY: Tahoma;
+    HEIGHT: 22px;
+    COLOR: #39518f;
+    FONT-SIZE: 11px;
+    FONT-WEIGHT: bold
+}
+.trprintheader
+{
+    BACKGROUND-IMAGE: url(../image/cont_heading1_bg.jpg);
+    TEXT-ALIGN: left;
+    FONT-FAMILY: Tahoma;
+    HEIGHT: 20px;
+    COLOR: #000000;
+    FONT-SIZE: 11px;
+    FONT-WEIGHT: bold
+}
+.sample
+{
+    BORDER-BOTTOM: red 1px solid;
+    BORDER-LEFT: red 1px solid;
+    BACKGROUND-COLOR: white;
+    BORDER-SPACING: ;
+    BORDER-COLLAPSE: separate;
+    BORDER-TOP: red 1px solid;
+    BORDER-RIGHT: red 1px solid
+}
+.sample1
+{
+    BORDER-BOTTOM: red 1px dotted;
+    BORDER-LEFT: red 1px dotted;
+    PADDING-BOTTOM: 1px;
+    BACKGROUND-COLOR: white;
+    PADDING-LEFT: 1px;
+    PADDING-RIGHT: 1px;
+    BORDER-TOP: red 1px dotted;
+    BORDER-RIGHT: red 1px dotted;
+    PADDING-TOP: 1px;
+    -moz-border-radius: 
+}
+.tdborder
+{
+    BORDER-BOTTOM: #6699cc 1px solid;
+    BORDER-LEFT: #6699cc 1px solid;
+    BORDER-TOP: #6699cc 1px solid
+}
+.tableBorder
+{
+    BORDER-BOTTOM: #6699cc 1px solid;
+    BORDER-LEFT: #6699cc 1px solid;
+    BORDER-RIGHT: #6699cc 1px solid
+}
+.trBgcolor
+{
+    BACKGROUND-COLOR: #f1f5f8
+}
+.trBgcolorFontBlue
+{
+    TEXT-ALIGN: left;
+    BACKGROUND-COLOR: #f1f5f8;
+    FONT-FAMILY: Tahoma;
+    FONT-SIZE: 12px;
+    FONT-WEIGHT: normal
+}
+.trBgcolorFontBlueTotals
+{
+    
+    BACKGROUND-COLOR: #f1f5f8;
+    FONT-FAMILY: Tahoma;
+    FONT-SIZE: 12px;
+    FONT-WEIGHT: normal
+}
+.trBgcolorFontHeadBlue
+{
+    TEXT-ALIGN: left;
+    BACKGROUND-COLOR: #C3D9F4;
+    FONT-FAMILY: Tahoma;
+    FONT-SIZE: 12px;
+    FONT-WEIGHT: normal
+}
+
+
+
+
+.trBgcolorFontWhite
+{
+    TEXT-ALIGN: left;
+    BACKGROUND-COLOR: #ffffff;
+    FONT-FAMILY: Tahoma;
+    FONT-SIZE: 12px;
+    FONT-WEIGHT: normal
+}
+.trBgcolorFontWhiteTotals
+{
+    
+    BACKGROUND-COLOR: #ffffff;
+    FONT-FAMILY: Tahoma;
+    FONT-SIZE: 12px;
+    FONT-WEIGHT: normal
+}
+
+
+.HomeLinks
+{
+    TEXT-TRANSFORM: none;
+    FONT-FAMILY: Tahoma;
+    COLOR: gray;
+    FONT-SIZE: 11px;
+    TEXT-DECORATION: none
+}
+.boxWhite
+{
+    BACKGROUND-COLOR: #ffffff;
+    FONT-FAMILY: Verdana, Arial, Helvetica, sans-serif;
+    COLOR: gray;
+    FONT-SIZE: 10px;
+    TEXT-DECORATION: none
+}
+TABLE
+{
+    FONT-FAMILY: Tahoma;
+    FONT-SIZE: 12px
+}
+TD
+{
+    FONT-FAMILY: Tahoma;
+    FONT-SIZE: 12px
+}
+TR
+{
+    FONT-FAMILY: Tahoma;
+    FONT-SIZE: 12px
+}
+BODY
+{
+    FONT-FAMILY: Tahoma;
+    FONT-SIZE: 12px
+}
+.tableCategory
+{
+    BACKGROUND-COLOR: #ffcccc;
+    FONT-FAMILY: Verdana, Arial, Helvetica, sans-serif;
+    FONT-SIZE: 10px;
+    FONT-WEIGHT: bold
+}
+.tableContent
+{
+    BACKGROUND-COLOR: #fff2f2;
+    FONT-FAMILY: Verdana, Arial, Helvetica, sans-serif;
+    FONT-SIZE: 10px
+}
+.pageTitle
+{
+    BACKGROUND-COLOR: #003399;
+    FONT-FAMILY: Verdana, Arial, Helvetica, sans-serif;
+    COLOR: #ffffff;
+    FONT-SIZE: 16px;
+    FONT-WEIGHT: bold
+}
+.pageTitleSmall
+{
+    BACKGROUND-COLOR: #003399;
+    FONT-FAMILY: Verdana, Arial, Helvetica, sans-serif;
+    COLOR: #ffffff;
+    FONT-SIZE: 10px;
+    FONT-WEIGHT: bold
+}
+.listCategory
+{
+    BACKGROUND-COLOR: #ccccff;
+    FONT-FAMILY: Arial, Helvetica, sans-serif;
+    FONT-SIZE: 12px;
+    FONT-WEIGHT: bold
+}
+.listContentWhite
+{
+    FONT-FAMILY: Arial, Helvetica, sans-serif;
+    FONT-SIZE: 12px
+}
+.listContentGrey
+{
+    BACKGROUND-COLOR: #efefef;
+    FONT-FAMILY: Arial, Helvetica, sans-serif;
+    FONT-SIZE: 12px
+}
+.bodySmall
+{
+    FONT-FAMILY: Verdana, Arial, Helvetica, sans-serif;
+    FONT-SIZE: 10px
+}
+.tableContentOrange
+{
+    BACKGROUND-COLOR: #ffcccc;
+    FONT-FAMILY: Arial, Helvetica, sans-serif;
+    FONT-SIZE: 12px
+}
+.smallmenu
+{
+    FONT-FAMILY: Verdana, Arial, Helvetica, sans-serif;
+    FONT-SIZE: 10px
+}
+.bodyMedium
+{
+    FONT-FAMILY: Verdana, Arial, Helvetica, sans-serif;
+    FONT-SIZE: 10px
+}
+.tableContentGlobal
+{
+    BACKGROUND-COLOR: #ffcccc;
+    FONT-FAMILY: Verdana, Arial, Helvetica, sans-serif;
+    FONT-SIZE: 10px
+}
+.CRFfield
+{
+    BACKGROUND-COLOR: #ffffff;
+    FONT-FAMILY: Arial, Helvetica, sans-serif;
+    FONT-SIZE: 12px;
+    FONT-WEIGHT: bold
+}
+.crfYellow
+{
+    BACKGROUND-COLOR: #ffffcc;
+    FONT-FAMILY: Verdana, Arial, Helvetica, sans-serif;
+    FONT-SIZE: 10px
+}
+.crfRed
+{
+    BACKGROUND-COLOR: #ffcccc;
+    FONT-FAMILY: Verdana, Arial, Helvetica, sans-serif;
+    FONT-SIZE: 10px
+}
+.crfGreen
+{
+    BACKGROUND-COLOR: #c2ebc2;
+    FONT-FAMILY: Verdana, Arial, Helvetica, sans-serif;
+    FONT-SIZE: 10px
+}
+.crfWhite
+{
+    BACKGROUND-COLOR: #ffffff;
+    FONT-FAMILY: Verdana, Arial, Helvetica, sans-serif;
+    FONT-SIZE: 10px
+}
+.CRFfieldAnswer
+{
+    BACKGROUND-COLOR: #ffffff;
+    FONT-FAMILY: Verdana, Arial, Helvetica, sans-serif;
+    FONT-SIZE: 12px;
+    FONT-WEIGHT: normal
+}
+.CRFfieldOptions
+{
+    BACKGROUND-COLOR: #ffffff;
+    FONT-FAMILY: Arial, Helvetica, sans-serif;
+    FONT-SIZE: 10px
+}
+.toolBarBtn
+{
+    BORDER-BOTTOM-COLOR: #ff6666;
+    BORDER-RIGHT-WIDTH: 1px;
+    BACKGROUND-COLOR: #ff9999;
+    BORDER-TOP-COLOR: #ffcccc;
+    FONT-FAMILY: Tahoma, Verdana, Arial, sans-serif;
+    BORDER-TOP-WIDTH: 1px;
+    BORDER-BOTTOM-WIDTH: 1px;
+    HEIGHT: 19px;
+    BORDER-RIGHT-COLOR: #ffcccc;
+    FONT-SIZE: 10px;
+    BORDER-LEFT-COLOR: #ff6666;
+    BORDER-LEFT-WIDTH: 1px
+}
+.button1
+{
+    FONT-FAMILY: Tahoma, Verdana, Arial, sans-serif;
+    FONT-SIZE: 11px
+}
+.pulldown
+{
+    BACKGROUND-COLOR: #e9e9e9;
+    FONT-FAMILY: Tahoma, Verdana, Arial, sans-serif;
+    FONT-SIZE: 11px
+}
+.buttonSmall
+{
+    PADDING-BOTTOM: 0px;
+    LINE-HEIGHT: 7px;
+    BACKGROUND-COLOR: #d8e4f1;
+    MARGIN: 0px;
+    PADDING-LEFT: 0px;
+    WIDTH: 35px;
+    PADDING-RIGHT: 0px;
+    FONT-FAMILY: Tahoma, Verdana, Arial, sans-serif;
+    HEIGHT: 15px;
+    FONT-SIZE: 10px;
+    PADDING-TOP: 0px
+}
+.selectListBox
+{
+    FONT-FAMILY: "Courier New", Courier, mono;
+    FONT-SIZE: 12px
+}
+.searchTextBox
+{
+    FONT-FAMILY: Tahoma, Verdana, Arial, sans-serif;
+    FONT-SIZE: 11px
+}
+.searchButton
+{
+    FONT-FAMILY: Tahoma, Verdana, Arial, sans-serif;
+    FONT-SIZE: 11px
+}
+.handimage
+{
+    CURSOR: wait
+}
+.buttonstyle
+{
+    BORDER-BOTTOM: #d8e7fa 1px solid;
+    FILTER: progid:DXImageTransform.Microsoft.Gradient   
+  (GradientType=0,StartColorStr='#ffffff',EndColorStr='#4F87D4');
+    BORDER-LEFT: #d8e7fa 1px solid;
+    BACKGROUND-COLOR: #39518f;
+    FONT-FAMILY: Tahoma;
+    HEIGHT: 20px;
+    FONT-SIZE: 11px;
+    BORDER-TOP: #d8e7fa 1px solid;
+    CURSOR: hand;
+    FONT-WEIGHT: bold;
+    BORDER-RIGHT: #d8e7fa 1px solid
+}
+.buttonstyleMOver
+{
+    BORDER-BOTTOM: #fee3b6 1px solid;
+    FILTER: progid:DXImageTransform.Microsoft.Gradient   
+  (GradientType=0,StartColorStr='#FEE3B6',EndColorStr='#FEB044');
+    BORDER-LEFT: #fee3b6 1px solid;
+    BACKGROUND-COLOR: #39518f;
+    FONT-FAMILY: Tahoma;
+    HEIGHT: 20px;
+    FONT-SIZE: 11px;
+    BORDER-TOP: #fee3b6 1px solid;
+    CURSOR: hand;
+    FONT-WEIGHT: bold;
+    BORDER-RIGHT: #fee3b6 1px solid
+}
+.mand
+{
+    FONT-FAMILY: Tahoma;
+    COLOR: red;
+    FONT-SIZE: 12px;
+    FONT-WEIGHT: normal
+}
+.fontalert
+{
+    FONT-FAMILY: Tahoma;
+    COLOR: #ff4500;
+    FONT-SIZE: 12px;
+    FONT-WEIGHT: 600
+}
+.fontalerthead
+{
+    BACKGROUND-IMAGE: url(../image/cont_heading1_bg.jpg);
+    FONT-FAMILY: Tahoma;
+    COLOR: #ff4500;
+    FONT-SIZE: 13px;
+    FONT-WEIGHT: bold
+}
+.hrborder
+{
+    HEIGHT: 1px;
+    COLOR: #b0c4de
+}
+.buttonstylesmall
+{
+    BORDER-BOTTOM: #d8e7fa 1px solid;
+    FILTER: progid:DXImageTransform.Microsoft.Gradient   
+  (GradientType=0,StartColorStr='#ffffff',EndColorStr='#4F87D4');
+    BORDER-LEFT: #d8e7fa 1px solid;
+    BACKGROUND-COLOR: #39518f;
+    WIDTH: auto;
+    FONT-FAMILY: Tahoma;
+    HEIGHT: 18px;
+    FONT-SIZE: 10px;
+    BORDER-TOP: #d8e7fa 1px solid;
+    CURSOR: hand;
+    FONT-WEIGHT: bold;
+    BORDER-RIGHT: #d8e7fa 1px solid
+}
+.buttonstyleMOversmall
+{
+    BORDER-BOTTOM: #fee3b6 1px solid;
+    FILTER: progid:DXImageTransform.Microsoft.Gradient   
+  (GradientType=0,StartColorStr='#FEE3B6',EndColorStr='#FEB044');
+    BORDER-LEFT: #fee3b6 1px solid;
+    BACKGROUND-COLOR: #39518f;
+    WIDTH: auto;
+    FONT-FAMILY: Tahoma;
+    HEIGHT: 18px;
+    FONT-SIZE: 10px;
+    BORDER-TOP: #fee3b6 1px solid;
+    CURSOR: hand;
+    FONT-WEIGHT: bold;
+    BORDER-RIGHT: #fee3b6 1px solid
+}
+.file
+{
+    BORDER-BOTTOM: thin groove;
+    BORDER-LEFT: thin groove;
+    HEIGHT: 20px;
+    BORDER-TOP: thin groove;
+    CURSOR: hand;
+    BORDER-RIGHT: thin groove
+}
+.trheadersmall
+{
+    TEXT-ALIGN: left;
+    BACKGROUND-COLOR: #b0c4de;
+    FONT-FAMILY: Tahoma;
+    HEIGHT: 12px;
+    COLOR: #2b3a4b;
+    FONT-SIZE: 11px;
+    FONT-WEIGHT: bold
+}
+.tableBordersmall
+{
+    BORDER-BOTTOM: #b0c4de 1px solid;
+    BORDER-LEFT: #b0c4de 1px solid;
+    BORDER-TOP: #b0c4de 1px solid;
+    BORDER-RIGHT: #b0c4de 1px solid
+}
+.fontBlue
+{
+    TEXT-ALIGN: left;
+    FONT-FAMILY: Tahoma;
+    COLOR: #39518f;
+    FONT-SIZE: 12px;
+    FONT-WEIGHT: normal
+}
+.fontBig
+{
+    FONT-FAMILY: Tahoma;
+    FONT-SIZE: 16px;
+    FONT-WEIGHT: bold
+}
+.fontsmall
+{
+    FONT-FAMILY: Tahoma;
+    FONT-SIZE: 9px;
+    FONT-WEIGHT: bold
+}
+.fontpage
+{
+    FONT-FAMILY: Tahoma;
+    FONT-SIZE: 12px;
+    FONT-WEIGHT: bold
+}
+#tableHeaderLink
+{
+    FONT-FAMILY: Tahoma;
+    COLOR: #00137f;
+    FONT-SIZE: 11px;
+    FONT-WEIGHT: bold
+}
+.displayLinkStyle
+{
+    FONT-FAMILY: Tahoma;
+    COLOR: #00137f;
+    FONT-SIZE: 11px;
+    FONT-WEIGHT: bold
+}
+.displayLinkStyleNormal
+{
+    FONT-FAMILY: Tahoma;
+    COLOR: #00137f;
+    FONT-SIZE: 12px;
+}
+.borderlessTxtBox
+{
+    BORDER-BOTTOM: 0px;
+    BORDER-LEFT: 0px;
+    BACKGROUND-COLOR: #f1f5f8;
+    FONT-FAMILY: Tahoma;
+    FONT-SIZE: 12px;
+    BORDER-TOP: 0px;
+    FONT-WEIGHT: bold;
+    BORDER-RIGHT: 0px
+}
+.tableBorderbottom
+{
+    BORDER-BOTTOM: #b0c4de 1px solid
+}
+.tableBordertop
+{
+    BORDER-TOP: #b0c4de 1px solid
+}
+.PageFont1
+{
+    FONT-FAMILY: Tahoma;
+    FONT-SIZE: 12px;
+    FONT-WEIGHT: bold
+}
+#Pagination
+{
+    FONT-FAMILY: Tahoma;
+    COLOR: #00137f;
+    FONT-SIZE: 10px;
+}
+.calDateButton
+{
+	border-style:solid;
+	border-color:#C6D7F7;
+    background-color:#C6D7F7;
+    color:#000000;
+    font-family:Tahoma;
+    cursor:hand;
+    width:20px;
+}
+.calDateButtonMOver
+{
+	border-style:solid;
+	border-color:#002F66;
+    background-color:#002F66;
+    color:#FFFFFF;
+    font-family:Tahoma;
+    cursor:hand;
+    width:20px;
+}
+.calTodayButton
+{
+    border: 0px;
+    background-color:#002F66;
+    color:#FFFFFF;
+    font-family:Tahoma;
+    cursor:hand;
+    font-weight:bold;
+    font-size:11px;
+    height:20px;
+}
+.calMon
+{
+	font-size:xx-small;
+	font-family:"Tahoma";
+	color:"#002F66";
+	font-weight:bold;
+}
+.calButton
+{
+    BORDER-BOTTOM: 0px;
+    BORDER-LEFT: 0px;
+    BORDER-TOP: 0px;
+    BORDER-RIGHT: 0px;
+    background-color:#002F66;
+    color:#FFFFFF;
+    font-family:Tahoma;
+    cursor:hand;
+    font-weight:bold;
+}
+.scheduleHour {  font-family: Verdana, Arial, Helvetica, sans-serif; font-size: 10px; font-weight: bold; background-color: #CCCCFF}
+.scheduleTimeBusy { font-family: Verdana, Arial, Helvetica, sans-serif; font-size: 10px; background-color: #FFF2F2}
+.scheduleTimeFree { font-family: Verdana, Arial, Helvetica, sans-serif; font-size: 10px; background-color: #E3E3E3 }
+.topLeftMenuCultureInfo{display:block;top:-2px;position:relative;margin-left:4px;padding:0px;min-width:42px; height:51px;float:left;left:1px;z-index:0;}
+.topLeftMenuCultureTextInfo{position:absolute;padding:0px;float:left;font: normal 10px Verdana, Arial, Helvetica, sans-serif;min-height:3px;min-width:3px;top:35px;color:black;left:12%;text-decoration:none;z-index:1;}
+
+.menuClinicalInfo{position: relative; display: block; float: left; color: black; font: 500 10px Verdana, Arial, Helvetica, sans-serif; top: -3px; left: 65px; clear: both;width:55px;}
+.menuDataInfo{position: relative; display: block; float: left; color: black;font: 500 10px Verdana, Arial, Helvetica, sans-serif; top: -3px; left: 65px; clear: both;width:55px;}
+.menuDocsInfo{position: relative; display: block; float: left; color: black; font: 500 10px Verdana, Arial, Helvetica, sans-serif; top: -7px; left: 0px; clear: both;width:50px;}
+.menuLMSInfo{position: relative; display: block; float: left; color: black; font: 500 10px Verdana, Arial, Helvetica, sans-serif; top: -7px; left: 0px; clear: both;width:50px;}
+.menuEPROInfo{position: relative; display: block; float: left; color: black; font: 500 10px Verdana, Arial, Helvetica, sans-serif; top: -5px; left: 0px; clear: both;width:50px;}
+.menuAdminInfo{position: relative; display: block; float: left; color: black; font: 500 10px Verdana, Arial, Helvetica, sans-serif; top: -3px; left: 25px; clear: both;width:55px;}
+.menuTeamSiteInfo{position: absolute; display: block; float: left; color: black;font: 500 9px Verdana, Arial, Helvetica, sans-serif; top: 84px; left: 200px; clear: both;width:55px;}
+.topRightMenuCultureTextInfo{position: absolute;padding:2px;padding-top:0px;display: block;text-decoration:none;color:black; float: left; top: 11px; left: 4px; font-size: 10px;}
+.topRightMenuCultureInfo{position: relative; display: block;min-width:34px;float: left;left:0px;top:0px;margin-left:4px;}
+.teamclinical_group_bottom_image{display:block;position:relative;border:2px;width:199px;padding:0px; height:33px;float:left;}
+.teamclinical_group_bottom_text{position:absolute;font: normal 12px Verdana, Arial, Helvetica, sans-serif;width:100px;top:10px;color:black;left:40px;text-decoration:none;float:left;z-index:1;}
+.subjectLeftBottomInfo{display:block;position:relative;padding:0px;margin:0px;width:199px;top:0px; height:33px;float:left;}
+.subjectLeftBottomTextInfo{position: absolute; float: left; left: 40px;font: normal 12px Verdana, Arial, Helvetica, sans-serif;top:8px;text-decoration:none;color:black;z-index:-10px;}
+
+.data_group_bottom_image{display:block;position:relative;border:2px;width:199px; height:33px;float:left;}
+.data_group_bottom_text{position:absolute;font: normal 12px Verdana, Arial, Helvetica, sans-serif;min-width:3px;top:10px;color:black;left:40px;text-decoration:none;float:left;}
+.admin_left_bottom_image{display:block;position:relative;border:2px;width:199px; height:33px;float:left;}
+.admin_left_bottom_text{position:absolute;min-width:3px;top:10px;color:black;left:40px;text-decoration:none;float:left;font: normal 12px Verdana, Arial, Helvetica, sans-serif;}
+.doc_left_bottom_text{position:relative;cursor:default;font: normal 12px Verdana, Arial, Helvetica, sans-serif;min-width:3px;top:-26px;color:black;left:40px;text-decoration:none;float:left;}
+.leftTopCultureImageInfo{display:block;position:relative; height:28px;float:left;}
+.leftTopCultureTextInfo{position:absolute;overflow:auto; float: left;padding-left: 20px;left:0px; top:6px;color:black;width:175px;font: bold 12px Verdana, Arial, Helvetica, sans-serif;}
+.homePageTextCultureInfo{position: absolute; margin: 0px; padding-right: 0px; float: left; color: black; font-size: 10px; top: 38px; font-weight: bold;}
+.epro_bottom_image{display:block;position:relative;border:2px;width:199px; height:33px;float:left;}
+.epro_bottom_text{position:absolute;min-width:3px;top:10px;color:black;left:40px;text-decoration:none;float:left;font: normal 12px Verdana, Arial, Helvetica, sans-serif;}

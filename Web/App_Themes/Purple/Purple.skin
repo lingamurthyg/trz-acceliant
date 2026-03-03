@@ -1,0 +1,36 @@
+﻿<%--
+Default skin template. The following skins are provided as examples only.
+
+1. Named control skin. The SkinId should be uniquely defined because
+   duplicate SkinId's per control type are not allowed in the same theme.
+
+<asp:GridView runat="server" SkinId="gridviewSkin" BackColor="White" >
+   <AlternatingRowStyle BackColor="Blue" />
+</asp:GridView>
+
+2. Default skin. The SkinId is not defined. Only one default 
+   control skin per control type is allowed in the same theme.
+
+<asp:Image runat="server" ImageUrl="~/images/image1.jpg" />
+--%>
+<asp:TextBox runat="server" CssClass="TextBoxStyle"></asp:TextBox>
+<asp:Label runat="server" CssClass="PageText"></asp:Label>
+<asp:Label SkinId="HeaderText" runat="server" CssClass="RightTableHeaderTop"></asp:Label>
+<asp:Label SkinId="TopMenuText" runat="server" CssClass="topLeftMenuCultureTextInfo2"></asp:Label>
+<asp:Label SkinId="HeaderMenuText" runat="server" CssClass="topLeftMenuCultureTextInfo1" ></asp:Label>
+<asp:Label SkinId="Legend" runat="server" CssClass="Legend"></asp:Label>
+<asp:Label SkinId="Note" runat="server" CssClass="NoteText"></asp:Label>
+<asp:Label SkinId="Mand" runat="server" CssClass="mandatoryText"></asp:Label>
+<asp:Button runat="server" CssClass="ButtonStyle" />
+<asp:DropDownList runat="server" CssClass="dropDownStyle"></asp:DropDownList>
+<asp:Label SkinId="SubHeaderText" runat="server" CssClass="RightHeaderSubFont1"></asp:Label>
+<asp:GridView CssClass="GridViewStyle" runat="server" SkinID="RegularGridView" CellPadding="2" CellSpacing="2" GridLines="None" BorderStyle="Solid" BorderWidth="1px" AutoGenerateColumns="False">
+    <FooterStyle CssClass="GridViewFooterStyle" />
+    <RowStyle CssClass="GridViewRowStyle" />    
+    <SelectedRowStyle CssClass="GridViewSelectedRowStyle" />
+    <PagerStyle CssClass="GridViewPagerStyle" />
+    <AlternatingRowStyle CssClass="GridViewAlternatingRowStyle" />
+    <HeaderStyle CssClass="GridViewHeaderStyle" />
+</asp:GridView>
+
+

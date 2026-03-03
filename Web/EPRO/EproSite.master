@@ -1,0 +1,202 @@
+﻿<%--//////////////////////////////////////////////////////////////////////////////////
+//                      COPYRIGHT 2010 TRIANZ HOLDINGS PVT LTD
+//	   	    	             ALL RIGHTS RESERVED.                       
+//
+//////////////////////////////////////////////////////////////////////////////////
+//   FILE NAME		    : EproSite.master
+//   CLASS NAME(S)	    : 
+//   ORIGINATOR		    : Hari Kishan Yedulla
+//   DATE OF ORIGIN	    : 18-Sep-2010
+//   Current Version #	: <1.000>
+//
+/////////////////////////////////////// REVISIONS ////////////////////////////////
+//
+// Date		     Name			         Version#    Description
+// -----------	----------------------- ----------  ------------------------------
+// 
+//////////////////////////////////////////////////////////////////////////////////--%>
+<%@ Master Language="C#" AutoEventWireup="true" Inherits="Acceliant.EPRO.EproSite" Codebehind="EproSite.master.cs" %>
+<%@ Register src="~/EproSiteFooter.ascx" tagname="EproFooter" tagprefix="UC" %>
+<%--<%@ Register src="~/EproSiteFooter.ascx" tagname="EproFooter" tagprefix="UC" %>--%>
+
+<!DOCTYPE html PUBLIC "-//W3C//DTD XHTML 1.0 Transitional//EN" "http://www.w3.org/TR/xhtml1/DTD/xhtml1-transitional.dtd">
+<html xmlns="http://www.w3.org/1999/xhtml">
+<head id="Head1" runat="server">    
+    <title>electronic Patient Reported Outcome</title>
+    <link href="Styles/Site.css" rel="Stylesheet" type="text/css" />
+    <script language="javascript" type="text/javascript">
+        function LogoutMsg() {
+            var LogoutConfirmMsg = document.getElementById('hinhLogoutConfirmMsg').value;
+            if (confirm(LogoutConfirmMsg) == true) {
+                return true;
+            }
+            else {
+                return false;
+            }
+        }
+        function PopulateUser() {
+            //alert("coming");
+            //            alert(document.forms.item(0).MainContent_LoginUser_UserName.value);
+
+            if (document.forms.item(0).MainContent_LoginUser_UserName == '[object]' || document.forms.item(0).MainContent_LoginUser_UserName == '[object HTMLInputElement]') {
+                document.forms.item(0).MainContent_LoginUser_UserName.value = document.forms.item(0).hdnDemoUID.value;
+                document.forms.item(0).MainContent_LoginUser_Password.value = document.forms.item(0).hdnDemoPWD.value;
+            }
+        }
+    </script>
+    <asp:ContentPlaceHolder ID="HeadContent" runat="server">
+    </asp:ContentPlaceHolder>
+<style>
+.popup 
+{ 
+    position: fixed; 
+    top: 20%; 
+    left:25%; 
+    margin-left: -150px; 
+    margin-top: -100px; 
+    display: none; 
+    background: White; 
+} 
+.popuptable
+{
+    background-color:White;
+    width:100%;
+}
+.overlay 
+{ 
+    position: absolute; 
+    top: 0; 
+    left:0; 
+    width: 100%; 
+    height: 100%; 
+    background: #5A565D; 
+    display: none; 
+    opacity: 0.8; 
+    filter: alpha(opacity=50); 
+    -ms-filter:"progid:DXImageTransform.Microsoft.Alpha(Opacity=50)"; 
+}
+</style>
+</head>
+<body onload="PopulateUser()">
+    <form id="form1" runat="server">
+    <div class="page">
+        <div class="eproheader">
+         <div class="title">
+         <table width="100%">
+            <tr style="width:100%">
+                <td style="width:20%">
+                    <asp:Image ID="imgTrianzLogo" ImageAlign="Middle" ImageUrl="~/Images/trianz-logo.png" runat="server" BorderStyle="NotSet" />
+                </td>
+                <td style="width:30%">
+                </td>
+                <td class="EPROHeaderMiddle" style="font-size:medium">
+                   electronic Patient Reported Outcome
+                </td>
+            </tr>
+         </table>
+                
+                
+               <%-- <asp:Image ID="imgLogo" ImageAlign="Middle" ImageUrl="~/Images/epro-logo.gif" runat="server" />--%>
+            </div>
+            <div class="loginDisplay">
+                <%--<table width="100%">
+                    <tr>
+                        <td align="right">--%>
+                            <div align="right">
+                                <asp:LoginView ID="HeadLoginView" runat="server" EnableViewState="false" ViewStateMode="Disabled">
+                                    <AnonymousTemplate>
+                                        [ <a href="~/Account/Login.aspx?TrialName=<%=Request.QueryString["TrialName"]%>" id="HeadLoginStatus">
+                                            <asp:Label ID="lblLogin" runat="server"></asp:Label>
+                                        </a>]
+                                        [ <a id="A1" href="~/TermsAndCondition.aspx" runat="server"><asp:Label ID="lblRegister" runat="server"></asp:Label></a>]
+                                       <%-- [ <a href="../Help/ePRO Online Help/ePRO_Online_Help_System.htm" id="A2" target="_blank">Help</a>] --%>
+                               [<asp:LinkButton ID="Help2" runat="server" onclick="Help_Click"></asp:LinkButton>]
+                                    </AnonymousTemplate>
+                                    <LoggedInTemplate>
+                                        <asp:Label ID="lblWelcome" runat="server"></asp:Label><span class="bold">
+                                            <asp:LoginName ID="HeadLoginName" runat="server" />
+                                        </span>! [
+                                        <asp:LoginStatus ID="HeadLoginStatus" runat="server" OnClick="javascript:return LogoutMsg();" LogoutAction="Redirect" OnLoggingOut="LoggingOut_Click" />
+                                        ]
+                                        [<asp:LinkButton ID="Help1" runat="server" onclick="Help_Click"></asp:LinkButton>]
+                                       <%-- [ <a href="Help/HelpEnglish.aspx" id="A3" target="_blank">Help</a>]--%>
+                                    </LoggedInTemplate>
+                                </asp:LoginView>
+                            </div>
+                     <%--   </td>
+                    </tr>
+                    <tr>
+                        <td>--%>
+                            <div align="right" class="label-view" style="display:none" >
+                                <asp:Label ID="lblLanguage" runat="server" Text="Language" CssClass="label"></asp:Label>&nbsp;:&nbsp;
+                                <asp:DropDownList ID="drpdnlLanguage" runat="server" CssClass="EPRODropDownBox" AutoPostBack="true"
+                                    OnSelectedIndexChanged="drpdnlLanguage_SelectedIndexChanged"></asp:DropDownList>
+                            </div>
+                            <div align="right" class="label-view">
+                                <asp:Label ID="lblTrial" runat="server" CssClass="label">Trial</asp:Label>&nbsp;:&nbsp;
+                                <asp:Label ID="lblTrialName" runat="server" CssClass="label-view"></asp:Label>
+                            </div>
+                      <%--  </td>
+                    </tr>
+                </table>--%>
+                
+                
+            </div>
+            
+            <div class="clear hideSkiplink">
+                <asp:Menu ID="NavigationMenu" runat="server" CssClass="menu" EnableViewState="true"
+                    IncludeStyleBlock="false" Orientation="Horizontal">
+                </asp:Menu>
+            </div>
+        </div>
+        
+        <div class="main">
+        <asp:Label ID="lblErrorMsg" runat="server"></asp:Label>
+            <asp:ContentPlaceHolder ID="MainContent" runat="server" >
+                
+            </asp:ContentPlaceHolder>
+        </div>
+        
+       
+
+    <div >
+    <%--<uc1:EproSiteFooter ID="EproSiteFooter1" runat="server" />--%>
+      <UC:EproFooter ID="ucfooter" runat="server" />
+    </div>
+
+    </div>
+       <asp:HiddenField ID="hinhLogoutConfirmMsg" runat="server" /> 
+    <input type="hidden" id ="hdnDemoUID" name="hdnDemoUID" value="<%=Request.QueryString["DemoUID"]%>" />
+    <input type="hidden" id ="hdnDemoPWD" name="hdnDemoPWD" value="<%=Request.QueryString["DemoPWD"]%>" />
+    <%
+    string pageName = this.Page.ToString().Substring(4,this.Page.ToString().Substring(4).Length - 5) + ".aspx"; 
+    //Response.Write (Session["UserName"]);
+    if (pageName.ToUpper() == "HOME.ASPX" && Session["UserName"] == null)
+    {
+        Response.Redirect("Account/Login.aspx?TrialName=" + Request.QueryString["TrialName"] + "&DemoUID=" + Request.QueryString["DemoUID"] + "&DemoPWD=" + Request.QueryString["DemoPWD"]);
+       // Response.Redirect("Account/Login.aspx?TrialName=" + Request.QueryString["TrialName"] + "&DemoUID=" + Request.QueryString["DemoUID"] + "&DemoPWD=" + Request.QueryString["DemoPWD"]);
+        //Response.Redirect("Home.aspx?TrialName=" + TrialName + "&DemoUID=" + Request.QueryString["DemoUID"] + "&DemoPWD=" + Request.QueryString["DemoPWD"]);
+    }
+    
+     %>
+ 
+        
+    
+       <div id="overlay" class="overlay"></div> 
+ <div id="popup" class="popup"> 
+        <table cellpadding="0" cellspacing="0" class="popuptable">
+            <tr class="crftreetopbg">
+                <td style="height:25px" align="right"><a href="#"><img src="Images/close.png" border="0" onclick="ClosePopup()"/></a>&nbsp;</td>
+            </tr>
+            <tr>
+                <td><iframe id="ifrmPopup" frameborder="0" scrolling="auto"></iframe></td>
+            </tr>
+            <tr class="crfTDLineStyle" style="height:10px">
+            <td></td>
+            </tr>
+        </table>
+    </div>
+        <div id="tooltipper" style="display:none" class="tooltip"></div>    
+    </form>
+</body>
+</html>

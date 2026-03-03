@@ -1,0 +1,13 @@
+﻿<?xml version="1.0" encoding="utf-8" ?> 
+<RightFaxServerSettings>
+	<FaxServer>SATYA</FaxServer>
+	<AuthorizationUserId>ADMINISTRATOR</AuthorizationUserId>
+	<AuthorizationPassword></AuthorizationPassword>
+	<FromName>Acceliant</FromName>
+	<FromFaxNumber>00914424616770</FromFaxNumber>
+	<HasCoverSheet>True</HasCoverSheet>
+  <TRIALNAMES>Trial5</TRIALNAMES>
+  <ATTEMPTS>3</ATTEMPTS>
+  <DATABASE>ORACLE</DATABASE>
+  <connectionString>User ID=CTAdmin;Data Source=newdb70;Password=raja</connectionString>
+</RightFaxServerSettings>

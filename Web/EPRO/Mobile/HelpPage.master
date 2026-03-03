@@ -1,0 +1,75 @@
+﻿<%@ Master Language="C#" AutoEventWireup="true" Inherits="Acceliant.EPRO.Mobile.Mobile_HelpPage" Codebehind="HelpPage.master.cs" %>
+
+<!DOCTYPE html PUBLIC "-//W3C//DTD XHTML 1.0 Transitional//EN" "http://www.w3.org/TR/xhtml1/DTD/xhtml1-transitional.dtd">
+
+<html xmlns="http://www.w3.org/1999/xhtml">
+<head runat="server">
+    <title></title>
+     <link type="text/css" href="../Styles/Mobile.css" rel="stylesheet" />
+    <meta name="viewport" content="width=device-width,initial-scale=1.0"/> 
+    <asp:ContentPlaceHolder id="HeadContent" runat="server">
+    </asp:ContentPlaceHolder>
+</head>
+<body id="MainTbl" runat="server">
+<form id="form1" runat="server">
+    <table  class="MobileLayOut-page" cellpadding="0" cellspacing="0">
+        <tr class="header">
+            <td class="mobile-title">
+            <asp:Label ID="lblErrorMsg" runat="server"></asp:Label>
+                <table width="100%" cellpadding="0" cellspacing="0">
+                    <tr>
+                     <td align="left">
+                      <asp:Image ID="imgTrianzLogo" ImageAlign="Middle" ImageUrl="Images/trianz-logo-mobile.png" runat="server" />&nbsp;&nbsp;
+                      <asp:Image ID="imgAcceliantLogo" ImageAlign="Middle" ImageUrl="Images/acceliant-logo-mobile.png" runat="server" />
+                    </td>
+                    <%-- <td class="loginDisplay" align="right">
+                        <asp:LoginView ID="lvDefault" runat="server" EnableViewState="false">
+                            <AnonymousTemplate>
+                            [ <a href="../Mobile/Login.aspx?TrialName=<%=Request.QueryString["TrialName"]%>&ReturnUrl=Home.aspx">Log In</a>]
+                            </AnonymousTemplate>
+                            <LoggedInTemplate>
+                            Welcome <asp:LoginName ID="HeadLoginName" runat="server" />
+                            ! [<asp:LoginStatus ID="HeadLoginStatus" runat="server" LogoutAction="Redirect" OnLoggingOut="LoggingOut_Click"  LogoutText="Log Out"/>]
+                            </LoggedInTemplate>
+                        </asp:LoginView>                            
+                    </td>--%>
+                </tr>
+            </table>
+</td>
+</tr>
+<tr>
+ <td>
+ <div class="clear hideSkiplink-mobile menu-mobile">
+       <%-- <table width="100%" cellpadding="0" cellspacing="0">
+        <tr>
+        <td>
+                 <asp:Menu ID="NavigationMenu" runat="server" CssClass="menu" EnableViewState="true"
+                    IncludeStyleBlock="false" Orientation="Horizontal"></asp:Menu>
+        </td>
+        <td align="right">
+                <asp:DropDownList ID="drpdnlLanguage"  runat="server" 
+                CssClass="EPRODropDownBox" AutoPostBack="true"
+                OnSelectedIndexChanged="drpdnlLanguage_SelectedIndexChanged"></asp:DropDownList>
+        </td>
+        </tr>
+     </table>--%>
+     </div>
+ </td>
+</tr>
+<tr>
+ <td id="tdMobileBody" class="mobile-body" runat="server">
+    <asp:ContentPlaceHolder ID="MainContent"  runat="server">
+        </asp:ContentPlaceHolder>
+</td>
+</tr>
+<tr class="footer">
+<td>
+    <center>
+            @ 2010 All Rights Reserved | Trianz
+    </center>
+</td>
+</tr>
+</table>
+     </form>
+</body>
+</html>

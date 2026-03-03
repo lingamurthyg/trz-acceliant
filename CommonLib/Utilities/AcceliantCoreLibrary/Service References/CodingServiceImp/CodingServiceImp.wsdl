@@ -1,0 +1,323 @@
+<?xml version="1.0" encoding="utf-8"?>
+<wsdl:definitions xmlns:wsap="http://schemas.xmlsoap.org/ws/2004/08/addressing/policy" xmlns:wsa10="http://www.w3.org/2005/08/addressing" xmlns:tns="http://tempuri.org/" xmlns:msc="http://schemas.microsoft.com/ws/2005/12/wsdl/contract" xmlns:soapenc="http://schemas.xmlsoap.org/soap/encoding/" xmlns:wsx="http://schemas.xmlsoap.org/ws/2004/09/mex" xmlns:wsp="http://schemas.xmlsoap.org/ws/2004/09/policy" xmlns:wsam="http://www.w3.org/2007/05/addressing/metadata" xmlns:wsa="http://schemas.xmlsoap.org/ws/2004/08/addressing" xmlns:wsaw="http://www.w3.org/2006/05/addressing/wsdl" xmlns:soap="http://schemas.xmlsoap.org/wsdl/soap/" xmlns:soap12="http://schemas.xmlsoap.org/wsdl/soap12/" xmlns:wsu="http://docs.oasis-open.org/wss/2004/01/oasis-200401-wss-wssecurity-utility-1.0.xsd" xmlns:xsd="http://www.w3.org/2001/XMLSchema" name="CodingServiceImp" targetNamespace="http://tempuri.org/" xmlns:wsdl="http://schemas.xmlsoap.org/wsdl/">
+  <wsdl:types>
+    <xsd:schema targetNamespace="http://tempuri.org/Imports">
+      <xsd:import schemaLocation="http://172.16.63.15/TestService/CodingServiceImp.svc?xsd=xsd0" namespace="http://tempuri.org/" />
+      <xsd:import schemaLocation="http://172.16.63.15/TestService/CodingServiceImp.svc?xsd=xsd1" namespace="http://schemas.microsoft.com/2003/10/Serialization/" />
+    </xsd:schema>
+  </wsdl:types>
+  <wsdl:message name="ICodingServiceImp_AcceptTerm_InputMessage">
+    <wsdl:part name="parameters" element="tns:AcceptTerm" />
+  </wsdl:message>
+  <wsdl:message name="ICodingServiceImp_AcceptTerm_OutputMessage">
+    <wsdl:part name="parameters" element="tns:AcceptTermResponse" />
+  </wsdl:message>
+  <wsdl:message name="ICodingServiceImp_DeleteCodingJob_InputMessage">
+    <wsdl:part name="parameters" element="tns:DeleteCodingJob" />
+  </wsdl:message>
+  <wsdl:message name="ICodingServiceImp_DeleteCodingJob_OutputMessage">
+    <wsdl:part name="parameters" element="tns:DeleteCodingJobResponse" />
+  </wsdl:message>
+  <wsdl:message name="ICodingServiceImp_GetAuditTrail_InputMessage">
+    <wsdl:part name="parameters" element="tns:GetAuditTrail" />
+  </wsdl:message>
+  <wsdl:message name="ICodingServiceImp_GetAuditTrail_OutputMessage">
+    <wsdl:part name="parameters" element="tns:GetAuditTrailResponse" />
+  </wsdl:message>
+  <wsdl:message name="ICodingServiceImp_GetCodingJobStatus_InputMessage">
+    <wsdl:part name="parameters" element="tns:GetCodingJobStatus" />
+  </wsdl:message>
+  <wsdl:message name="ICodingServiceImp_GetCodingJobStatus_OutputMessage">
+    <wsdl:part name="parameters" element="tns:GetCodingJobStatusResponse" />
+  </wsdl:message>
+  <wsdl:message name="ICodingServiceImp_GetDictionarySearchUI_InputMessage">
+    <wsdl:part name="parameters" element="tns:GetDictionarySearchUI" />
+  </wsdl:message>
+  <wsdl:message name="ICodingServiceImp_GetDictionarySearchUI_OutputMessage">
+    <wsdl:part name="parameters" element="tns:GetDictionarySearchUIResponse" />
+  </wsdl:message>
+  <wsdl:message name="ICodingServiceImp_GetDictionaryTerms_InputMessage">
+    <wsdl:part name="parameters" element="tns:GetDictionaryTerms" />
+  </wsdl:message>
+  <wsdl:message name="ICodingServiceImp_GetDictionaryTerms_OutputMessage">
+    <wsdl:part name="parameters" element="tns:GetDictionaryTermsResponse" />
+  </wsdl:message>
+  <wsdl:message name="ICodingServiceImp_GetExportStructure_InputMessage">
+    <wsdl:part name="parameters" element="tns:GetExportStructure" />
+  </wsdl:message>
+  <wsdl:message name="ICodingServiceImp_GetExportStructure_OutputMessage">
+    <wsdl:part name="parameters" element="tns:GetExportStructureResponse" />
+  </wsdl:message>
+  <wsdl:message name="ICodingServiceImp_GetProtocolTermList_InputMessage">
+    <wsdl:part name="parameters" element="tns:GetProtocolTermList" />
+  </wsdl:message>
+  <wsdl:message name="ICodingServiceImp_GetProtocolTermList_OutputMessage">
+    <wsdl:part name="parameters" element="tns:GetProtocolTermListResponse" />
+  </wsdl:message>
+  <wsdl:message name="ICodingServiceImp_GetSuggestion_InputMessage">
+    <wsdl:part name="parameters" element="tns:GetSuggestion" />
+  </wsdl:message>
+  <wsdl:message name="ICodingServiceImp_GetSuggestion_OutputMessage">
+    <wsdl:part name="parameters" element="tns:GetSuggestionResponse" />
+  </wsdl:message>
+  <wsdl:message name="ICodingServiceImp_RejectTerm_InputMessage">
+    <wsdl:part name="parameters" element="tns:RejectTerm" />
+  </wsdl:message>
+  <wsdl:message name="ICodingServiceImp_RejectTerm_OutputMessage">
+    <wsdl:part name="parameters" element="tns:RejectTermResponse" />
+  </wsdl:message>
+  <wsdl:message name="ICodingServiceImp_UpdateCodingStatus_InputMessage">
+    <wsdl:part name="parameters" element="tns:UpdateCodingStatus" />
+  </wsdl:message>
+  <wsdl:message name="ICodingServiceImp_UpdateCodingStatus_OutputMessage">
+    <wsdl:part name="parameters" element="tns:UpdateCodingStatusResponse" />
+  </wsdl:message>
+  <wsdl:message name="ICodingServiceImp_SubmitCodingJob_InputMessage">
+    <wsdl:part name="parameters" element="tns:SubmitCodingJob" />
+  </wsdl:message>
+  <wsdl:message name="ICodingServiceImp_SubmitCodingJob_OutputMessage">
+    <wsdl:part name="parameters" element="tns:SubmitCodingJobResponse" />
+  </wsdl:message>
+  <wsdl:message name="ICodingServiceImp_GetSearchDictionaryTerms_InputMessage">
+    <wsdl:part name="parameters" element="tns:GetSearchDictionaryTerms" />
+  </wsdl:message>
+  <wsdl:message name="ICodingServiceImp_GetSearchDictionaryTerms_OutputMessage">
+    <wsdl:part name="parameters" element="tns:GetSearchDictionaryTermsResponse" />
+  </wsdl:message>
+  <wsdl:message name="ICodingServiceImp_QuickAcceptTerm_InputMessage">
+    <wsdl:part name="parameters" element="tns:QuickAcceptTerm" />
+  </wsdl:message>
+  <wsdl:message name="ICodingServiceImp_QuickAcceptTerm_OutputMessage">
+    <wsdl:part name="parameters" element="tns:QuickAcceptTermResponse" />
+  </wsdl:message>
+  <wsdl:message name="ICodingServiceImp_GetDictionaryList_InputMessage">
+    <wsdl:part name="parameters" element="tns:GetDictionaryList" />
+  </wsdl:message>
+  <wsdl:message name="ICodingServiceImp_GetDictionaryList_OutputMessage">
+    <wsdl:part name="parameters" element="tns:GetDictionaryListResponse" />
+  </wsdl:message>
+  <wsdl:message name="ICodingServiceImp_GetExportDetails_InputMessage">
+    <wsdl:part name="parameters" element="tns:GetExportDetails" />
+  </wsdl:message>
+  <wsdl:message name="ICodingServiceImp_GetExportDetails_OutputMessage">
+    <wsdl:part name="parameters" element="tns:GetExportDetailsResponse" />
+  </wsdl:message>
+  <wsdl:portType name="ICodingServiceImp">
+    <wsdl:operation name="AcceptTerm">
+      <wsdl:input wsaw:Action="http://tempuri.org/ICodingServiceImp/AcceptTerm" message="tns:ICodingServiceImp_AcceptTerm_InputMessage" />
+      <wsdl:output wsaw:Action="http://tempuri.org/ICodingServiceImp/AcceptTermResponse" message="tns:ICodingServiceImp_AcceptTerm_OutputMessage" />
+    </wsdl:operation>
+    <wsdl:operation name="DeleteCodingJob">
+      <wsdl:input wsaw:Action="http://tempuri.org/ICodingServiceImp/DeleteCodingJob" message="tns:ICodingServiceImp_DeleteCodingJob_InputMessage" />
+      <wsdl:output wsaw:Action="http://tempuri.org/ICodingServiceImp/DeleteCodingJobResponse" message="tns:ICodingServiceImp_DeleteCodingJob_OutputMessage" />
+    </wsdl:operation>
+    <wsdl:operation name="GetAuditTrail">
+      <wsdl:input wsaw:Action="http://tempuri.org/ICodingServiceImp/GetAuditTrail" message="tns:ICodingServiceImp_GetAuditTrail_InputMessage" />
+      <wsdl:output wsaw:Action="http://tempuri.org/ICodingServiceImp/GetAuditTrailResponse" message="tns:ICodingServiceImp_GetAuditTrail_OutputMessage" />
+    </wsdl:operation>
+    <wsdl:operation name="GetCodingJobStatus">
+      <wsdl:input wsaw:Action="http://tempuri.org/ICodingServiceImp/GetCodingJobStatus" message="tns:ICodingServiceImp_GetCodingJobStatus_InputMessage" />
+      <wsdl:output wsaw:Action="http://tempuri.org/ICodingServiceImp/GetCodingJobStatusResponse" message="tns:ICodingServiceImp_GetCodingJobStatus_OutputMessage" />
+    </wsdl:operation>
+    <wsdl:operation name="GetDictionarySearchUI">
+      <wsdl:input wsaw:Action="http://tempuri.org/ICodingServiceImp/GetDictionarySearchUI" message="tns:ICodingServiceImp_GetDictionarySearchUI_InputMessage" />
+      <wsdl:output wsaw:Action="http://tempuri.org/ICodingServiceImp/GetDictionarySearchUIResponse" message="tns:ICodingServiceImp_GetDictionarySearchUI_OutputMessage" />
+    </wsdl:operation>
+    <wsdl:operation name="GetDictionaryTerms">
+      <wsdl:input wsaw:Action="http://tempuri.org/ICodingServiceImp/GetDictionaryTerms" message="tns:ICodingServiceImp_GetDictionaryTerms_InputMessage" />
+      <wsdl:output wsaw:Action="http://tempuri.org/ICodingServiceImp/GetDictionaryTermsResponse" message="tns:ICodingServiceImp_GetDictionaryTerms_OutputMessage" />
+    </wsdl:operation>
+    <wsdl:operation name="GetExportStructure">
+      <wsdl:input wsaw:Action="http://tempuri.org/ICodingServiceImp/GetExportStructure" message="tns:ICodingServiceImp_GetExportStructure_InputMessage" />
+      <wsdl:output wsaw:Action="http://tempuri.org/ICodingServiceImp/GetExportStructureResponse" message="tns:ICodingServiceImp_GetExportStructure_OutputMessage" />
+    </wsdl:operation>
+    <wsdl:operation name="GetProtocolTermList">
+      <wsdl:input wsaw:Action="http://tempuri.org/ICodingServiceImp/GetProtocolTermList" message="tns:ICodingServiceImp_GetProtocolTermList_InputMessage" />
+      <wsdl:output wsaw:Action="http://tempuri.org/ICodingServiceImp/GetProtocolTermListResponse" message="tns:ICodingServiceImp_GetProtocolTermList_OutputMessage" />
+    </wsdl:operation>
+    <wsdl:operation name="GetSuggestion">
+      <wsdl:input wsaw:Action="http://tempuri.org/ICodingServiceImp/GetSuggestion" message="tns:ICodingServiceImp_GetSuggestion_InputMessage" />
+      <wsdl:output wsaw:Action="http://tempuri.org/ICodingServiceImp/GetSuggestionResponse" message="tns:ICodingServiceImp_GetSuggestion_OutputMessage" />
+    </wsdl:operation>
+    <wsdl:operation name="RejectTerm">
+      <wsdl:input wsaw:Action="http://tempuri.org/ICodingServiceImp/RejectTerm" message="tns:ICodingServiceImp_RejectTerm_InputMessage" />
+      <wsdl:output wsaw:Action="http://tempuri.org/ICodingServiceImp/RejectTermResponse" message="tns:ICodingServiceImp_RejectTerm_OutputMessage" />
+    </wsdl:operation>
+    <wsdl:operation name="UpdateCodingStatus">
+      <wsdl:input wsaw:Action="http://tempuri.org/ICodingServiceImp/UpdateCodingStatus" message="tns:ICodingServiceImp_UpdateCodingStatus_InputMessage" />
+      <wsdl:output wsaw:Action="http://tempuri.org/ICodingServiceImp/UpdateCodingStatusResponse" message="tns:ICodingServiceImp_UpdateCodingStatus_OutputMessage" />
+    </wsdl:operation>
+    <wsdl:operation name="SubmitCodingJob">
+      <wsdl:input wsaw:Action="http://tempuri.org/ICodingServiceImp/SubmitCodingJob" message="tns:ICodingServiceImp_SubmitCodingJob_InputMessage" />
+      <wsdl:output wsaw:Action="http://tempuri.org/ICodingServiceImp/SubmitCodingJobResponse" message="tns:ICodingServiceImp_SubmitCodingJob_OutputMessage" />
+    </wsdl:operation>
+    <wsdl:operation name="GetSearchDictionaryTerms">
+      <wsdl:input wsaw:Action="http://tempuri.org/ICodingServiceImp/GetSearchDictionaryTerms" message="tns:ICodingServiceImp_GetSearchDictionaryTerms_InputMessage" />
+      <wsdl:output wsaw:Action="http://tempuri.org/ICodingServiceImp/GetSearchDictionaryTermsResponse" message="tns:ICodingServiceImp_GetSearchDictionaryTerms_OutputMessage" />
+    </wsdl:operation>
+    <wsdl:operation name="QuickAcceptTerm">
+      <wsdl:input wsaw:Action="http://tempuri.org/ICodingServiceImp/QuickAcceptTerm" message="tns:ICodingServiceImp_QuickAcceptTerm_InputMessage" />
+      <wsdl:output wsaw:Action="http://tempuri.org/ICodingServiceImp/QuickAcceptTermResponse" message="tns:ICodingServiceImp_QuickAcceptTerm_OutputMessage" />
+    </wsdl:operation>
+    <wsdl:operation name="GetDictionaryList">
+      <wsdl:input wsaw:Action="http://tempuri.org/ICodingServiceImp/GetDictionaryList" message="tns:ICodingServiceImp_GetDictionaryList_InputMessage" />
+      <wsdl:output wsaw:Action="http://tempuri.org/ICodingServiceImp/GetDictionaryListResponse" message="tns:ICodingServiceImp_GetDictionaryList_OutputMessage" />
+    </wsdl:operation>
+    <wsdl:operation name="GetExportDetails">
+      <wsdl:input wsaw:Action="http://tempuri.org/ICodingServiceImp/GetExportDetails" message="tns:ICodingServiceImp_GetExportDetails_InputMessage" />
+      <wsdl:output wsaw:Action="http://tempuri.org/ICodingServiceImp/GetExportDetailsResponse" message="tns:ICodingServiceImp_GetExportDetails_OutputMessage" />
+    </wsdl:operation>
+  </wsdl:portType>
+  <wsdl:binding name="BasicHttpBinding_ICodingServiceImp" type="tns:ICodingServiceImp">
+    <soap:binding transport="http://schemas.xmlsoap.org/soap/http" />
+    <wsdl:operation name="AcceptTerm">
+      <soap:operation soapAction="http://tempuri.org/ICodingServiceImp/AcceptTerm" style="document" />
+      <wsdl:input>
+        <soap:body use="literal" />
+      </wsdl:input>
+      <wsdl:output>
+        <soap:body use="literal" />
+      </wsdl:output>
+    </wsdl:operation>
+    <wsdl:operation name="DeleteCodingJob">
+      <soap:operation soapAction="http://tempuri.org/ICodingServiceImp/DeleteCodingJob" style="document" />
+      <wsdl:input>
+        <soap:body use="literal" />
+      </wsdl:input>
+      <wsdl:output>
+        <soap:body use="literal" />
+      </wsdl:output>
+    </wsdl:operation>
+    <wsdl:operation name="GetAuditTrail">
+      <soap:operation soapAction="http://tempuri.org/ICodingServiceImp/GetAuditTrail" style="document" />
+      <wsdl:input>
+        <soap:body use="literal" />
+      </wsdl:input>
+      <wsdl:output>
+        <soap:body use="literal" />
+      </wsdl:output>
+    </wsdl:operation>
+    <wsdl:operation name="GetCodingJobStatus">
+      <soap:operation soapAction="http://tempuri.org/ICodingServiceImp/GetCodingJobStatus" style="document" />
+      <wsdl:input>
+        <soap:body use="literal" />
+      </wsdl:input>
+      <wsdl:output>
+        <soap:body use="literal" />
+      </wsdl:output>
+    </wsdl:operation>
+    <wsdl:operation name="GetDictionarySearchUI">
+      <soap:operation soapAction="http://tempuri.org/ICodingServiceImp/GetDictionarySearchUI" style="document" />
+      <wsdl:input>
+        <soap:body use="literal" />
+      </wsdl:input>
+      <wsdl:output>
+        <soap:body use="literal" />
+      </wsdl:output>
+    </wsdl:operation>
+    <wsdl:operation name="GetDictionaryTerms">
+      <soap:operation soapAction="http://tempuri.org/ICodingServiceImp/GetDictionaryTerms" style="document" />
+      <wsdl:input>
+        <soap:body use="literal" />
+      </wsdl:input>
+      <wsdl:output>
+        <soap:body use="literal" />
+      </wsdl:output>
+    </wsdl:operation>
+    <wsdl:operation name="GetExportStructure">
+      <soap:operation soapAction="http://tempuri.org/ICodingServiceImp/GetExportStructure" style="document" />
+      <wsdl:input>
+        <soap:body use="literal" />
+      </wsdl:input>
+      <wsdl:output>
+        <soap:body use="literal" />
+      </wsdl:output>
+    </wsdl:operation>
+    <wsdl:operation name="GetProtocolTermList">
+      <soap:operation soapAction="http://tempuri.org/ICodingServiceImp/GetProtocolTermList" style="document" />
+      <wsdl:input>
+        <soap:body use="literal" />
+      </wsdl:input>
+      <wsdl:output>
+        <soap:body use="literal" />
+      </wsdl:output>
+    </wsdl:operation>
+    <wsdl:operation name="GetSuggestion">
+      <soap:operation soapAction="http://tempuri.org/ICodingServiceImp/GetSuggestion" style="document" />
+      <wsdl:input>
+        <soap:body use="literal" />
+      </wsdl:input>
+      <wsdl:output>
+        <soap:body use="literal" />
+      </wsdl:output>
+    </wsdl:operation>
+    <wsdl:operation name="RejectTerm">
+      <soap:operation soapAction="http://tempuri.org/ICodingServiceImp/RejectTerm" style="document" />
+      <wsdl:input>
+        <soap:body use="literal" />
+      </wsdl:input>
+      <wsdl:output>
+        <soap:body use="literal" />
+      </wsdl:output>
+    </wsdl:operation>
+    <wsdl:operation name="UpdateCodingStatus">
+      <soap:operation soapAction="http://tempuri.org/ICodingServiceImp/UpdateCodingStatus" style="document" />
+      <wsdl:input>
+        <soap:body use="literal" />
+      </wsdl:input>
+      <wsdl:output>
+        <soap:body use="literal" />
+      </wsdl:output>
+    </wsdl:operation>
+    <wsdl:operation name="SubmitCodingJob">
+      <soap:operation soapAction="http://tempuri.org/ICodingServiceImp/SubmitCodingJob" style="document" />
+      <wsdl:input>
+        <soap:body use="literal" />
+      </wsdl:input>
+      <wsdl:output>
+        <soap:body use="literal" />
+      </wsdl:output>
+    </wsdl:operation>
+    <wsdl:operation name="GetSearchDictionaryTerms">
+      <soap:operation soapAction="http://tempuri.org/ICodingServiceImp/GetSearchDictionaryTerms" style="document" />
+      <wsdl:input>
+        <soap:body use="literal" />
+      </wsdl:input>
+      <wsdl:output>
+        <soap:body use="literal" />
+      </wsdl:output>
+    </wsdl:operation>
+    <wsdl:operation name="QuickAcceptTerm">
+      <soap:operation soapAction="http://tempuri.org/ICodingServiceImp/QuickAcceptTerm" style="document" />
+      <wsdl:input>
+        <soap:body use="literal" />
+      </wsdl:input>
+      <wsdl:output>
+        <soap:body use="literal" />
+      </wsdl:output>
+    </wsdl:operation>
+    <wsdl:operation name="GetDictionaryList">
+      <soap:operation soapAction="http://tempuri.org/ICodingServiceImp/GetDictionaryList" style="document" />
+      <wsdl:input>
+        <soap:body use="literal" />
+      </wsdl:input>
+      <wsdl:output>
+        <soap:body use="literal" />
+      </wsdl:output>
+    </wsdl:operation>
+    <wsdl:operation name="GetExportDetails">
+      <soap:operation soapAction="http://tempuri.org/ICodingServiceImp/GetExportDetails" style="document" />
+      <wsdl:input>
+        <soap:body use="literal" />
+      </wsdl:input>
+      <wsdl:output>
+        <soap:body use="literal" />
+      </wsdl:output>
+    </wsdl:operation>
+  </wsdl:binding>
+  <wsdl:service name="CodingServiceImp">
+    <wsdl:port name="BasicHttpBinding_ICodingServiceImp" binding="tns:BasicHttpBinding_ICodingServiceImp">
+      <soap:address location="http://172.16.63.15/TestService/CodingServiceImp.svc" />
+    </wsdl:port>
+  </wsdl:service>
+</wsdl:definitions>

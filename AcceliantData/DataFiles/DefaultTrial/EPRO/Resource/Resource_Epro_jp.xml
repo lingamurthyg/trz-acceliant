@@ -1,0 +1,288 @@
+﻿<AcceliantEproResource>
+  <!--MENU'S-->
+  <Resource ID="RES_MENU_HOME" Value="トップ" Description=""/>
+  <Resource ID="RES_MENU_PATIENT" Value="患者の" Description=""/>
+  <Resource ID="RES_MENU_VISITS" Value="訪問" Description=""/>
+  <Resource ID="RES_MENU_MESSAGES" Value="メッセージ" Description=""/>
+  <Resource ID="RES_MENU_SUBJREGISTRATION" Value="患者登録" Description=""/>
+  <Resource ID="RES_MENU_FAQ" Value="よくある質問" Description=""/>
+  <Resource ID="RES_MENU_CONTACTUS" Value="お問い合わせ" Description=""/>
+  <Resource ID="RES_MENU_DASHBOARD" Value="ダッシュボード" Description=""/>
+  <Resource ID="RES_MENU_CHMGPWD" Value="パスワードを変更する" Description=""/>
+  <Resource ID="RES_MENU_REPORTS" Value="レポート" Description=""/>
+  <Resource ID="RES_MENU_SUBJFAQ" Value="患者FAQ" Description=""/>
+  <Resource ID="RES_MENU_PROVIDERFAQ" Value="プロバイダーFAQ" Description=""/>
+  <Resource ID="RES_MENU_ADMIN" Value="管理者" Description=""/>
+  <Resource ID="RES_MENU_MNGEXTLINKS" Value="ExternalLinksを管理する" Description=""/>
+  <Resource ID="RES_MENU_CHNGSECQUESTION" Value="秘密の質問を変更します。" Description=""/>
+
+
+  <!--HOME Page [Label strings ]-->
+  <Resource ID="RES_LBL_EXTERNALLINKS" Value="外部リンク" Description=""/>
+  <Resource ID="RES_LBL_HOWDOI" Value="困ったときは？" Description=""/>
+  <Resource ID="RES_LBL_RELATEDDOCS" Value="関連ドキュメント" Description=""/>
+  <Resource ID="RES_LBL_RELATEDVIDEOS" Value="関連する動画" Description=""/>
+  <Resource ID="RES_LBL_REGISTER" Value="登録" Description=""/>
+  <Resource ID="RES_LBL_CONTACTHELPDESK" Value="ヘルプデスクにお問い合わせください" Description=""/>
+  <Resource ID="RES_LBL_CHNGPROFILE" Value="マイプロフィールを変更する" Description=""/>
+  <Resource ID="RES_LBL_CHNGPWDINHOME" Value="パスワードを変更する" Description=""/>
+
+  <Resource ID="RES_LBL_LOGIN" Value="ログイン" Description=""/>
+  <Resource ID="RES_LBL_HELP" Value="ヘルプ" Description=""/>
+  <Resource ID="RES_LBL_WELCOME" Value="ようこそ" Description=""/>
+  <Resource ID="RES_LBL_ALLRIGHTSRESERVED" Value="2010すべての権利予約|プライバシー＆セキュリティーに対する声明|1024x768解像度でベスト閲覧" Description=""/>
+  <Resource ID="RES_LBL_LOGOUT" Value="ログアウト" Description=""/>
+
+  <!--Subject Registration Page [Label strings ]-->
+  <Resource ID="RES_LBL_FIRSTNAME" Value="最初の名前" Description="ラベル名の入力を求めるプロンプトが表示"/>
+  <Resource ID="RES_LBL_LASTNAME" Value="最後の名前" Description="ラベル名の入力を求めるプロンプトが表示"/>
+  <Resource ID="RES_LBL_INITIAL" Value="初期" Description="ラベル名の入力を求めるプロンプトが表示"/>
+  <Resource ID="RES_LBL_HINTFORMAND" Value="必須項目はと表示されています" Description=""/>
+  <Resource ID="RES_LBL_SUBJ_REGSTRN" Value="患者登録" Description=""/>
+  <Resource ID="RES_LBL_ADDRESS" Value="住所" Description=""/>
+  <Resource ID="RES_LBL_ALTADDRESS" Value="代替アドレス" Description=""/>
+  <Resource ID="RES_LBL_CITY" Value="市" Description=""/>
+  <Resource ID="RES_LBL_STATE" Value="の状態" Description=""/>
+  <Resource ID="RES_LBL_ZIP" Value="ZIP" Description=""/>
+  <Resource ID="RES_LBL_HOMEPHONE" Value="ホーム - 電話番号" Description=""/>
+  <Resource ID="RES_LBL_WORKPHONE" Value="仕事、電話" Description=""/>
+  <Resource ID="RES_LBL_MOBILE" Value="モバイル" Description=""/>
+  <Resource ID="RES_LBL_PREFMSGMOBILE" Value="優先メッセージの電話番号" Description=""/>
+  <Resource ID="RES_LBL_SSN" Value="SSN" Description=""/>
+  <Resource ID="RES_LBL_EMAIL" Value="電子メール ID" Description=""/>
+  <Resource ID="RES_LBL_DOB" Value="誕生日" Description=""/>
+  <Resource ID="RES_LBL_MARITALSTATUS" Value="結婚歴" Description=""/>
+  <Resource ID="RES_LBL_GENDER" Value="性別" Description=""/>
+  <Resource ID="RES_LBL_SITE" Value="サイト" Description=""/>
+  <Resource ID="RES_BTN_SAVE" Value="保存" Description=""/>
+  <Resource ID="RES_BTN_CANCEL" Value="キャンセル" Description=""/>
+  <Resource ID="RES_LBL_PREF_NOOFQUESTIONS" Value="質問の好ましい号は、訪問フォームに表示されます" Description=""/>
+  <Resource ID="RES_MSG_SELECTHYPHEN" Value="- 選択 - " Description=""/>
+  <Resource ID="RES_MSG_SINGLE" Value="シングル" Description=""/>
+  <Resource ID="RES_MSG_MARRIED" Value="結婚した" Description=""/>
+  <Resource ID="RES_MSG_MALE" Value="男性" Description=""/>
+  <Resource ID="RES_MSG_FEMALE" Value="メス" Description=""/>
+  <Resource ID="RES_VALMSG_ISREQUIRED" Value="必要です。" Description=""/>
+  <!--Validation Messages -->
+  <Resource ID="RES_VALMSG_ACCEPTTC" Value="利用規約に同意してください。" Description=""/>
+  <Resource ID="RES_VALMSG_REQ_MOBILENUMBER" Value="携帯電話番号が必要です。" Description=""/>
+  <Resource ID="RES_VALMSG_MOBILENUMBER" Value="携帯電話番号は数字だけが含まれている必要があります。" Description=""/>
+  <Resource ID="RES_VALMSG_REQ_MAIL" Value="メールIDが必要です。" Description=""/>
+  <Resource ID="RES_VALMSG_MAIL" Value="有効なMailIDを入力してください。" Description=""/>
+  <Resource ID="RES_VALMSG_REQ_SITE" Value="サイトが必要です。" Description=""/>
+  <Resource ID="RES_VALMSG_REQ_TRIAL" Value="トライアルの名前が必要です" Description=""/>
+  <Resource ID="RES_VALMSG_REQ_USERNAME" Value="ユーザー名が必要です。" Description=""/>
+  <Resource ID="RES_ERRMSG_SUBJREG" Value="登録が失敗しました。もう一度やり直してください。" Description=""/>
+
+  <Resource ID="RES_VALMSG_REQ_LASTNAMEALPHBETS" Value="姓はアルファベットが含まれている必要があります。" Description=""/>
+  <Resource ID="RES_VALMSG_REQ_LASTNAMEREQ" Value="最後の名前が必要です" Description=""/>
+  <Resource ID="RES_VALMSG_REQ_FIRSTNAMEALPHBETS" Value="最初の名前はアルファベットが含まれている必要があります。" Description=""/>
+  <Resource ID="RES_VALMSG_REQ_FIRSTNAMEREQ" Value="最初の名前が必要です。" Description=""/>
+  <Resource ID="RES_VALMSG_INITIALALPHBETS" Value="初期は、アルファベットが含まれている必要があります。" Description=""/>
+  <Resource ID="RES_VALMSG_CITYALPHBETS" Value="都市はアルファベットが含まれている必要があります。" Description=""/>
+  <Resource ID="RES_VALMSG_STATEALPHBETS" Value="状態は、アルファベットが含まれている必要があります。" Description=""/>
+  <Resource ID="RES_VALMSG_ZIP" Value="Zipは唯一alphanumaricを含めると​​すべき" Description=""/>
+  <Resource ID="RES_VALMSG_HOMEPHONE" Value="自宅の電話番号だけを含んでおり、必要 - " Description=""/>
+  <Resource ID="RES_VALMSG_WORKPHONE" Value="勤務先の電話だけalphanumaricを含めると​​すべき - " Description=""/>
+  <Resource ID="RES_VALMSG_PREFMSGPHONE" Value="優先メッセージの電話は番号のみが含まれている必要があります。" Description=""/>
+  <Resource ID="RES_VALMSG_SSN" Value="SSNは、数字のみが含まれている必要があります。" Description=""/>
+  <Resource ID="RES_VALMSG_DATEFORMAT_DDMMMYYYY" Value="DD- MMM- YYYYの形式で日付を入力してください。" Description=""/>
+  <Resource ID="RES_VALMSG_DOBFUTEDATE" Value="誕生日は、将来の日付であってはならない。" Description=""/>
+  <Resource ID="RES_VALMSG_NOOFQUESTIONINNUMBER" Value="質問の好ましい号は、数字のみが含まれている必要が訪問のフォームに表示されます。" Description=""/>
+
+
+  <!--Registration Confirmation Page-->
+  <Resource ID="RES_MSG_REGISTRATION_CONFIRMATION" Value="あなたが正常に患者として登録されています。 EPROシステムはEPROログインはご登録のメールIDにcredentails送信されます。" Description=""/>
+
+  <!--Subject Info VIEW/EDIT Page [Label strings ]-->
+  <Resource ID="RES_LBL_SUBJDETAILS" Value="患者の詳細" Description=""/>
+  <Resource ID="RES_LBL_SUBJINFO" Value="患者人事情報" Description=""/>
+  <Resource ID="RES_LNK_EDIT" Value="編集" Description=""/>
+  <!--Validation Messages -->
+  <Resource ID="RES_ERRMSG_UPDATE" Value="アップデートに失敗しました。後でもう一度やり直してください。" Description=""/>
+  <Resource ID="RES_MSG_SUCCESS" Value="正常に更新。" Description=""/>
+  <Resource ID="RES_VALMSG_DATE" Value="MM/ DD/ YYの形式で日付を入力してください。" Description=""/>
+
+  <!--Login Page [Label strings ]-->
+  <Resource ID="RES_LBL_ACCINFO" Value="アカウント情報" Description=""/>
+  <Resource ID="RES_LBL_USERNAME" Value="ユーザー名：" Description=""/>
+  <Resource ID="RES_LBL_PWD" Value="パスワード：" Description=""/>
+  <Resource ID="RES_BTN_LOGIN" Value="ログイン" Description=""/>
+  <Resource ID="RES_LNK_FORGOTPWD" Value="パスワードを忘れた場合" Description=""/>
+  <Resource ID="RES_BTN_RESET" Value="リセット" Description=""/>
+  <Resource ID="RES_LBL_RESETINFO" Value="情報をリセットする" Description=""/>
+  <Resource ID="RES_LNK_REGISTER" Value="登録" Description=""/>
+  <Resource ID="RES_LBL_NOACC" Value="アカウントを持っていない場合。" Description=""/>
+  <!--Validation Messages -->
+  <Resource ID="RES_VALMSG_TRIALINQUERYSTRING" Value="クエリ文字列にTrialNameを提供してください" Description=""/>
+  <Resource ID="RES_VALMSG_USERNAME_REQ" Value="ユーザー名が必要です。" Description=""/>
+  <Resource ID="RES_VALMSG_PWD_REQ" Value="パスワードが必要です。" Description=""/>
+  <Resource ID="RES_MSG_SESSIONEXPIRED" Value="セッションの有効期限が切れています。もう一度ログインしてください。" Description=""/>
+  <Resource ID="RES_MSG_LOGINAGAIN" Value="もう一度ログインしてください。" Description=""/>
+  <Resource ID="RES_ERRMSG_USERANDPWD" Value="ユーザ名とパスワードを入力してください。" Description=""/>
+  <Resource ID="RES_ERRMSG_INVALIDENTRY" Value="不正なエントリ。ユーザ名とパスワードは大文字と小文字が区別されることに注意してください。" Description=""/>
+  <Resource ID="RES_ERRMSG_SUSPENDORINACTIVEUSER" Value="サスペンド/非アクティブユーザーがログインしようとした" Description=""/>
+  <Resource ID="RES_ERRMSG_SUSPENDORLOCKEDUSER" Value="ユーザーは、サスペンド/ログイン試行の失敗許容を越えた後にロック。ユーザーのロックを解除するためにヘルプデスクまでお問い合わせください。" Description=""/>
+  <Resource ID="RES_ERRMSG_NODATAFOUND" Value="データは/不正なユーザーが見つかりませんでした" Description=""/>
+  <Resource ID="RES_ERRMSG_DELETEDUSER" Value="一時停止/非アクティブユーザーがログインしようとした" Description=""/>
+
+  <!--Change Password Page [Label strings ]-->
+  <Resource ID="RES_LBL_CHNGPWD" Value="パスワードを変更する" Description=""/>
+  <Resource ID="RES_LBL_OLDPWD" Value="古いパスワード：" Description=""/>
+  <Resource ID="RES_LBL_NEWPWD" Value="新パスワード：" Description=""/>
+  <Resource ID="RES_LBL_CNFRMNEWPWD" Value="新しいパスワードの確認：" Description=""/>
+  <Resource ID="RES_LBL_SECRQUESTIONS" Value="秘密の質問" Description=""/>
+  <Resource ID="RES_LBL_SECRQUESTION1" Value="秘密の質問1？" Description=""/>
+  <Resource ID="RES_LBL_SECRANS1" Value="秘密の回答1" Description=""/>
+  <Resource ID="RES_LBL_SECRQUESTION2" Value="秘密の質問2？" Description=""/>
+  <Resource ID="RES_LBL_SECRANS2" Value="秘密の回答2" Description=""/>
+  <Resource ID="RES_LBL_CNHGSECRQUESTION" Value="秘密の質問を変更します。" Description=""/>
+  <Resource ID="RES_BTN_UPDATE" Value="更新" Description=""/>
+  <Resource ID="RES_BTN_NEXT" Value="次のページ" Description=""/>
+  <Resource ID="RES_BTN_PREV" Value="前のページ" Description=""/>
+  <Resource ID="RES_BTN_SUBMIT" Value="提出する" Description=""/>
+  <Resource ID="RES_CHK_AGREE" Value="同意する" Description=""/>
+  <Resource ID="RES_LBL_TERMSCOND" Value="利用規約" Description=""/>
+
+  <Resource ID="RES_MSG_PWDEXPIRED" Value="パスワードの有効期限が切れています。今それを変更してください。" Description=""/>
+  <Resource ID="RES_MSG_SECQUSTIONUPDATED" Value="成功した秘密の質問を更新しました。" Description=""/>
+  <Resource ID="RES_MSG_PWDEXPIRYWARNMSG" Value="パスワードは、＃日で期限が切れます。あなたは今それを変更しますか。"  Description=""/>
+  <Resource ID="RES_VALMSG_OLDPWDREQUIRED" Value="古いパスワードが必要です。" Description=""/>
+  <Resource ID="RES_VALMSG_PWDSHLDHAVNUMBER" Value="パスワードは、少なくとも一つの番号を持つ必要があります。" Description=""/>
+  <Resource ID="RES_VALMSG_OLDANDNEWPWDSHLDNTSAME" Value="古いパスワードと新しいパスワードが同じであってはならない。" Description=""/>
+  <Resource ID="RES_VALMSG_PWDWITHNUMBERS" Value="新しいパスワードは 6〜30文字の英数字が含まれている必要があります。特殊文字はピリオド（。）を除いて、許可され、アンダースコア（_）されていません。" Description=""/>
+  <Resource ID="RES_VALMSG_NEWPWDREQUIRED" Value="新しいパスワードが必要です。" Description=""/>
+  <Resource ID="RES_VALMSG_CONFIRMPWDSHLDMATCHWITHNEWPWD" Value="確認パスワードは新しいパスワードと一致しません。" Description=""/>
+  <Resource ID="RES_VALMSG_CONFIRMPWDREQUIRED" Value="確認の新しいパスワードが必要です。" Description=""/>
+  <Resource ID="RES_VALMSG_SECANSWERSREQUIRED" Value="秘密の答えはrequired.Thisがパスワードを忘れてしまった場合のパスワードのリセットに役立つです。" Description=""/>
+
+  <!--Patient Home Page [Label strings ]-->
+  <Resource ID="RES_LBL_NEWMESSAGES" Value="新しいメッセージ" Description=""/>
+  <Resource ID="RES_LBL_NONEWMESSAGES" Value="新しいメッセージはありません" Description=""/>
+  <Resource ID="RES_LBL_NOMESSAGES" Value="受信トレイは空です" Description=""/>
+ <Resource ID="RES_LBL_UPCOMINGVISITS" Value="今後の訪問数" Description=""/>
+  <Resource ID="RES_LBL_CURRENTSCHEDULEDVISITS" Value="あなたは現在、次の訪問を予定しています..." Description=""/>
+  <Resource ID="RES_ERRMSG_VISITINFONOTAVAILABLE" Value="訪問の情報は利用できません。" Description=""/>
+
+  <!--ContactUS Page [Label strings ]-->
+  <Resource ID="RES_LBL_HELPDESK" Value="デスクヘルプ" Description=""/>
+  <Resource ID="RES_LBL_EMIALADD" Value="E- mailアドレス" Description=""/>
+  <Resource ID="RES_LBL_ENTRNAME" Value="名前を入力してください" Description=""/>
+  <Resource ID="RES_LBL_ENTRMSG" Value="メッセージを入力してください" Description=""/>
+  <Resource ID="RES_LBL_MSGSUBJ" Value="メッセージ件名" Description=""/>
+  <Resource ID="RES_CHK_COPYMAIL" Value="あなたのアドレスにメッセージのコピー送信" Description=""/>
+  <Resource ID="RES_BTN_SEND" Value="送信" Description=""/>
+  <Resource ID="RES_LBL_CNHGPWDCONFRMMSG" Value="パスワードが正常に変更されています。" Description=""/>
+
+  <!--ContactUS Page [Error strings ]-->
+  <Resource ID="RES_MSG_ADMINNOTFOUND" Value="試験管理者はあなたのメッセージを送信するために裁判には見られない。" Description=""/>
+  <Resource ID="RES_MSG_MSGSENTTOHELPDESK" Value="メッセージはAcceliant-  EPROヘルプデスクに送信されます。" Description=""/>
+  <Resource ID="RES_MSG_MSGSENTTOADMINUSER" Value="メッセージはAcceliant admin ユーザに送信される。" Description=""/>
+  <Resource ID="RES_ERRMSG_MSGSENTFAILED" Value="メッセージには、失敗した送信。もう一度やり直してください。" Description=""/>
+
+  <Resource ID="RES_VALMSG_NAMEREQ" Value="名前は必須です。" Description=""/>
+  <Resource ID="RES_VALMSG_CONTACTNAMEINALPHABETS" Value="連絡先の名前はアルファベットが含まれている必要があります。" Description=""/>
+  <Resource ID="RES_VALMSG_SUBJECTREQ" Value="主題が必要です。" Description=""/>
+  <Resource ID="RES_VALMSG_MESSAGEREQ" Value="メッセージを入力してください。" Description=""/>
+  <!--DataFormManager Page [Label Strings ]-->
+  <Resource ID="RES_LBL_STATUS" Value="ステータス" Description=""/>
+  <Resource ID="RES_LBL_HEADERVISITS" Value="訪問" Description=""/>
+  <Resource ID="RES_LBL_CURRENTANDCOMPLETEVISITS" Value="患者電流と完成した訪問" Description=""/>
+  <!--DataFormManager Page [Validation Messagess ]-->
+  <Resource ID="RES_ERRMSG_VISITNOTEXIST" Value="訪問はEPROのユーザーのために存在していません。" Description=""/>
+  <Resource ID="RES_ERRMSG_VISITINFO" Value="EPROの訪問をretriveすることができません。" Description=""/>
+
+  <!--DataFormEditor Page [Label Strings ]-->
+  <Resource ID="RES_LBL_STATUS" Value="ステータス" Description=""/>
+  <Resource ID="RES_LBL_DATAFORMSTATUS" Value="完了" Description=""/>
+
+  <!--DataFormEditor Page [Validation Messagess ]-->
+  <Resource ID="RES_MSG_SAVESUCCESS" Value="成功したセクションを保存する。" Description=""/>
+  <Resource ID="RES_ERRMSG_SAVEFAILURE" Value="セクションを保存できません。もう一度やり直してください。" Description=""/>
+  <Resource ID="RES_VALMSG_FORMFLOWNOTREACHEDMSG" Value="セクションは、流を形成するために達していない。あなたは、セクションを提出することはできません。あなただけのセクションを保存することができます。" Description=""/>
+
+
+  <!--Subject Messages Page [Label strings ]-->
+  <Resource ID="RES_LBL_MESSAGES" Value="メッセージ" Description="ラベル名の入力を求めるプロンプトが表示"/>
+  <Resource ID="RES_LBL_SUBJECT" Value="対象と" Description="ラベル名の入力を求めるプロンプトが表示"/>
+  <Resource ID="RES_LBL_RECEIVEDON" Value="で受信（GMT）" Description="ラベル名の入力を求めるプロンプトが表示"/>
+  <Resource ID="RES_LBL_TO" Value="への" Description="ラベル名の入力を求めるプロンプトが表示"/>
+  <Resource ID="RES_LBL_CC" Value="CC" Description="ラベル名の入力を求めるプロンプトが表示"/>
+  <Resource ID="RES_LBL_INBOX" Value="受信トレイ" Description="ラベル名の入力を求めるプロンプトが表示"/>
+  <Resource ID="RES_LBL_FROM" Value="からの" Description="ラベル名の入力を求めるプロンプトが表示"/>
+
+  <!--Subject Messages Page [Error Messages] -->
+  <Resource ID="RES_ERRMSG_MESSAGE" Value="メッセージは利用できません。" Description=""/>
+
+  <!--Reports Page [Label strings ]-->
+  <Resource ID="RES_LBL_REPORTS" Value="レポート" Description=""/>
+  <Resource ID="RES_ERRMSG_REPORTNOTFOUND" Value="報告が見つかりません。" Description=""/>
+
+  <Resource ID="RES_REPHEADER_SUBJSUMMERYREPORT" Value="患者夏らしいレポート" Description=""/>
+  <Resource ID="RES_REP_SUBJSTATUSACTIVE" Value="アクティブ" Description=""/>
+  <Resource ID="RES_REP_COMPLETE" Value="完全" Description=""/>
+  <Resource ID="RES_REP_INCOMPLETE" Value="不完全" Description=""/>
+  <Resource ID="RES_REP_NAME" Value="患者サマリーレポート" Description=""/>
+
+
+
+  <!--EproFormMetaDataControl page [Error Messages ]-->
+  <Resource ID="RES_VALMSG_INVALIDINTEGERRANGE" Value="入力フィールドの無効な範囲" Description=""/>
+  <Resource ID="RES_VALMSG_ENTERINTEGER" Value="Integer などの値を入力します。" Description=""/>
+  <Resource ID="RES_VALMSG_DONTENTERSYSTEMKEYWORD" Value="値として、システムのキー単語を入力することはできません。" Description=""/>
+  <Resource ID="RES_VALMSG_DOTWITHCHAR" Value="ドットは、少なくとも一つの文字を添付してください。" Description=""/>
+  <Resource ID="RES_VALMSG_UNDERSCOREWITHCHAR" Value="アンダースコアは、少なくとも一つの文字を添付してください。" Description=""/>
+  <Resource ID="RES_VALMSG_SPECIALCHARSNOTALLOWED" Value="特殊文字は使用できません。" Description=""/>
+  <Resource ID="RES_VALMSG_INVALIDFLOAT" Value="無効なフロート。" Description=""/>
+  <Resource ID="RES_VALMSG_DECIAMLFORMAT" Value="つ以上のdeciamal場所は許可されません。" Description=""/>
+  <Resource ID="RES_VALMSG_TIMEFORMAT" Value="適切な形式で時刻を入力してください。" Description=""/>
+  <Resource ID="RES_VALMSG_INVALIDTIME" Value="適切な形式で時刻を入力してください。" Description=""/>
+  <Resource ID="RES_VALMSG_INVALIDDATE" Value="日付が無効です。" Description=""/>
+  
+  
+  
+  
+  <!--Added Latest-->
+  <Resource ID="RES_VALMSG_LOGOUTCONFIRMMSG" Value="アプリケーションからのログアウトすべて保存されていないデータは失われます。続行しますか？" Description=""/>
+<Resource ID="RES_VALMSG_FAILUREMSG" Value="ユーザー名を入力してください。" Description=""/>
+	<Resource ID="RES_ERRMSG_LOGINUSERFAILURE" Value="Adminユーザは、ハンドヘルドからログインできません。" Description=""/>
+	<Resource ID="RES_LBL_CURRENTVISITS" Value="現在の訪問数：" Description=""/>
+
+<Resource ID="RES_LBL_EPROHOME" Value="慢性疼痛患者はすぐに複雑な影響を与えるの痛みが自分の生活で抱えて説明するための方法を想像してみてください。良い評価は、より良い治療法を決定し、最終的に良い痛みの緩和につながるはずだ。オフィスを訪問し、それらの臨床医には、オンラインでのEPRO完全な自己評価に参加した患者は、文書に複数の痛みの特性と干渉の痛みは身体機能、感情機能、および生活の質を持っている患者プロファイルレポートで提供されています。これらのレポートは、ガイドの治療上の意思決定を支援し、治療法が最適な動作を決定するのに役立ちます。" Description=""/>
+
+	<Resource ID="RES_LBL_EPROVALUE" Value="痛みの複数の特性が説明。短い時間で複雑な慢性疼痛の評価。より良い患者と医師のコミュニケーション。日常生活での痛みの完全な影響の評価。治療と時間をかけて有効性を追跡する。測定ベースの疼痛管理。よりよい疼痛緩和とより全体的な患者のケア。"
+	Description=""> </Resource>
+
+	<Resource ID="RES_LBL_EPROHEADING" Value="EPROへようこそ" Description=""/>
+	<Resource ID="RES_LBL_EPROOURVALUE" Value="あなたに私達の価値" Description=""/>
+
+ <!--External Links Page [Label strings ] -->
+  <Resource ID="RES_LBL_MANAGELINKS" Value="リンクの管理" Description=""/>
+  <Resource ID="RES_LBL_LINKNAME" Value="リンク名" Description=""/>
+  <Resource ID="RES_LBL_URL" Value="URL" Description=""/>
+  <Resource ID="RES_BTN_ADD" Value="追加" Description=""/>
+  <Resource ID="RES_LBL_ADDLINK" Value="リンクの追加" Description=""/>
+  <Resource ID="RES_LBL_EDITLINK" Value="リンクを編集" Description=""/>
+  <!--External Links Page [Validation messages strings ] -->
+  <Resource ID="RES_MSG_NOLINKS" Value="裁判のためのリンクを追加/設定さはありません。" Description=""/>
+  <Resource ID="RES_MSG_UPDATELINK" Value="うまくリンクを更新" Description=""/>
+  <Resource ID="RES_ERRMSG_UPDATELINK" Value="リンクを更新することができません。後でもう一度やり直してください" Description=""/>
+  <Resource ID="RES_MSG_ADDLINK" Value="うまくリンクを追加しました" Description=""/>
+  <Resource ID="RES_ERRMSG_ADDLINK" Value="リンクを追加できません。後でもう一度やり直してください" Description=""/>
+  <Resource ID="RES_MSG_LINKEXIST" Value="リンクが既に存在" Description=""/>
+  <Resource ID="RES_MSG_DELETELINK" Value="正常に削除されたリンク" Description=""/>
+  <Resource ID="RES_ERRMSG_DELETELINK" Value="リンクを削除できません。後でもう一度やり直してください" Description=""/>
+  <Resource ID="RES_MSG_ACTIVATELINK" Value="正常にアクティベーションリンク" Description=""/>
+  <Resource ID="RES_ERRMSG_ACTIVATELINK" Value="リンクをアクティブにすることができません。後でもう一度やり直してください" Description=""/>
+  <Resource ID="RES_VALMSG_LINKNAMEREQ" Value="リンク名は必須です。" Description=""/>
+  <Resource ID="RES_VALMSG_URLREQ" Value="URLが必要です。" Description=""/>
+  <Resource ID="RES_HEDR_LINKNAME" Value="リンク名" Description=""/>
+  <Resource ID="RES_HEDR_URL" Value="URL" Description=""/>
+  <Resource ID="RES_HEDR_LANGUAGE" Value="言語" Description=""/>
+  <Resource ID="RES_HEDR_ISACTIVE" Value="アクティブです。" Description=""/>
+  <Resource ID="RES_HEDR_DELETEACTIVATE" Value="アクティブ/削除" Description=""/>
+<Resource ID="RES_HEDR_DELETE" Value="削除" Description=""/>
+<Resource ID="RES_HEDR_ACTIVATE" Value="活性化する" Description=""/>
+  <Resource ID="RES_MSG_NOTOPENED" Value="オープンされていません"  Description="" />
+</AcceliantEproResource>
+

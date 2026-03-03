@@ -1,0 +1,29 @@
+A.annotation {
+	BORDER-BOTTOM: black 2px groove; POSITION: absolute; BORDER-LEFT: black 2px groove; PADDING-BOTTOM: 0px; PADDING-LEFT: 0px; PADDING-RIGHT: 0px; DISPLAY: none; BORDER-TOP: black 2px groove; BORDER-RIGHT: black 2px groove; PADDING-TOP: 0px
+}
+A.annotation SPAN {
+	FILTER: alpha(opacity=30); WIDTH: 100%; DISPLAY: block; BACKGROUND: white; HEIGHT: 100%; opacity: 0.3; -moz-opacity: 0.3
+}
+A.annotation:hover {
+	BORDER-BOTTOM-COLOR: yellow; BORDER-TOP-COLOR: yellow; BORDER-RIGHT-COLOR: yellow; BORDER-LEFT-COLOR: yellow
+}
+IMG.annotated {
+	BORDER-RIGHT-WIDTH: 0px; BORDER-TOP-WIDTH: 0px; BORDER-BOTTOM-WIDTH: 0px; BORDER-LEFT-WIDTH: 0px
+}
+A.annotation1 {
+    BORDER-BOTTOM: black 2px groove;
+    POSITION: absolute;
+    BORDER-LEFT: black 2px groove;
+    PADDING-BOTTOM: 0px;
+    PADDING-LEFT: 0px;
+    PADDING-RIGHT: 0px;
+    DISPLAY: none;
+    BORDER-TOP: black 2px groove;
+    BORDER-RIGHT: black 2px groove;
+    PADDING-TOP: 0px;
+    BORDER-BOTTOM-COLOR: blue;
+    BORDER-TOP-COLOR: blue;
+    BORDER-RIGHT-COLOR: blue;
+    BORDER-LEFT-COLOR: blue;
+    background: grey;
+}

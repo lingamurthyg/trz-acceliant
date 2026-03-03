@@ -1,0 +1,334 @@
+﻿body
+{
+	font-family:  "Helvetica Neue", "Lucida Grande", "Segoe UI", Arial, Helvetica, Verdana, sans-serif;
+	font-size: 0.8em;
+	/*background-image: url(../Images/Ugadi2.jpg);*/
+	/*background-repeat:no-repeat;*/
+	margin: 0 0 0 0;
+}
+
+.div1
+{
+	background-color: white;
+	background-color: Transparent;
+}
+
+td
+{
+	/*background-color: #ccc; border: 1px solid black;	*/
+}
+
+.highlight
+{
+	height:200px;
+	width:200px;
+	background-color: transparent; color: Orange;	
+}
+
+#LeftCorner
+{
+	color: #000;
+	background: #ffa20c url(../Images/navl-article.gif) left top no-repeat;
+	text-decoration: none;
+	text-align:center;
+
+}
+
+#LeftCorner Span
+{
+	background: url(../Images/navr-article.gif) right top no-repeat;
+	padding-right: 75px
+}
+
+#Left
+{
+	background: #ffa20c url(../Images/navl-article.gif) left top no-repeat;
+	text-decoration: none;
+	text-align:center;
+	height:30px;
+
+}
+
+#Left div
+{
+	background: url(../Images/navr-article.gif) right top no-repeat;
+	height:30px;
+	padding-top: 10px;
+}
+
+#Content
+{
+	background: #FFE4B9;
+	height:100px;
+}
+
+.LeftGrey
+{
+	background: #D7D7D7 url(../Images/box-title-lft-img.gif) left top no-repeat;
+	border-bottom: solid 5px Grey;
+}
+
+.RightGrey
+{
+	background: #D7D7D7 url(../Images/box-title-rgt-img.gif) right top no-repeat;
+	border-bottom: solid 5px Grey;
+}
+
+.MiddleGrey
+{
+	background: #D7D7D7;
+	border-bottom: solid 5px Grey;
+	text-align: center;
+}
+
+.DataGrey
+{
+	border-top: 1px solid #D7D7D7;
+	border-left: 1px solid #D7D7D7;
+	border-right: 1px solid #D7D7D7;
+}
+
+
+.LeftBottomGrey
+{
+	background: #FFF url(../Images/box-title-bot-lft-img.gif) left bottom no-repeat;
+}
+
+.RightBottomGrey
+{
+	background: #FFF url(../Images/box-title-bot-rgt-img.gif) right bottom no-repeat;
+}
+
+.MiddleBottomGrey
+{
+	border-bottom: solid 1px #D7D7D7;
+}
+
+.LeftBlue
+{
+	background: #5DA3D6 url(../Images/top-left.PNG) left top no-repeat;
+	border-bottom: solid 2px #5DA3D6;
+}
+
+.RightBlue
+{
+	background: #5DA3D6 url(../Images/top-right.PNG) left top no-repeat;
+	border-bottom: solid 2px #5DA3D6;
+}
+
+.MiddleBlue
+{
+	border-top: solid 2px #5DA3D6;
+	border-bottom: solid 2px #5DA3D6;
+	text-align: center;
+}
+
+.DataBlue
+{
+	border-top: 1px solid #5DA3D6;
+	border-left: 1px solid #5DA3D6;
+	border-right: 1px solid #5DA3D6;
+}
+
+.TopLeftPink
+{
+	background: White url(../Images/top-left-pink.PNG) left top no-repeat;
+}
+
+.TopMiddlePink
+{
+	border-top: solid 1px #FF00FF;
+	text-align: center;
+}
+
+.TopRightPink
+{
+	background: White url(../Images/top-right-pink.PNG) right top no-repeat;
+}
+
+.HeadPink
+{
+	border-left: solid 1px #FF00FF;
+	border-right: solid 1px #FF00FF;
+	text-align:center;
+	height:25px;
+	vertical-align:top;
+	color: #FF00FF;
+}
+
+.BottomLeftPink
+{
+	background: White url(../Images/bot-left-pink.PNG) left bottom no-repeat;
+}
+
+.BottomMiddlePink
+{
+	border-bottom: solid 1px #FF00FF;
+}
+
+.BottomRightPink
+{
+	background: White url(../Images/bot-right-pink.PNG) right bottom no-repeat;
+}
+
+.DataPink
+{
+	border-top: 1px solid #FF00FF;
+	border-left: 1px solid #FF00FF;
+	border-right: 1px solid #FF00FF;
+	color: #FF00FF;
+}
+
+#LeftPink
+{
+	background: url(../Images/top-left-pink.PNG) left top no-repeat;
+	text-decoration: none;
+	text-align:center;
+	height:30px;
+}
+
+#LeftPink div
+{
+	background: url(../Images/top-right-pink.PNG) right top no-repeat;
+	height:30px;
+	padding-top: 10px;
+}
+
+/* User Controls */
+/* Numeric Rating Scale */
+.rating-table
+{
+	background: url(../Images/blank.png) left top repeat-y;
+	border: solid 1px black;
+}
+
+.rating-cell
+{
+	color:Black;
+	text-align: center;
+	border-right: solid 1px black;
+}
+
+.rating-value
+{
+	text-align: center;
+	font-size: 11px;
+}
+
+.rating-scale-min-label-text
+{
+	text-align: left;	
+	vertical-align: top;
+	font-size: 11px;
+}
+
+.rating-scale-max-label-text
+{
+	text-align: right;	
+	vertical-align: top;
+	font-size: 11px;
+}
+
+.blank
+{
+	background: url(../Images/blank.png) left top repeat-y;
+}
+
+.numeric-rating-10
+{
+	background: url(../Images/numeric-rating1-10.png) left top repeat-y;
+	cursor: pointer;
+}
+
+.numeric-rating-9
+{
+	background: url(../Images/numeric-rating1-10.png) left top repeat-y;
+	cursor: pointer;
+}
+
+.numeric-rating-8
+{
+	background: url(../Images/numeric-rating1-9.png) left top repeat-y;
+	cursor: pointer;
+}
+
+.numeric-rating-7
+{
+	background: url(../Images/numeric-rating1-8.png) left top repeat-y;
+	cursor: pointer;
+}
+
+.numeric-rating-6
+{
+	background: url(../Images/numeric-rating1-7.png) left top repeat-y;
+	cursor: pointer;
+}
+
+.numeric-rating-5
+{
+	background: url(../Images/numeric-rating1-6.png) left top repeat-y;
+	cursor: pointer;
+}
+
+.numeric-rating-4
+{
+	background: url(../Images/numeric-rating1-5.png) left top repeat-y;
+	cursor: pointer;
+}
+
+.numeric-rating-3
+{
+	background: url(../Images/numeric-rating1-4.png) left top repeat-y;
+	cursor: pointer;
+}
+
+.numeric-rating-2
+{
+	background: url(../Images/numeric-rating1-3.png) left top repeat-y;
+	cursor: pointer;
+}
+
+.numeric-rating-1
+{
+	background: url(../Images/numeric-rating1-2.png) left top repeat-y;
+	cursor: pointer;
+}
+
+.numeric-rating-0
+{
+	background: url(../Images/numeric-rating1-1.png) left top repeat-y;
+	cursor: pointer;
+}
+
+/* Image Mapping Scale */
+
+.image-mapping-table
+{
+	border: solid 1px lightgrey;
+}
+
+.image-mapping-cell
+{
+
+}
+
+.transparent-mapping-image
+{
+	opacity:0.25;
+	filter:alpha(opacity=25);
+	-moz-opacity:0.25;
+	-khtml-opacity: 0.25;
+}
+
+.mapping-image
+{
+	opacity:1;
+	filter:alpha(opacity=100);
+	-moz-opacity:1;
+	-khtml-opacity:1;
+	cursor: pointer;
+	
+}
+
+
+/* End of User Controls */

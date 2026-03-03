@@ -1,0 +1,998 @@
+﻿/* DEFAULTS
+----------------------------------------------------------*/
+
+body   
+{
+    background:#e8e8e8;
+    font-size: .80em;
+    font-family: "Helvetica Neue", "Lucida Grande", "Segoe UI", Arial, Helvetica, Verdana, sans-serif;
+    margin: 0px;
+    padding: 0px;
+    color: #696969;
+}
+
+a:link, a:visited
+{
+    color: #034af3;
+}
+
+a:hover
+{
+    color: #1d60ff;
+    text-decoration: none;
+}
+
+a:active
+{
+    color: #034af3;
+}
+
+p
+{
+    margin-bottom: 10px;
+    line-height: 1.6em;
+}
+
+
+/* HEADINGS   
+----------------------------------------------------------*/
+
+h1, h2, h3, h4, h5, h6
+{
+    font-size: 1.5em;
+    color: #cd8506;
+    font-variant: small-caps;
+    text-transform: none;
+    font-weight: 200;
+    margin-bottom: 0px;
+}
+
+h1
+{
+    font-size: 1.6em;
+    padding-bottom: 0px;
+    margin-bottom: 0px;
+}
+
+h2
+{
+    font-size: 1.5em;
+    font-weight: 600;
+}
+
+h3
+{
+    font-size: 1.2em;
+}
+
+h4
+{
+    font-size: 1.1em;
+}
+
+h5, h6
+{
+    font-size: 1em;
+}
+
+/* this rule styles <h1> and <h2> tags that are the 
+first child of the left and right table columns */
+.rightColumn > h1, .rightColumn > h2, .leftColumn > h1, .leftColumn > h2
+{
+    margin-top: 0px;
+}
+
+
+/* PRIMARY LAYOUT ELEMENTS   
+----------------------------------------------------------*/
+
+.page
+{
+    width: 980px;
+    background-color: #fff;
+    margin: 0px auto 0px auto;
+    border: 1px solid #496077;
+}
+
+.blackberry-page
+{
+    height:238px; 
+    width:318px;
+    background-color: #fff;
+    margin: 0px auto 0px auto;
+    border: 1px solid #496077;
+}
+
+.eproheader
+{
+    position: relative;
+    margin: 0px;
+    padding: 0px;
+    background: #ffffff;
+    width: 100%;
+}
+
+.header h1
+{
+    font-weight: 700;
+    margin: 0px;
+    padding: 0px 0px 0px 20px;
+    color: #f9f9f9;
+    border: none;
+    line-height: 2em;
+    font-size: 2em;
+}
+
+.main
+{
+    padding: 0px 12px;
+    margin: 12px 8px 8px 8px;
+    min-height: 395px;
+}
+
+.mobile-main
+{
+    padding: 0px 0px;
+    margin: 0px 0px 0px 0px;
+    width:100%;
+    height:196px;
+}
+
+.leftCol
+{
+    padding: 6px 0px;
+    margin: 12px 8px 8px 8px;
+    width: 200px;
+    min-height: 200px;
+}
+
+.footer1
+{
+    color: #4e5766;
+    padding: 8px 0px 0px 0px;
+    margin: 0px auto;
+    text-align: center;
+    line-height: normal;
+}
+
+.sub-header
+{
+    font-size: 1.0em;
+    color: #F07929;
+    font-variant: small-caps;
+    text-transform: none;
+    font-weight: 200;
+}
+
+
+.sub-header-content
+{
+    font-size: 0.7em;
+    color: #F07929;
+    font-variant: small-caps;
+    text-transform: none;
+    font-weight: 200;
+}
+/* TAB MENU   
+----------------------------------------------------------*/
+
+/* MENU - FOR WEB APP */
+div.hideSkiplink
+{
+    background-color:#2b8dbc;
+    width:100%;
+}
+
+div.menu
+{
+    padding: 4px 0px 4px 8px;
+}
+
+div.menu ul
+{
+    list-style: none;
+    margin: 0px;
+    padding: 0px;
+    width: auto;
+}
+
+div.menu ul li a, div.menu ul li a:visited
+{
+    background-color: #0099cc;
+    border: 1px #e8e8e7 solid;
+    color: #dde4ec;
+    display: block;
+    line-height: 1.35em;
+    padding: 4px 20px;
+    text-decoration: none;
+    white-space: nowrap;
+}
+
+div.menu ul li a:hover
+{
+    background-color: #cd8506;
+    color: #dde4ec;
+    text-decoration: none;
+    z-index:0;
+}
+
+div.menu ul li a:active
+{
+    background-color: #465c71;
+    color: #cfdbe6;
+    text-decoration: none;
+}
+
+/* END MENU - FOR WEB APP */
+
+/* MENU - FOR MOBILE APP */
+div.hideSkiplink-mobile
+{
+    background: #2b8dbc url(../Images/grad-blue-links.PNG);
+}
+
+div.menu-mobile
+{
+    padding: 2px 0px 2px 2px;
+}
+
+div.menu-mobile ul
+{
+    list-style: none;
+    margin: 0px;
+    padding: 0px;
+    width: auto;
+    font-size:0.75em;
+}
+
+div.menu-mobile ul li a, div.menu-mobile ul li a:visited
+{
+    background-color: #0099cc;
+    border: 1px #e8e8e7 solid;
+    color: #dde4ec;
+    display: block;
+    font-size:0.75em;
+    line-height: 1em;
+    padding: 2px 2px;
+    text-decoration: none;
+    white-space: nowrap;
+}
+
+div.menu-mobile ul li a:hover
+{
+    background-color: #cd8506;
+    color: #dde4ec;
+    text-decoration: none;
+}
+
+div.menu-mobile ul li a:active
+{
+    background-color: #465c71;
+    color: #cfdbe6;
+    text-decoration: none;
+}
+
+/* END MENU - FOR MOBILE APP */
+
+/* FORM ELEMENTS   
+----------------------------------------------------------*/
+
+fieldset
+{
+    margin: 1em 0px;
+    padding: 1em;
+    border: 1px solid #ccc;
+}
+
+fieldset p 
+{
+    margin: 2px 12px 10px 10px;
+}
+
+fieldset.login label, fieldset.register label, fieldset.changePassword label
+{
+    display: block;
+}
+
+fieldset label.inline 
+{
+    display: inline;
+}
+
+legend 
+{
+    font-size: 1.1em;
+    font-weight: 600;
+    padding: 2px 4px 8px 4px;
+}
+
+input.textEntry 
+{
+    width: 320px;
+    border: 1px solid #ccc;
+}
+
+input.passwordEntry 
+{
+    width: 320px;
+    border: 1px solid #ccc;
+}
+
+div.accountInfo
+{
+    width: 49%;
+}
+
+/* MISC  
+----------------------------------------------------------*/
+
+.clear
+{
+    clear: both;
+}
+
+.title
+{
+    display: block;
+    float: left;
+    text-align: left;
+    width: 70%;
+    height:60px; 
+    padding-top:5px;  
+    font-size:1.3em;
+    color: #2b8dbc;
+}
+
+.mobile-title
+{
+    display: block;
+    float: left;
+    text-align: left;
+    width: 100%;
+    height:25px; 
+    padding-top:2px;
+}
+.loginDisplay
+{
+    font-size: 1.1em;
+    display: block;
+    text-align: right;
+    height:60px;
+    color: #cd8506;
+    padding-right:10px;
+}
+.loginDisplay-mobile
+{
+    font-size: 0.8em;
+    display: block;
+    text-align: right;
+    height:20px;
+    color: #cd8506;
+    padding-right:3px;
+}
+
+.loginDisplay a:link
+{
+    color: #cd8506;
+}
+
+.loginDisplay a:visited
+{
+    color: #cd8506;
+}
+
+.loginDisplay a:hover
+{
+    color: #cd8506;
+}
+
+.failureNotification
+{
+    font-size: 1.2em;
+    color: Red;
+}
+
+.bold
+{
+    font-weight: bold;
+}
+
+.submitButton
+{
+    text-align: right;
+    padding-right: 10px;
+}
+.HomeBanner
+{
+   height: 205px;
+   width:940px;
+   background-image:url("../Images/banner.gif");
+}
+
+/*Start-Search Control CSS*/
+.SearchTextBox
+{
+      border: double 4px #89C8D7;
+      height: 18px;     
+      font-family: Arial;
+      font-size: medium;
+      width: 250px;
+      vertical-align: middle;
+}
+
+.SearchButton
+{
+      width: 26px;
+      height: 26px;
+      vertical-align: middle; 
+}
+/*END-Search Control CSS*/
+
+/*Start-Footer styles startes here*/
+.footer {  
+font-size: 0.75em;
+color:White;
+line-height: 1.3em;
+padding-top: 0px; 
+padding-right: 4px; 
+padding-bottom: 0px; 
+padding-left: 4px;
+background: #2b8dbc url(../Images/grad-blue-links.PNG);
+}
+/*End-Footer styles startes here*/
+
+/* ROUNDED BOX VIEW */
+.rounded-box
+{
+      background: #ffa20c url(../Images/navl-article.gif) left top no-repeat;
+      text-decoration: none;
+      text-align:center;
+      height:30px;
+
+}
+
+.rounded-box div
+{
+      background: url(../Images/navr-article.gif) right top no-repeat;
+      height:30px;
+      padding-top: 10px;
+}
+
+.rounded-box-title
+{
+      background: #FFE4B9;
+      height:100px;
+      border:1px solid orange;
+}
+
+.rounded-box-top-left
+{
+	background: White url(../Images/left-top-blue.png) left top no-repeat;
+}
+
+.rounded-box-top-right
+{
+	background: White url(../Images/right-top-blue.png) right top no-repeat;
+}
+
+.rounded-box-bottom-left
+{
+	background: White url(../Images/left-bot-blue.png) left bottom no-repeat;
+}
+
+.rounded-box-bottom-right
+{
+	background: White url(../Images/right-bot-blue.png) right bottom no-repeat;
+}
+
+.rounded-box-top-middle
+{
+    border-top: 1px solid #198DE5;
+}
+
+.rounded-box-content
+{
+	border-left: 1px solid #198DE5;
+	border-right: 1px solid #198DE5;
+}
+
+.rounded-box-content-bottom
+{
+	border-bottom:  1px solid #198DE5;
+}
+
+.LeftGrey
+{
+	background: #D7D7D7 url(../Images/box-title-lft-img.gif) left top no-repeat;
+	border-bottom: solid 5px #cd8506;
+}
+
+.RightGrey
+{
+	background: #D7D7D7 url(../Images/box-title-rgt-img.gif) right top no-repeat;
+	border-bottom: solid 5px #cd8506;
+}
+
+.MiddleGrey
+{
+	background: #D7D7D7;
+	border-bottom: solid 5px #cd8506;
+	text-align: center;
+	
+	font-size: 1.1em;
+    color: #cd8506;
+    font-variant: small-caps;
+    text-transform: none;
+    font-weight: 200;
+    margin-bottom: 0px;
+}
+
+.DataGrey
+{
+	border-top: 1px solid #D7D7D7;
+	border-left: 1px solid #D7D7D7;
+	border-right: 1px solid #D7D7D7;
+}
+
+
+.LeftBottomGrey
+{
+	background: #FFF url(../Images/box-title-bot-lft-img.gif) left bottom no-repeat;
+}
+
+.RightBottomGrey
+{
+	background: #FFF url(../Images/box-title-bot-rgt-img.gif) right bottom no-repeat;
+}
+
+.MiddleBottomGrey
+{
+	border-bottom: solid 1px #D7D7D7;
+}
+/* END OF ROUNDED BOX VIEW */
+
+
+/* TABLE */
+
+table {
+	border-collapse: collapse;
+}
+th{
+	background-color: #FFC;
+	text-align: left;
+}
+
+.inbox-header
+{
+	font-weight:bold;
+	font-size:0.8em;
+}
+
+.inbox-content
+{
+	font-weight:normal;
+	font-size:0.8em;
+}
+.inbox-content td table
+{
+	border:0px;
+}
+
+
+/* END OF TABLE */
+
+/* AAA */
+
+.section-head
+{
+	height:20px;
+	font-family: Tahoma;
+	font-size: 1em;
+	/*color: #858585;*/
+	color: #43ACF3;
+}
+
+.section-head-base
+{
+	height: 8px;
+	background: #FDE8D9;
+	border-top: 1px solid #F07929;
+	border-bottom: 5px solid White;
+}
+
+.section-content
+{
+	font-size:0.8em;
+	/*border-left: 1px solid #F07929;*/
+}
+
+.spacer
+{
+	height: 12px;	
+}
+
+.spacer1
+{
+	height: 1px;	
+}
+
+.spacer2
+{
+	height: 20px;	
+}
+
+.links-section1-head
+{
+	background: #43ACF3 url(../Images/grad-blue-links.PNG);
+	border-left: 1px solid #43ACF3;
+	border-right: 1px solid #43ACF3;
+	height:20px;
+	font-family: Tahoma;
+	font-size: 14px;
+	color: White;	
+	text-align:center;
+}
+
+.links-section1-content
+{
+	background: #F1F9FE;
+	border-left: 1px solid #97D1F9;
+	border-right: 1px solid #97D1F9;
+	border-bottom: 1px solid #97D1F9;
+	font-family: Arial;
+	font-size: 12px;
+}
+
+.links-section2-head
+{
+	background: #43ACF3 url(../Images/grad-orange-links.PNG);
+	border-left: 1px solid #F5A067;
+	border-right: 1px solid #F5A067;
+	height:20px;
+	font-family: Tahoma;
+	font-size: 14px;
+	color: White;	
+	text-align:center;
+}
+
+.links-section2-content
+{
+	background: #FCE0CD;
+	border-left: 5px solid #F5A067;
+	border-right: 5px solid #F5A067;
+	border-bottom: 5px solid #F5A067;
+	font-family: Arial;
+	font-size: 12px;
+}
+
+.visit-date
+{
+	width: 18%;
+	height: 30px;
+	font-family: Tahoma;
+	font-size: 0.8em;
+	font-weight: bold;
+	color: #828282;
+	border-right: 2px solid #0984DA;
+}
+
+.visit-space
+{
+	width:5px;
+}
+
+.visit-info
+{
+	width:78%;
+	font-family: Tahoma;
+	font-size: 0.8em;
+	position:relative;
+}
+
+.visit-date1
+{
+	background: #D7EEFD url(../Images/grad-blue.png);
+	color: #0080FF;
+	width: 18%;
+	height: 30px;
+	font-family: Tahoma;
+	font-size: 0.8em;
+	font-weight: bold;
+	border-right: 2px solid #0984DA;
+}
+
+.visit-space1
+{
+	background: #D7EEFD url(../Images/grad-blue.png);
+	width:3%;
+}
+
+.visit-info1
+{
+	background: #D7EEFD url(../Images/grad-blue.png);
+	width:78%;
+	font-family: Tahoma;
+	font-size: 0.8em;
+	position:relative;
+}
+
+.message-item
+{
+	background: #D7EEFD url(../Images/grad-blue.png);
+	color: #0080FF;
+	height: 30px;
+	font-family: Tahoma;
+	font-size: 0.8em;
+	font-weight: bold;
+	border-right: 2px solid #0984DA;
+}
+
+
+.pink-text
+{
+	color: #FF359A;
+	font-family: Arial;
+	font-size: 10px;
+}
+
+.maroon-text
+{
+	color: #AA3355;
+	font-family: Arial;
+	font-size: 10px;
+}
+
+
+.label-view
+{
+	font: Arial;
+	font-size: 9pt;
+	font-weight: bold;
+	font-family: Arial;
+	color: black;
+	vertical-align: middle;
+}
+
+.label
+{
+	color: #000000;
+	font-size: 9pt;
+	font-family: Arial;
+	white-space: nowrap;
+	text-align: left;
+	padding-right: 10px;
+	padding-left: 2px;
+	width: 1%;
+	vertical-align: middle;
+}
+
+.EPROHeaderMiddle
+{
+	font-weight: bold;
+	font-size: 11px;
+	color: #2b8dbc;
+	font-family: verdana;
+	width: 97%;
+	height: 23px;
+}
+
+.EPROSubheader
+{
+	font: Arial;
+	font-size: 12px;
+	font-weight: bold;
+	font-family: Arial;
+	color: black;
+}
+
+.EPRODropDownBox
+{
+	height: 20px;
+	border-color: #DA0000;
+	border-bottom: #DA0000 thin inset;
+	border-left: #DA0000 thin ridge;
+	border-right: #DA0000 thin ridge;
+	border-top: #DA0000 thin ridge;
+	background: #FFFFFF;
+	color: black;
+	font-family: Arial;
+	font-size: 9pt;
+}
+
+.EPROTable
+{
+	font-size: 12px;
+	color: #f1f5f8;
+	font-family: Arial; /*background-image: url("../../../Images/GridViewHeaderTile.gif");*/
+	background-color: #f1f5f8;
+	text-align: left;
+	padding-left: 3px;
+	text-indent: 8px;
+	height: 23px;
+   
+}
+.EPROTextBox
+{
+	
+	border-bottom:LightBlue thin inset;
+	border-left: LightBlue thin ridge;
+	border-right: LightBlue thin ridge;
+	border-top: LightBlue thin ridge;
+	border-width: 1pt;
+	background: #FFFFFF;
+	color: #000000;
+	font-family: Arial;
+	font-size: 12px;
+	vertical-align: top;	
+}
+
+.EPRODropDownBox
+{
+	border-bottom: LightBlue thin inset;
+	border-left: LightBlue thin ridge;
+	border-right: LightBlue thin ridge;
+	border-top: LightBlue thin ridge;
+	background: #FFFFFF;
+	color: black;
+	font-family: Arial;
+	font-size: 9pt;
+}
+
+.EPROGridViewHeader
+{
+	/* font-weight: bold; */
+	font-size: 12px;
+	color: #FFFFFF;
+	font-family: Arial; /*background-image: url("../../../Images/GridViewHeaderTile.gif");*/
+	background-color: #DA0000;
+	text-align: left;
+	padding-left: 3px;
+	text-indent: 8px;
+	height: 23px;
+}
+
+.EPROGridviewFooter
+{
+	color: #000000;
+	font-size: 12px;
+	font-weight: bold;
+	font-family: Arial;
+	text-align: right;
+	padding-right: 5px;
+}
+
+
+.GridView th 
+{
+        font-family: Arial, Helvetica, sans-serif; 
+        font-size: 12px; 
+        color:White; 
+        height: 30px;
+        background-color: #83C7F7;
+        
+        overflow:hidden;
+        text-decoration: none; 
+        line-height: 20px; 
+        padding-left:10px;
+       border : #83C7F7 solid 1px;
+      
+}
+.GridView  
+{
+       border : 1px solid #83C7F7;
+     
+   
+}
+.GridView td 
+{
+       text-align:left;
+       padding-left:10px;
+       height:30px !important;
+       border:0px;
+       /* border-left:solid 1px white; */
+       /*  border-right:solid 1px white; */
+        /* border-bottom:solid 1px white; */
+}
+
+.RowStyle td
+{
+
+    background-color: #c9c9c9;
+
+}
+
+.AltRowStyle td
+{
+
+    background-color: #f0f0f0;
+
+} 
+
+table.Listview
+{
+      border : 1px solid #83C7F7;
+      vertical-align:top;
+      width:97%;
+     
+
+}
+td.tdborder
+{
+
+     border : 1px solid #83C7F7;
+     
+      
+}
+td.tdborder table td
+{
+height:25px;     
+padding-left:5px !important;      
+}
+
+table.Listview th
+{
+background-color:#A9D0F5;
+color:white;
+}
+
+td.tdborder strong{padding-right:50px !important;}
+
+ /*.GridView tr.even td,.detailsview tr.even td 
+{
+        font-family: Arial, Helvetica, sans-serif; 
+        font-size: 12px; 
+        color:Black; 
+        height: 50px;
+        background-color: #83C7F7;
+        overflow:hidden;
+        text-decoration: none; 
+        line-height: 20px; 
+        padding-left:10px;
+        border : #83C7F7 solid 1px;
+      
+}*/
+
+
+.font2
+{
+    font-family: Tahoma;
+    font-size: 12px;
+    font-weight: normal;
+}
+.fonth
+{
+    font-family: Tahoma;
+    font-size: 12px;
+    font-weight: bold;
+}
+.bg
+{
+    background-image: url(../Images/cont_heading1_bg.jpg);
+    font-family: Tahoma;
+    height: 22px;
+    font-size: 12px;
+    font-weight: bold;
+}
+.mand
+{
+    font-family: Tahoma;
+    color: red;
+    font-size: 12px;
+    font-weight: normal;
+}
+.tableBorder
+{
+    border-bottom: #6699cc 1px solid;
+    border-left: #6699cc 1px solid;
+    border-right: #6699cc 1px solid;
+}
+.li
+{
+    background: url(“../images/back3.gif”);
+    /*padding-left: 12px; 
+    background: url(“images/bullet.gif”) no-repeat; */
+    /*background-position: 0 4px;*/
+
+}
+
+/*END OF AAA */

@@ -1,0 +1,202 @@
+﻿<%@ Master Language="C#" MasterPageFile="~/MasterFiles/Main.Master" AutoEventWireup="true" CodeBehind="Queries.master.cs" Inherits="Acceliant.Queries.QueriesMaster" %>
+
+<%@ Register Src="~/UserControls/HeaderControl.ascx" TagName="HeaderControl" TagPrefix="uc1" %>
+<asp:Content ID="QueriesContent" ContentPlaceHolderID="cphMain" runat="server">
+    <script type="text/javascript" language="javascript">
+
+    </script>
+    <table width="100%" border="0" cellpadding="0" cellspacing="0" class="BackGroundColor">
+        <tr>
+            <td class="<%=Convert.ToString(Session["ALLOWSCROLL"])%> dyn-color">
+                <table cellpadding="0" cellspacing="0" border="0" width="100%">
+                    <tr>
+                        <td align="left">
+                            <table style="margin-top: 0px;" cellpadding="0" cellspacing="0" border="0">
+                                <tr>
+                                    <td align="left" class="tdnowrap" valign="middle">
+                                        <table cellpadding="0" cellspacing="0" border="0">
+                                            <tr>
+                                                <td style="width: 2%">&nbsp;
+                                                </td>
+                                                <%if (strQueriesViewPermission == "1")
+                                                  {%>
+                                                <td align="left" class="<%=strBackFillSites%>">
+                                                    <table width="100%" cellpadding="2" cellspacing="0" border="0">
+                                                        <tr>
+                                                            <td style="width: 5px"></td>
+                                                            <td valign="middle">
+                                                                <asp:Image ID="imgSites" runat="server" ImageAlign="AbsMiddle" ImageUrl="../images/lnb_sitelist_n.png" />
+                                                            </td>
+                                                            <td align="left" class="tdnowrap" valign="middle">
+                                                                <asp:HyperLink ID="lnkSites" runat="server" NavigateUrl="~/Queries/QueryList.aspx?PageSelected=Sites&SearchValue=ALL"
+                                                                    SkinID="SubMenu"></asp:HyperLink>
+                                                            </td>
+                                                            <td style="width: 5px"></td>
+                                                        </tr>
+                                                    </table>
+                                                </td>
+
+                                                <%}%>
+                                                <td valign="middle">
+                                                    <table width="100%" cellpadding="2" cellspacing="0" border="0">
+                                                        <tr>
+                                                            <td>&nbsp;&nbsp;&nbsp;&nbsp;</td>
+                                                        </tr>
+                                                    </table>
+                                                </td>
+                                                <%if (strQueriesViewPermission == "1")
+                                                  {%>
+                                                <td align="left" class="<%=strBackFillInvestigator%>">
+                                                    <table width="100%" cellpadding="2" cellspacing="0" border="0">
+                                                        <tr>
+                                                            <td style="width: 3px"></td>
+                                                            <td valign="middle">
+                                                                <asp:Image ID="imgInvestigator" runat="server" ImageAlign="AbsMiddle" ImageUrl="../images/Investigator.png" />
+                                                            </td>
+                                                            <td align="left" class="tdnowrap" valign="middle">
+                                                                <asp:HyperLink ID="lnkInvestigator" runat="server" NavigateUrl="~/Queries/QueryList.aspx?PageSelected=Investigator&SearchValue=ALL"
+                                                                    SkinID="SubMenu"></asp:HyperLink>
+                                                            </td>
+                                                            <td style="width: 5px"></td>
+                                                        </tr>
+                                                    </table>
+                                                </td>
+                                                <%}%>
+                                                <td valign="middle">
+                                                    <table width="100%" cellpadding="2" cellspacing="0" border="0">
+                                                        <tr>
+                                                            <td>&nbsp;&nbsp;&nbsp;&nbsp;</td>
+                                                        </tr>
+                                                    </table>
+                                                </td>
+                                                <%if (strQueriesViewPermission == "1")
+                                                  {%>
+                                                <td align="left" class="<%=strBackFillPrintLog%>">
+                                                    <table width="100%" cellpadding="2" cellspacing="0" border="0">
+                                                        <tr>
+                                                            <td style="width: 5px"></td>
+                                                            <td valign="middle">
+                                                                <asp:Image ID="imgPrintLog" runat="server" ImageAlign="AbsMiddle" ImageUrl="../images/lnb_forms_n.png" />
+                                                            </td>
+                                                            <td align="left" class="tdnowrap" valign="middle">
+                                                                <asp:HyperLink ID="lnkPrintLog" runat="server" NavigateUrl="~/Queries/PrintLog.aspx?PageSelected=PrintLog&PrintMode=X"
+                                                                    SkinID="SubMenu"></asp:HyperLink>
+                                                            </td>
+                                                            <td style="width: 5px"></td>
+                                                        </tr>
+                                                    </table>
+                                                </td>
+                                                <%}%>
+                                                <td valign="middle">
+                                                    <table width="100%" cellpadding="2" cellspacing="0" border="0">
+                                                        <tr>
+                                                            <td>&nbsp;&nbsp;&nbsp;&nbsp;</td>
+                                                        </tr>
+                                                    </table>
+                                                </td>
+                                                <%if (strQueriesViewPermission == "1")
+                                                  {%>
+                                                <td align="left" class="<%=strBackFillPrintDraftLog%>">
+                                                    <table width="100%" cellpadding="2" cellspacing="0" border="0">
+                                                        <tr>
+                                                            <td style="width: 5px"></td>
+                                                            <td valign="middle">
+                                                                <asp:Image ID="imgPrintDraftLog" runat="server" ImageAlign="AbsMiddle" ImageUrl="../images/lnb_forms_n.png" />
+                                                            </td>
+                                                            <td align="left" class="tdnowrap" valign="middle">
+                                                                <asp:HyperLink ID="lnkPrintDraftLog" runat="server" NavigateUrl="~/Queries/PrintLog.aspx?PageSelected=PrintDraftLog&PrintMode=A"
+                                                                    SkinID="SubMenu"></asp:HyperLink>
+                                                            </td>
+                                                            <td style="width: 5px"></td>
+                                                        </tr>
+                                                    </table>
+                                                </td>
+                                                <%}%>
+                                                <td valign="middle">
+                                                    <table width="100%" cellpadding="2" cellspacing="0" border="0">
+                                                        <tr>
+                                                            <td>&nbsp;&nbsp;&nbsp;&nbsp;</td>
+                                                        </tr>
+                                                    </table>
+                                                </td>
+                                                <%if (strQueriesViewPermission == "1")
+                                                  {%>
+                                                <td align="left" class="<%=strBackFillGlobalUpdate%>">
+                                                    <table width="100%" cellpadding="2" cellspacing="0" border="0">
+                                                        <tr>
+                                                            <td style="width: 5px"></td>
+                                                            <td valign="middle">
+                                                                <asp:Image ID="imgGlobalupdate" runat="server" ImageAlign="AbsMiddle" ImageUrl="../images/icon_global.png" />
+                                                            </td>
+                                                            <td align="left" class="tdnowrap" valign="middle">
+                                                                <asp:HyperLink ID="lnkGlobalUpdate" runat="server" NavigateUrl="~/Queries/GlobalUpdateList.aspx?PageSelected=GlobalUpdateList"
+                                                                    SkinID="SubMenu"></asp:HyperLink>
+                                                            </td>
+                                                            <td style="width: 5px"></td>
+                                                        </tr>
+                                                    </table>
+                                                </td>
+                                                <%}%>
+                                                <td valign="middle">
+                                                    <table width="100%" cellpadding="2" cellspacing="0" border="0">
+                                                        <tr>
+                                                            <td>&nbsp;&nbsp;&nbsp;&nbsp;</td>
+                                                        </tr>
+                                                    </table>
+                                                </td>
+                                                <%if (strQueriesViewPermission == "1")
+                                                  {%>
+                                                <td align="left" class="<%=strBackFillBulkQueryClose%>">
+                                                    <table width="100%" cellpadding="2" cellspacing="0" border="0">
+                                                        <tr>
+                                                            <td style="width: 5px"></td>
+                                                            <td valign="middle">
+                                                                <asp:Image ID="imgBulkQueryClose" runat="server" ImageAlign="AbsMiddle" ImageUrl="../images/lnb_sitelist_n.png" />
+                                                            </td>
+                                                            <td align="left" class="tdnowrap" valign="middle">
+                                                                <asp:HyperLink ID="lnkBulkQueryClose" runat="server" NavigateUrl="~/Queries/QueryBulkClose.aspx?PageSelected=BulkQueryClose&SearchValue=ALL"
+                                                                    SkinID="SubMenu"></asp:HyperLink>
+                                                            </td>
+                                                            <td style="width: 5px"></td>
+                                                        </tr>
+                                                    </table>
+                                                </td>
+                                                <%}%>
+                                            </tr>
+                                        </table>
+                                    </td>
+                                </tr>
+                            </table>
+                        </td>
+                        <td align="right" style="width: 13%">
+                            <uc1:HeaderControl ID="HeaderControl1" runat="server" />
+                        </td>
+                    </tr>
+                </table>
+            </td>
+        </tr>
+        <%if (Convert.ToString(Session["ALLOWSCROLL"]) == "scroll")
+          {
+        %>
+        <tr style="height: 50px;">
+            <td>&#160;
+            </td>
+        </tr>
+        <%} %>
+        <tr>
+            <td>
+                <table style="width: 100%" cellpadding="0" cellspacing="0" border="0">
+                    <tr>
+                        <td valign="top">
+                            <!-- Place your right hand content here. Change the content only -->
+                            <asp:ContentPlaceHolder ID="cphPageContent" runat="server">
+                            </asp:ContentPlaceHolder>
+                        </td>
+                    </tr>
+                </table>
+            </td>
+        </tr>
+    </table>
+    <asp:HiddenField ID="hinhDisplayFlag" runat="server" />
+    <asp:HiddenField ID="hinhCurrMenu" runat="server" />
+</asp:Content>

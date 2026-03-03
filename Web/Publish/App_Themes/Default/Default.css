@@ -1,0 +1,1397 @@
+﻿@charset "utf-8";
+/* CSS Document */
+/* CSS for Login Page */
+body {
+	font: 80%/100% "Calibri", "Myriad Pro", arial, sans-serif; /* web default is 16px/24px */
+	background-color:#f0f0f0;
+	line-height: 1.125em;
+	position: relative;
+}
+.mainheading-txt
+{
+	float:left; 
+	margin-top:16px;  
+	margin-left:0px; 
+	width:150px
+}
+.bg-itxt
+{ 
+	float:left;
+	font-size:12px;
+	color:#FFF;
+	height:20px;
+	text-decoration:none;
+}	
+.bg-itxt1
+{ 
+	font-size:12px;
+	color:#FFF;
+	height:10px;
+	text-decoration:none;
+	vertical-align:middle;
+	text-align:center;
+}	
+.trialname
+{ 
+	float:left;
+   	width:100%; 
+   	height:30px;
+   	margin-top:15px;
+	font-size:12px;
+	font-weight:bold;
+	color:#FFF;
+}	
+.querytext
+{ 
+	float:left;
+    width:130px;
+	font-size:12px;
+	color:#000;
+}	
+.field-textbold
+{
+	font-weight:bold;
+	font-size:12px;
+	color:#000;
+}
+.userdetails-txt
+{ 
+	float:left;
+	font-size:12px;
+	color:#FFF;
+	height:20px;
+	margin-left:10px;
+	margin-top:12px;
+}	
+.userdetails-icon
+{ 
+	float:right;
+	height:32px;
+	margin-right:10px;
+	margin-top:4px;
+}				  
+
+.dashboard_text
+{ 
+	float:left;
+	margin-left:10px;	
+	font-size:14px;
+	color:#FFFFFF;
+}			 
+.OnMouseOver
+{
+	float:left;
+	font-size:10px;
+	color:#ffffff;
+}
+.OnMouseOut
+{
+	float:left;
+	font-size:10px;
+	color:#aaaaaa;
+}
+.NavigateOver
+{
+	float:left;
+	font-size:12px;
+	font-weight:bolder;
+	color:#000000;
+}
+.NavigateOut
+{
+	float:left;
+	font-size:12px;
+	font-weight:bolder;
+	color:#aaaaaa;
+}
+.Home
+{
+	float:left;
+	font-weight:bolder;
+	font-size:12px;
+	color:#aaaaaa;
+}
+.TrialText
+{
+    COLOR:#5F5F5F;
+    FONT-SIZE:22px;
+}
+.ClinicalTrial
+{
+    COLOR:#3A7EBF;
+    FONT-SIZE:29px;
+}
+.TrialFont
+{
+    COLOR:#5F5F5F;
+    FONT-SIZE:22px;
+    FONT-WEIGHT: bold;
+}
+.loginfooter
+{
+    COLOR:white;
+    FONT-SIZE:11px;
+}
+.HomeLinks 
+{ 
+    COLOR: gray; 
+    FONT-SIZE: 11px; 
+    TEXT-DECORATION: none 
+}
+.loginscreen
+{
+    FONT-SIZE: 12px;
+    FONT-WEIGHT: bold;
+    COLOR:White;
+}
+.color1
+{
+	background-color:#5F5F5F;
+}
+.color2
+{
+	background-color:#BBD6EF;
+}
+.color3
+{
+	background-color:#3A7EBF;
+}
+.loginwindow 
+{
+	border-radius: 10px;
+	-moz-border-radius: 10px;
+	-webkit-border-radius: 10px;
+	background-color:#5F5F5F;
+	background-repeat:inherit;
+}
+.ForQueries
+{
+    COLOR:white;
+    FONT-SIZE:12px;
+    FONT-WEIGHT: bold;
+}
+.LnkForgotPassword
+{
+    FONT-SIZE: 12px;
+    FONT-WEIGHT: normal;
+    color:White;
+}
+.Phone
+{
+    COLOR:white;
+    FONT-SIZE: 12px;
+}
+.EMail
+{
+    COLOR:white;
+    FONT-SIZE: 12px;
+}
+.mandatory
+{
+    COLOR: red;
+    FONT-SIZE: 12px;
+    FONT-WEIGHT: normal;
+}
+.loginbutton {
+  background-color:#3A7EBF;
+  border-radius: 3px;
+  width:90px;
+  height:25px;
+  border:0;
+  color:White;
+  cursor:pointer;
+}
+.copyrights
+{ 
+	margin:0 auto;
+	font-weight:bolder;
+	font-size:12px;
+	color:black;
+}
+.username
+{
+    background-image: url(../../images/username.png);
+    background-repeat: no-repeat;
+    padding-left:30px;
+}
+.password
+{
+    background-image: url(../../images/password.png);
+    background-repeat: no-repeat;
+    padding-left:30px;
+ }
+/*Below css added for Gridview*/
+.GridViewStyle
+{    
+	/*border: 1px solid #6DBCD0;*/
+	border: none;
+	background-color: #d5d5d5;	  
+}
+.GridViewStyle a
+{
+    /*color: Black;*/
+}
+.GridViewHeaderStyle th
+{
+	vertical-align:middle;
+	text-align:left;
+    /*border-left: 0px solid #EBE9ED;
+    border-right: 0px solid #EBE9ED;*/
+    margin-left:5px;
+  /*border-top-left-radius: 5px;
+    border-top-right-radius: 5px;*/
+    /* -moz-border-radius-topleft: 5px; /* top left corner */
+     /*-moz-border-radius-topright: 5px; /* top right corner */
+   /* -webkit-border-top-left-radius: 5px; /* top left corner */
+    /*-webkit-border-top-right-radius: 5px;*/ /* top right corner */
+}
+.GridViewHeaderStyle
+{
+	background-color: #64625F;
+	font-size: 12px; 
+	font-weight:bold;
+	color:White;
+	TEXT-ALIGN: left;
+	text-decoration:none;
+	height:36px;
+	margin-left:5px;
+}
+.GridViewFooterStyle
+{
+	background-color: #F5F5F5;
+	font-size: 12px; 
+	font-weight:bold;
+	color:White;
+	TEXT-ALIGN: left;
+	text-decoration:none;
+	height:36px;
+}
+.GridViewRowStyle
+{
+	font-size: 12px; 
+	font-weight: normal; 	
+	background-color: white;
+	text-align:left;
+	height:34px;
+	margin-left:5px;
+	color:#000;
+}
+.GridViewRowStyle a
+{
+	color: #4A9BD6;
+	margin-left:5px;
+}
+.GridViewAlternatingRowStyle 
+{
+	font-size: 12px; 
+	font-weight: normal; 	
+	background-color: #F5F5F5;
+	text-align:left;
+	height:34px;
+	margin-left:5px;
+	color:#000;
+}
+.GridViewAlternatingRowStyle a
+{
+	color: #4A9BD6;
+	margin-left:5px;
+}
+.GridViewRowStyle td, .GridViewAlternatingRowStyle td
+{
+    /*border: 0px solid #EBE9ED;*/
+}
+.GridViewSelectedRowStyle
+{
+    background-color: #ECEBED;
+    font-size: 12px; 
+    font-weight: bold;
+    color: #333333;
+    height:34px;
+    margin-left:5px;
+}
+.GridViewSelectedRowStyle a
+{
+	color: #4A9BD6;
+	margin-left:5px;
+}
+.GridViewPagerStyle
+{
+    background-color: #284775;
+    color: #FFFFFF;
+}
+.GridViewPagerStyle table 
+{
+    margin: 0 auto 0 auto;
+}
+.GridViewEmptyRowStyle
+{
+	font-size: 12px; 
+	font-weight: normal; 	
+	background-color: white;
+	text-align:left;
+	height:34px;
+	margin-left:5px;
+}
+/*Gridview css ends*/
+
+.page-heading
+{
+	font-size:18px; 
+	font-weight:normal; 
+	color:#4a8bc3;
+}
+.subheading
+{ 
+	float:left;
+	margin-left:5px;
+	line-height:40px;
+	width:70%;
+	font-size:14px;
+	font-weight:bold;
+	color:#363636;
+	text-align:left;
+}
+.ButtonStyle 
+{       
+    margin-top:-2px; 
+    text-align:center;    
+    color: #666; 
+    padding-top:2px; 
+    font-size: 11px; 
+}
+.field-text
+{ 
+	font-size:12px;
+	color:#000;
+}
+.hyperlink
+{ 
+	font-size:12px;
+	color: #4A9BD6;
+}
+.checkbox
+{ 
+	font-size:12px;
+	color:#000;
+}	
+.Codingcheckbox
+{ 
+	color:Black;
+	font-size:12px;
+	color:#000;
+}
+.GridHeaderLink
+{
+	font-size: 12px; 
+	font-weight:bold;
+	color:White;
+	margin-left:2px; 
+} 
+.GridHeaderLabel
+{
+	font-size: 12px; 
+	font-weight: normal;
+	color:Orange;
+}    	 
+.NoteText
+{
+	font-size:11px;
+	color:#666;
+}
+.text-feild
+{
+	float:left;
+	margin-top:0px;
+	margin-left:0px;
+}	
+.radiobutton
+{ 
+	font-size:12px;
+	color:#4A9BD6;
+}
+.ListStatus
+{ 
+	font-size:12px;
+	color:#000;
+}
+.PaginationText
+{ 
+	float:left;
+	font-size:12px;
+	color:#000;
+}
+.GridRowLabel
+{
+	font-size: 12px; 
+	font-weight: normal;
+	margin-left:5px;	
+	color:#000000;
+}    	 
+.dropDownStyle
+{
+	float:left;
+	margin-top:0px;
+	margin-left:0px;	
+	font-size: 12px; 
+	font-weight: normal; 
+	color: black;
+	height:22px;
+}
+.PageDropDown		 
+{
+	float:left;
+	margin-top:0px;
+	margin-left:0px;	
+	font-size: 12px; 
+	font-weight: normal; 
+	color: black;
+	height:18px;
+}
+.pageImage
+{
+	color:#363636;
+}	
+.footer
+{ 
+	float:left;
+	width:100%;
+	height:27px;
+	position:fixed;
+	bottom:0px;
+	z-index:101;
+	background:url(../../images/footer_bg.png);
+}		
+.box_footer
+{ 
+	float:left;
+	height:5px;
+	width:100%;
+	background:#dddddd;
+}	
+.box_header
+{ 
+	height:28px;
+	width:100%;
+	background:#333333;
+	border: thin solid; 
+	color: #d5d5d5;
+ border-top-left-radius: 5px;
+    border-top-right-radius: 5px;
+}
+.box_headerWithoutBorder
+{ 
+	height:25px;
+	width:100%;
+	background:#333333;
+	color: #d5d5d5;
+
+}	
+.dashboard_content
+{
+	height:auto;
+	width:100%;
+	background:#FFF;
+	border: thin solid; color: #d5d5d5;
+}	
+.backcolor
+{
+	background-color:#F8FAF7;
+}	
+.header
+{ 
+	float:left; 
+	width:100%; 
+	height:52px; 
+	background-color:#4a8bc3; 
+	margin-top:0px; 
+	z-index:0
+}			
+.separator1
+{ 
+	background: url(../../images/separator.png);
+}
+.canvas
+{
+	width: 100%;
+	position:absolute;
+	z-index: 999;
+	display: none;
+	font-size:0.72em;
+}
+.dialog
+{
+	background-color: #202123;
+	margin: 0 auto;
+	width:300px;
+	box-shadow: 0px 0px 10px black;
+}
+.dialog-content
+{
+	padding: 20px;
+	position: relative;
+}
+.dialog-content h1
+{
+	font-size: 1.7em;
+	line-height: 2em;
+	width:100%;
+	text-align:center;
+	color:#FFF;
+	border-bottom:2px #fff solid;
+	margin-bottom:1%;
+}
+.mainsubContent
+{
+	clear:both;
+	width:100%;
+	padding:2%;
+	color:#fff;
+}
+.leftCol
+{
+	width:48%;
+	float: left;
+}
+.rightCol
+{
+	width:48%;
+	margin-right:1%;
+	float: left;
+	font-size:1.2em;
+}
+.table_border {
+    border: 1px solid #d5d5d5;
+    border-top-left-radius: 5px;
+    border-top-right-radius: 5px;
+}
+
+.table_nobordercolor {
+    border: 1px;
+    border-top-left-radius: 5px;
+    border-top-right-radius: 5px;
+}
+
+.subheader {
+    float: left;
+    width: 100%;
+    height: 25px;
+    background-color: #4a8bc3;
+    /*border-top-left-radius: 5px;
+    border-top-right-radius: 5px;*/
+}
+
+.table_footer
+{ 
+	float:left;
+	height:5px;
+	width:100%;
+	background:#dddddd;
+	border-right: none;
+}	
+.filters
+{ 
+	float:left;
+	width:98%;
+	height:40px;
+	padding-left:22px;
+	border-bottom:2px solid #DDDDDD;
+}	
+.filters ul
+{ 
+	float:left;
+	list-style-type: none;
+	height:40px;
+	margin:0;
+	padding:0;
+}	
+.filters li
+{ 
+	float: left;
+	margin:0;
+	padding:0 5px;
+}			 
+.filters-active
+{ 
+	float:left;
+	margin-top:10px;
+	font-size:14px;
+	color:#000;
+}	
+.filters-inactive
+{ 
+	float:left;
+	margin-top:10px;
+	font-size:14px;
+	color:#ccc;
+}	
+.filters-border
+{ 
+	float:left;
+	margin-left:10px;
+	height:40px;
+	border-right:1px solid #DDDDDD;
+}	
+.subheader-splitter
+{ 
+	float:left;
+	margin-left:10px;
+	height:24px;
+	border-right:1px solid #DDDDDD;
+}
+.selectedlist-bg {
+    /*background: none repeat scroll 0 0 #346c9d;
+	border: 1px solid rgba(111,111,111,0.9) transparent;
+	box-shadow: 1px 2px 6px rgba(0, 0, 0, 0.1);*/
+    background: url(../../images/SubMenubg.png);
+    margin: 0 auto;
+    margin-top: 4px;
+    margin-left: 8px;
+    text-align: center;
+    /*width: 30px;*/
+    height: 35px;
+    background-repeat: repeat;
+    BORDER-TOP: #6699cc 1px solid;
+    BORDER-BOTTOM: #6699cc 1px solid;
+    BORDER-LEFT: #6699cc 1px solid;
+    BORDER-RIGHT: #6699cc 1px solid;
+    border-radius: 5px;
+    -moz-border-radius: 5px;
+    -webkit-border-radius: 5px;
+    /*-webkit-border-radius: 8px;
+	-moz-border-radius: 8px;
+	border-radius: 8px;*/
+}
+.selectednews-bg
+{
+	/*background: none repeat scroll 0 0 #346c9d;
+	border: 1px solid rgba(111,111,111,0.9) transparent;
+	box-shadow: 1px 2px 6px rgba(0, 0, 0, 0.1);*/
+	background:url(../../images/bg2.png);
+    margin: 0 auto;
+	margin-top:4px;
+	margin-left:5px;
+	text-align: center;			 
+	width: 100px;
+	height:40px;
+	background-repeat:no-repeat;
+	/* -webkit-border-radius: 8px;
+	-moz-border-radius: 8px;
+	border-radius: 8px;*/
+}		
+.userdetails_content 
+{
+    float:left;
+	margin-top:3px;
+	height:3px;
+	width:100%;
+	background:#FFF;
+	border: thin solid; color: #d5d5d5;
+ border-top-left-radius: 5px;
+    border-top-right-radius: 5px;
+}	
+.version
+{
+	font-size:12px;
+	color:White;
+	margin-right:0px;
+	margin-top:0px;
+}
+.tdnowrap
+{
+  white-space:nowrap;
+}		
+.scroll
+{ 
+	float:left; 
+	width:95%; 
+	height:50px; 
+	background-color:#4a8bc3; 
+	position:fixed; 
+}
+.noscroll
+{ 
+	float:left;
+	width:100%; 
+	height:50px; 
+	background-color:#4a8bc3;
+	position:relative;
+	margin-top:0px; 
+	z-index:0
+}
+.GridRowLink
+{
+	font-size: 12px; 
+	font-weight: normal;
+	margin-left:5px;	
+	color:#000000;
+}
+.color_picker
+{
+	height:30px;
+	width:23px;
+	margin-top:10px;
+	margin-right:10px;
+	overflow: hidden;
+}		
+			
+.color_picker a 
+{ 
+	text-decoration:none;
+}			
+.color_selector
+{
+	float:left;
+	height:25px;
+	width:82px;
+}		  
+.miniColors-trigger 
+{
+	height: 22px;
+	width: 22px;
+	background: url(../../images/trigger.png) center no-repeat;
+	vertical-align: middle;
+	margin: 0 .25em;
+	display: inline-block;
+	outline: none;
+}
+.miniColors-selector 
+{
+	position: absolute;
+	width: 175px;
+	height: 150px;
+	background: #FFF;
+	border: solid 1px #BBB;
+	-moz-box-shadow: 0 0 6px rgba(0, 0, 0, .25);
+	-webkit-box-shadow: 0 0 6px rgba(0, 0, 0, .25);
+	box-shadow: 0 0 6px rgba(0, 0, 0, .25);
+	-moz-border-radius: 5px;
+	-webkit-border-radius: 5px;
+	border-radius: 5px;
+	padding: 5px;
+	z-index: 999999;
+}
+.miniColors-selector.black 
+{
+	background: #000;
+	border-color: #000;
+}
+.miniColors-colors 
+{
+	position: absolute;
+	top: 5px;
+	left: 5px;
+	width: 150px;
+	height: 150px;
+	background: url(../../images/colors.png) right no-repeat;
+	cursor: crosshair;
+}
+.miniColors-hues 
+{
+	position: absolute;
+	top: 5px;
+	left: 160px;
+	width: 20px;
+	height: 150px;
+	background: url(../../images/colors.png) left no-repeat;
+	cursor: crosshair;
+}
+.miniColors-colorPicker 
+{
+	position: absolute;
+	width: 9px;
+	height: 9px;
+	border: 1px solid #fff;
+	-moz-border-radius: 11px;
+	-webkit-border-radius: 11px;
+	border-radius: 11px;
+}
+.miniColors-colorPicker-inner 
+{
+	position: absolute;
+	top: 0;
+	left: 0;
+	width: 7px;
+	height: 7px;
+	border: 1px solid #000;
+	-moz-border-radius: 9px;
+	-webkit-border-radius: 9px;
+	border-radius: 9px;
+}
+.miniColors-huePicker 
+{
+	position: absolute;
+	left: -3px;
+	width: 24px;
+	height: 1px;
+	border: 1px solid #fff;
+	border-radius: 2px;
+	background: #000;
+}
+.TrackTableWidth
+{
+    text-align:center;        
+    width:100%;
+}
+.TrackHeaderWidth
+{
+    width: 10%;
+    font-weight:bold;
+    font-size:12px;   
+}
+.TrackReceive
+{   
+	background-color:Green;       
+}
+.TrackDuplicate
+{    
+	background-color:Orange;
+}
+.TrackMissing
+{
+	background-color:Yellow;     
+}
+.TrackNoEntry
+{
+	background-color:#FFB5AD;    
+}
+.TrackEntry
+{
+	background-color:#42ADC6;    
+}
+.TrackEntered
+{
+	background-color:Blue;    
+}
+.TrackArchived
+{
+	background-color:Purple;  
+}
+.TrackDeleted
+{
+	background-color:Maroon;      
+}
+.PrefTerm0
+{
+	color:Maroon;
+	font-size:10px;
+	font-weight:bold;
+}
+.PrefTerm1
+{
+	color: Olive;
+	font-size:10px;
+	font-weight:bold;
+}
+.PrefTerm2
+{
+	color: Navy;
+	font-size:10px;
+	font-weight:bold;
+}
+.PrefTerm3
+{
+	color: Red;
+	font-size:10px;
+	font-weight:bold;
+}
+.PrefTerm4
+{
+	color: Blue;
+	font-size:10px;
+	font-weight:bold;
+}
+.PrefTerm5
+{
+	color: Black;
+	font-size:12px;
+	font-weight: bold;
+}
+.trBgcolorFontBlue
+{
+    TEXT-ALIGN: left;
+    BACKGROUND-COLOR: #f1f5f8;
+    FONT-SIZE: 12px;
+    FONT-WEIGHT: normal
+}
+.fontboldblack
+{
+	font-size:14px;
+	font-weight:bolder;
+	color:Black;
+}
+
+/*Tooltip classes -- start*/
+.tooltip 
+{
+	background: #FAFFE8;
+	border: 1px solid #FFAA0C;
+	padding: 10px;
+	position: absolute;
+	font-size:12px;
+	width: 200px;
+	height:30px;
+}
+
+/*Tooltip classes -- end*/
+.overflowdiv 
+{  
+	color: #000000;
+	font-size: 10pt;
+	margin: 0px;
+	padding: 1px;
+	scrollbar-face-color: #B4D1F7;
+	scrollbar-highlight-color: #ffffff;
+	scrollbar-3dlight-color: #ffffff;
+	scrollbar-darkshadow-color: #ffffff;
+	scrollbar-shadow-color: #ffffff;
+	scrollbar-arrow-color: #ffffff;
+	scrollbar-track-color: #ffffff;
+}
+.popup 
+{ 
+    position: fixed; 
+    top: 0%; 
+    left:0%; 
+    margin-left: -0px; 
+    margin-top: -0px; 
+    display: none; 
+    background: White;
+    z-index:200; 
+} 
+.popuptable
+{
+    background-color:White;
+    width:100%;
+}
+.overlay 
+{ 
+    position: absolute; 
+    top: 0; 
+    left:0; 
+    width: 100%; 
+    height: 100%; 
+    background: #5A565D; 
+    display: none; 
+    opacity: 0.8; 
+    filter: alpha(opacity=50); 
+    -ms-filter:"progid:DXImageTransform.Microsoft.Alpha(Opacity=50)"; 
+} 
+.filters-label
+{
+	float:left;
+	margin-left:3px;
+	margin-top:12px;
+	font-size:14px;
+	color:#000;
+}	
+
+/* Calendar Main Div Style */
+.mainDiv_
+{
+	position: absolute;
+	z-index: 500;
+}
+
+/* Calendar Main Table Style */
+.calendarTable_
+{
+	width: 148px;
+	background-color: #5BA6E5;
+}
+
+/* Calendar Title Row Style */
+.titleRow_
+{
+	font-weight: bold; 
+	font-size: 10px; 
+	color: #083459; 
+	filter: progID:DXImageTransform.Microsoft.Gradient(gradientType='0', startcolorStr='#5BA6E5', endcolorStr='#A3D5FF');
+	background-color: #5CA8E7;
+	height: 16px;
+}
+
+/* Calendar Year Row Style */
+.yearHeadingRow_
+{
+	font-weight: bold; 
+	font-size: 10px; 
+	color: #083459; 
+	filter: progID:DXImageTransform.Microsoft.Gradient(gradientType='0', startcolorStr='#B7DFFF', endcolorStr='#ECF9FF');
+	background-color: #B7DFFF;
+	height: 14px;
+}
+
+/* Calendar Month Row Style */
+.monthHeadingRow_
+{
+	font-weight: bold; 
+	font-size: 10px; 
+	color: #083459; 
+	background-color: #F2FAFF;
+}
+
+/* Calendar Week Days Cells Style */
+.daysHeadingCell_
+{
+	font-weight: normal; 
+	font-size: 9px; 
+	width: 20px; 
+	height: 14px;	
+	color: #000000; 
+	background-color: #E0F0FD;
+}
+
+/* Calendar Blank Cells Style */
+.blankCell_
+{
+	font-weight: normal; 
+	font-size: 9px; 
+	width: 20px;
+	height: 14px;		
+	color: #000000; 
+	background-color: #F2FAFF;
+}
+
+/* Calendar Disabled Cells Style for Expiry */
+.disabledCell_
+{
+	font-weight: normal; 
+	font-size: 9px; 
+	width: 20px;
+	height: 14px;		
+	color: #85C2E7; 
+	background-color: #F2FAFF;
+}
+
+/* Calendar Normal Cells Style */
+.normalDateCell_
+{
+	font-weight: normal; 
+	font-size: 9px;
+	text-align: center;
+	width: 20px; 
+	height: 14px;
+	color: #000000; 
+	background-color: #FFFFFF;
+}
+
+/* Calendar Current Date Cell Style */
+.todayDateCell_
+{
+	font-weight: bold; 
+	font-size: 9px; 
+	text-align: center;
+	width: 20px; 
+	height: 14px;
+	color: #000000; 
+	background-color: #FFFFE0;
+}
+
+/* Calendar Sunday Cells Style */
+.sundayDateCell_
+{
+	font-weight: normal; 
+	font-size: 9px; 
+	text-align: center;
+	width: 20px; 
+	height: 14px;
+	color: #000000; 
+	background-color: #E0F0FD;
+}
+
+/* Date Cells Style On Mouse Over */
+.dateOver_
+{
+	font-weight: bold; 
+	font-size: 9px; 
+	text-align: center;
+	width: 20px; 
+	height: 14px;
+	cursor: pointer;
+	color: #000000; 
+	background-color: #FFFFE0;
+}
+
+/* Calendar Months Cells Style */
+.monthCell_
+{
+	font-weight: normal; 
+	font-size: 9px; 
+	text-align: center;
+	width: 48px; 
+	height: 16px;
+	color: #000000; 
+	background-color: #FFFFFF;
+}
+
+/* Months Cells Style On Mouse Over */
+.monthOver_
+{
+	font-weight: bold; 
+	font-size: 9px; 
+	text-align: center;
+	width: 48px; 
+	height: 16px;
+	cursor: pointer;
+	color: #000000; 
+	background-color: #FFFFE0;
+}
+
+/* Calendar Years Cells Style */
+.yearCell_
+{
+	font-weight: normal; 
+	font-size: 9px; 
+	text-align: center;
+	width: 48px; 
+	height: 16px;
+	color: #000000; 
+	background-color: #FFFFFF;
+}
+
+/* Years Cells Style On Mouse Over */
+.yearOver_
+{
+	font-weight: bold; 
+	font-size: 10px; 
+	text-align: center;
+	width: 48px; 
+	height: 16px;
+	cursor: pointer;
+	color: #000000; 
+	background-color: #FFFFE0;
+}
+
+/* Calendar Links Style */
+A.linksCalendar_
+{
+	font-weight: bold; 
+	font-size: 9px; 
+	color: #083459; 
+	text-decoration: none;
+}
+A.linksCalendar_:hover
+{
+	color: #FF0000;
+}
+
+/* Calendar Close & Clear Button Style */
+A.linksButton_
+{
+	font-weight: bold; 
+	font-size: 9px; 
+	color: #083459; 
+	text-decoration: none;
+	text-align: center;
+	border: #5BA6E5 1px solid;
+	background-color: #F2FAFF;
+	padding-left: 2px;
+	display: block;
+	width: 14px;
+	height: 12px;
+}
+A.linksButton_:hover
+{
+	color: #FF0000;
+	background-color: #FBFBD7;
+}
+
+.scheduleHour 
+{
+	font-size: 10px; 
+	font-weight: bold; 
+	background-color: #CCCCFF;
+}
+
+.scheduleTimeBusy  
+{
+	font-size: 10px; 
+	background-color: #FFF2F2;
+}
+.scheduleTimeFree  
+{
+	font-size: 10px; 
+	background-color: #E3E3E3;
+}
+
+.CalendarEventBackColor
+{
+	font-size:12px;
+	background-color: #B6CCDB;
+}
+
+.Textpadding
+{
+	padding-left:7px;
+}
+
+
+.textbold{ 
+			 font-family: Arial;
+			 font-size:9pt;
+			 color:#000000;
+			 font-weight:bold;
+			 }	
+			 
+.CRFButtonStyle 
+{       
+    text-align:center;    
+    color: #000000; 
+    font-size: 11px; 
+    font-weight:bold;
+    height:20px;
+    font-family:Arial;
+    border:1px;
+    border-style:solid;
+    border-color:#BBBBBB;
+    background-color:#EEEEEE;
+}
+.dashboard_content
+{
+	height:auto;
+	width:100%;
+	background:#FFF;
+	border: thin solid; color: #d5d5d5;
+}	
+
+.crfbox_header{ 
+			 height:28px;
+			 width:100%;
+			 background:#63625E;
+			 border: thin solid; 
+			 color: #d5d5d5;
+			 }
+.tbl_header{ 
+			 height:28px;
+			 width:100%;
+			 background:#C4C4C4;
+			 color: #d5d5d5;
+			 }
+			 
+.proptable{ 
+			 width:90%;
+			 border:1px solid #C4C4C4;
+			 }
+			 
+.treeAnchorStyle
+{
+    padding-left:0.5em;
+}
+
+.listboxStyle
+{
+	float:left;
+	margin-top:0px;
+	margin-left:0px;	
+	font-size: 12px; 
+	font-weight: normal; 
+	color: black;
+	width:155px;
+}
+
+.crftrborder
+{
+   outline: 0.5px solid #DDDDDD;
+}
+
+.crftdborder
+{
+   outline: 0.5px solid #DDDDDD;
+}
+/*Tooltip classes -- end*/
+
+.popup 
+{ 
+    position: fixed; 
+    top: 20%; 
+    left:25%; 
+    margin-left: -150px; 
+    margin-top: -100px; 
+    display: none; 
+    background: White; 
+} 
+.popuptable
+{
+    background-color:White;
+    width:100%;
+}
+.overlay 
+{ 
+    position: absolute; 
+    top: 0; 
+    left:0; 
+    width: 100%; 
+    height: 100%; 
+    background: #5A565D; 
+    display: none; 
+    opacity: 0.8; 
+    filter: alpha(opacity=50); 
+    -ms-filter:"progid:DXImageTransform.Microsoft.Alpha(Opacity=50)"; 
+} 
+
+.crfTreeBackGroundColor
+{
+    background-color:#FFFFFF;
+}
+
+.crfTextBox
+{
+    width:155px;
+    height:14px;
+}
+
+.crfTextBoxSmall
+{
+    width:130px;
+    height:12px;
+}
+
+.mroverflowdiv {  
+ color: #000000;
+ overflow:auto;
+ scrollbar-face-color: #CCCCCC;
+ scrollbar-highlight-color: #ffffff;
+ scrollbar-3dlight-color: #ffffff;
+ scrollbar-darkshadow-color: #ffffff;
+ scrollbar-shadow-color: #ffffff;
+ scrollbar-arrow-color: #ffffff;
+ scrollbar-track-color: #ffffff;
+}
+
+.crftreetopbg
+{
+    background-color:#DDDDDD;
+    color:#000000;
+}
+
+.crffieldtext
+{
+    font-size:8pt;
+    COLOR:#606060;
+}
+
+.crfrowaltstyle
+{
+    background-color:#FFFFFF;
+}
+
+.crfrowstyle
+{
+    background-color:#F7F7F7;
+}
+
+.resolveColor
+{
+    background-color:#FFFAB7;
+}
+
+.crffontwhite
+{
+    color:#FFFFFF;
+    font-size:9pt;
+}
+.imgListPageIcon
+{
+width:22px;
+height:22px;
+}

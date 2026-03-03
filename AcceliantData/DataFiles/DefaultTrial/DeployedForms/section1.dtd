@@ -1,0 +1,75 @@
+<!ELEMENT section (section_id, section_name,visit_id,section_label, ivr_enabled, hidden*, sec_form, sqlqueries?,rule*,field*, esign?)>
+<!ELEMENT section_id (#PCDATA)>
+<!ELEMENT visit_id (#PCDATA)>
+<!ELEMENT section_name (#PCDATA)>
+<!ELEMENT section_label (#PCDATA)>
+<!ELEMENT ivr_enabled (#PCDATA)>
+<!ELEMENT hidden (hid_name,hid_value)>
+<!ELEMENT hid_name (#PCDATA)>
+<!ELEMENT hid_value (#PCDATA)>
+<!ELEMENT sec_form (sec_form_name,sec_form_method,sec_form_action,sec_form_target,sec_form_notification,sec_form_optional,sec_form_hidden,pageno?)>
+<!ELEMENT sec_form_name (#PCDATA)>
+<!ELEMENT sec_form_action (#PCDATA)>
+<!ELEMENT sec_form_method (#PCDATA)>
+<!ELEMENT sec_form_target (#PCDATA)>
+<!ELEMENT sec_form_notification (#PCDATA)>
+<!ELEMENT sec_form_optional (#PCDATA)>
+<!ELEMENT sec_form_hidden (#PCDATA)>
+<!ELEMENT pageno (#PCDATA)>
+<!ELEMENT esign (#PCDATA)>
+
+<!ELEMENT sqlqueries (insert_query+, update_query+, select_query+)>
+<!ELEMENT insert_query (#PCDATA)>
+<!ELEMENT update_query (#PCDATA)>
+<!ELEMENT select_query (#PCDATA)>
+
+<!ELEMENT field (field_id, field_label, field_name, question_label, ePROControlType, ismandatory, ControlType, field_value, reason_value, columnname,  codelist?,data_type, max_len,table_type, 
+help_string, error_string, disable_field,query_status,raise_query,change_data_withoutqry,lock_status,monitor_status, notes, attachments,protocol_help, missing_data,global_update,isderived,formula,partialdate,dbcolvalue,tablename,    
+  backcolor,imgfilename*,imgcoordinates*,control*,ctlname*,coordinates*, rule*)>
+<!ELEMENT field_id (#PCDATA)>
+<!ELEMENT field_label (#PCDATA)>
+<!ELEMENT error_string (#PCDATA)>
+<!ELEMENT field_name (#PCDATA)>
+<!ELEMENT question_label (#PCDATA)>
+<!ELEMENT ePROControlType (#PCDATA)>
+<!ELEMENT ismandatory (#PCDATA)>
+<!ELEMENT ControlType (#PCDATA)>
+<!ELEMENT field_value (#PCDATA)>
+<!ELEMENT reason_value (#PCDATA)>
+<!ELEMENT data_type (#PCDATA)>
+<!ELEMENT max_len (#PCDATA)>
+<!ELEMENT tablename (#PCDATA)>
+<!ELEMENT columnname (#PCDATA)>
+<!ELEMENT dbcolvalue (#PCDATA)>
+<!ELEMENT table_type (#PCDATA)>
+<!ELEMENT query_status (value, url, params*)>
+<!ELEMENT raise_query (value, url, params*)>
+<!ELEMENT change_data_withoutqry (value, url, params*)>
+<!ELEMENT lock_status (value, url, params*)>
+<!ELEMENT monitor_status (value, url, params*)>
+<!ELEMENT imgcoordinates (control*)>
+<!ELEMENT control (ctlname, coordinates)>
+<!ELEMENT imgfilename (#PCDATA)>
+<!ELEMENT ctlname  (#PCDATA)>
+<!ELEMENT coordinates (#PCDATA)>
+<!ELEMENT notes (value, url, params*)>
+<!ELEMENT attachments (value, url, params*)>
+<!ELEMENT protocol_help (value, url, params*)>
+<!ELEMENT missing_data (value, url, params*)>
+<!ELEMENT global_update (value, url, params*)>
+<!ELEMENT isderived (#PCDATA)>
+<!ELEMENT formula (#PCDATA)>
+<!ELEMENT partialdate (#PCDATA)>
+<!ELEMENT rule (rule_id, rule_name, rule_text,rule_desc,rule_execorder,rule_isattachment,rule_override)>
+<!ELEMENT url (#PCDATA)>
+<!ELEMENT value (#PCDATA)>
+<!ELEMENT name (#PCDATA)>
+<!ELEMENT params (name, value)>
+<!ELEMENT help_string (#PCDATA)>
+<!ELEMENT disable_field (#PCDATA)>
+<!ELEMENT backcolor (#PCDATA)>
+<!ELEMENT codelist (#PCDATA)>
+<!ELEMENT rule_execorder (#PCDATA)>
+<!ELEMENT rule_isattachment (#PCDATA)>
+<!ELEMENT rule_override (#PCDATA)>
+<!-- End of DTD -->

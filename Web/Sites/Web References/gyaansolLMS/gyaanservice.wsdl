@@ -1,0 +1,300 @@
+<?xml version="1.0" encoding="utf-8"?>
+<wsdl:definitions xmlns:http="http://schemas.xmlsoap.org/wsdl/http/" xmlns:soapenc="http://schemas.xmlsoap.org/soap/encoding/" xmlns:mime="http://schemas.xmlsoap.org/wsdl/mime/" xmlns:tns="http://gyaanedu.com/" xmlns:soap="http://schemas.xmlsoap.org/wsdl/soap/" xmlns:tm="http://microsoft.com/wsdl/mime/textMatching/" xmlns:s="http://www.w3.org/2001/XMLSchema" xmlns:soap12="http://schemas.xmlsoap.org/wsdl/soap12/" targetNamespace="http://gyaanedu.com/" xmlns:wsdl="http://schemas.xmlsoap.org/wsdl/">
+  <wsdl:documentation xmlns:wsdl="http://schemas.xmlsoap.org/wsdl/">GyaanEdu TRIANZ Web Services</wsdl:documentation>
+  <wsdl:types>
+    <s:schema elementFormDefault="qualified" targetNamespace="http://gyaanedu.com/">
+      <s:element name="UpdateUser">
+        <s:complexType>
+          <s:sequence>
+            <s:element minOccurs="0" maxOccurs="1" name="trialName" type="s:string" />
+            <s:element minOccurs="0" maxOccurs="1" name="userID" type="s:string" />
+            <s:element minOccurs="0" maxOccurs="1" name="firstName" type="s:string" />
+            <s:element minOccurs="0" maxOccurs="1" name="lastName" type="s:string" />
+            <s:element minOccurs="0" maxOccurs="1" name="emailID" type="s:string" />
+            <s:element minOccurs="1" maxOccurs="1" name="userStatus" type="s:boolean" />
+            <s:element minOccurs="0" maxOccurs="1" name="roleCode" type="s:string" />
+            <s:element minOccurs="0" maxOccurs="1" name="siteIDs" type="s:string" />
+          </s:sequence>
+        </s:complexType>
+      </s:element>
+      <s:element name="UpdateUserResponse">
+        <s:complexType>
+          <s:sequence>
+            <s:element minOccurs="0" maxOccurs="1" name="UpdateUserResult" type="s:string" />
+          </s:sequence>
+        </s:complexType>
+      </s:element>
+      <s:element name="UpdateRole">
+        <s:complexType>
+          <s:sequence>
+            <s:element minOccurs="0" maxOccurs="1" name="trialName" type="s:string" />
+            <s:element minOccurs="0" maxOccurs="1" name="roleID" type="s:string" />
+            <s:element minOccurs="0" maxOccurs="1" name="roleName" type="s:string" />
+          </s:sequence>
+        </s:complexType>
+      </s:element>
+      <s:element name="UpdateRoleResponse">
+        <s:complexType>
+          <s:sequence>
+            <s:element minOccurs="0" maxOccurs="1" name="UpdateRoleResult" type="s:string" />
+          </s:sequence>
+        </s:complexType>
+      </s:element>
+      <s:element name="UpdateSite">
+        <s:complexType>
+          <s:sequence>
+            <s:element minOccurs="0" maxOccurs="1" name="trialName" type="s:string" />
+            <s:element minOccurs="0" maxOccurs="1" name="siteID" type="s:string" />
+            <s:element minOccurs="0" maxOccurs="1" name="siteIdentifier" type="s:string" />
+            <s:element minOccurs="0" maxOccurs="1" name="siteName" type="s:string" />
+          </s:sequence>
+        </s:complexType>
+      </s:element>
+      <s:element name="UpdateSiteResponse">
+        <s:complexType>
+          <s:sequence>
+            <s:element minOccurs="0" maxOccurs="1" name="UpdateSiteResult" type="s:string" />
+          </s:sequence>
+        </s:complexType>
+      </s:element>
+      <s:element name="GetPassStatus">
+        <s:complexType>
+          <s:sequence>
+            <s:element minOccurs="0" maxOccurs="1" name="trialName" type="s:string" />
+            <s:element minOccurs="0" maxOccurs="1" name="userID" type="s:string" />
+          </s:sequence>
+        </s:complexType>
+      </s:element>
+      <s:element name="GetPassStatusResponse">
+        <s:complexType>
+          <s:sequence>
+            <s:element minOccurs="1" maxOccurs="1" name="GetPassStatusResult" type="s:boolean" />
+          </s:sequence>
+        </s:complexType>
+      </s:element>
+      <s:element name="SetPassStatus">
+        <s:complexType>
+          <s:sequence>
+            <s:element minOccurs="0" maxOccurs="1" name="trialName" type="s:string" />
+            <s:element minOccurs="0" maxOccurs="1" name="strUsersList" type="s:string" />
+          </s:sequence>
+        </s:complexType>
+      </s:element>
+      <s:element name="SetPassStatusResponse">
+        <s:complexType>
+          <s:sequence>
+            <s:element minOccurs="0" maxOccurs="1" name="SetPassStatusResult" type="s:string" />
+          </s:sequence>
+        </s:complexType>
+      </s:element>
+      <s:element name="SaveUpdateTrial">
+        <s:complexType>
+          <s:sequence>
+            <s:element minOccurs="0" maxOccurs="1" name="trialCode" type="s:string" />
+            <s:element minOccurs="0" maxOccurs="1" name="trialName" type="s:string" />
+            <s:element minOccurs="0" maxOccurs="1" name="userName" type="s:string" />
+            <s:element minOccurs="0" maxOccurs="1" name="userPassword" type="s:string" />
+          </s:sequence>
+        </s:complexType>
+      </s:element>
+      <s:element name="SaveUpdateTrialResponse">
+        <s:complexType>
+          <s:sequence>
+            <s:element minOccurs="0" maxOccurs="1" name="SaveUpdateTrialResult" type="s:string" />
+          </s:sequence>
+        </s:complexType>
+      </s:element>
+    </s:schema>
+  </wsdl:types>
+  <wsdl:message name="UpdateUserSoapIn">
+    <wsdl:part name="parameters" element="tns:UpdateUser" />
+  </wsdl:message>
+  <wsdl:message name="UpdateUserSoapOut">
+    <wsdl:part name="parameters" element="tns:UpdateUserResponse" />
+  </wsdl:message>
+  <wsdl:message name="UpdateRoleSoapIn">
+    <wsdl:part name="parameters" element="tns:UpdateRole" />
+  </wsdl:message>
+  <wsdl:message name="UpdateRoleSoapOut">
+    <wsdl:part name="parameters" element="tns:UpdateRoleResponse" />
+  </wsdl:message>
+  <wsdl:message name="UpdateSiteSoapIn">
+    <wsdl:part name="parameters" element="tns:UpdateSite" />
+  </wsdl:message>
+  <wsdl:message name="UpdateSiteSoapOut">
+    <wsdl:part name="parameters" element="tns:UpdateSiteResponse" />
+  </wsdl:message>
+  <wsdl:message name="GetPassStatusSoapIn">
+    <wsdl:part name="parameters" element="tns:GetPassStatus" />
+  </wsdl:message>
+  <wsdl:message name="GetPassStatusSoapOut">
+    <wsdl:part name="parameters" element="tns:GetPassStatusResponse" />
+  </wsdl:message>
+  <wsdl:message name="SetPassStatusSoapIn">
+    <wsdl:part name="parameters" element="tns:SetPassStatus" />
+  </wsdl:message>
+  <wsdl:message name="SetPassStatusSoapOut">
+    <wsdl:part name="parameters" element="tns:SetPassStatusResponse" />
+  </wsdl:message>
+  <wsdl:message name="SaveUpdateTrialSoapIn">
+    <wsdl:part name="parameters" element="tns:SaveUpdateTrial" />
+  </wsdl:message>
+  <wsdl:message name="SaveUpdateTrialSoapOut">
+    <wsdl:part name="parameters" element="tns:SaveUpdateTrialResponse" />
+  </wsdl:message>
+  <wsdl:portType name="GyaanEdu_x0020_TRIANZ_x0020_ServicesSoap">
+    <wsdl:operation name="UpdateUser">
+      <wsdl:documentation xmlns:wsdl="http://schemas.xmlsoap.org/wsdl/">This method accepts input parameters of an Acceliant™ user and persists(Updates Existing Record/Inserts New Record) the information in GyaanEdu™.</wsdl:documentation>
+      <wsdl:input message="tns:UpdateUserSoapIn" />
+      <wsdl:output message="tns:UpdateUserSoapOut" />
+    </wsdl:operation>
+    <wsdl:operation name="UpdateRole">
+      <wsdl:documentation xmlns:wsdl="http://schemas.xmlsoap.org/wsdl/">This method accepts input parameters of an Acceliant™ Roles and persists(Updates Existing Record/Inserts New Record) the information in GyaanEdu™.</wsdl:documentation>
+      <wsdl:input message="tns:UpdateRoleSoapIn" />
+      <wsdl:output message="tns:UpdateRoleSoapOut" />
+    </wsdl:operation>
+    <wsdl:operation name="UpdateSite">
+      <wsdl:documentation xmlns:wsdl="http://schemas.xmlsoap.org/wsdl/">This method accepts input parameters of an Acceliant™ Sites and persists(Updates Existing Record/Inserts New Record) the information in GyaanEdu™.</wsdl:documentation>
+      <wsdl:input message="tns:UpdateSiteSoapIn" />
+      <wsdl:output message="tns:UpdateSiteSoapOut" />
+    </wsdl:operation>
+    <wsdl:operation name="GetPassStatus">
+      <wsdl:documentation xmlns:wsdl="http://schemas.xmlsoap.org/wsdl/">This method accepts trialName and userID as input parameters from Acceliant™ and returns the passstatus information of the user for the trial name from GyaanEdu™.</wsdl:documentation>
+      <wsdl:input message="tns:GetPassStatusSoapIn" />
+      <wsdl:output message="tns:GetPassStatusSoapOut" />
+    </wsdl:operation>
+    <wsdl:operation name="SetPassStatus">
+      <wsdl:documentation xmlns:wsdl="http://schemas.xmlsoap.org/wsdl/">This method accepts trialName and UserList as input parameters from Acceliant™ and persists the passstatus information of the user for the trial name in GyaanEdu™.</wsdl:documentation>
+      <wsdl:input message="tns:SetPassStatusSoapIn" />
+      <wsdl:output message="tns:SetPassStatusSoapOut" />
+    </wsdl:operation>
+    <wsdl:operation name="SaveUpdateTrial">
+      <wsdl:documentation xmlns:wsdl="http://schemas.xmlsoap.org/wsdl/">This method accepts input parameters of an Acceliant™ Trials and persists(Updates Existing Record/Inserts New Record) the information in GyaanEdu™.</wsdl:documentation>
+      <wsdl:input message="tns:SaveUpdateTrialSoapIn" />
+      <wsdl:output message="tns:SaveUpdateTrialSoapOut" />
+    </wsdl:operation>
+  </wsdl:portType>
+  <wsdl:binding name="GyaanEdu_x0020_TRIANZ_x0020_ServicesSoap" type="tns:GyaanEdu_x0020_TRIANZ_x0020_ServicesSoap">
+    <soap:binding transport="http://schemas.xmlsoap.org/soap/http" />
+    <wsdl:operation name="UpdateUser">
+      <soap:operation soapAction="http://gyaanedu.com/UpdateUser" style="document" />
+      <wsdl:input>
+        <soap:body use="literal" />
+      </wsdl:input>
+      <wsdl:output>
+        <soap:body use="literal" />
+      </wsdl:output>
+    </wsdl:operation>
+    <wsdl:operation name="UpdateRole">
+      <soap:operation soapAction="http://gyaanedu.com/UpdateRole" style="document" />
+      <wsdl:input>
+        <soap:body use="literal" />
+      </wsdl:input>
+      <wsdl:output>
+        <soap:body use="literal" />
+      </wsdl:output>
+    </wsdl:operation>
+    <wsdl:operation name="UpdateSite">
+      <soap:operation soapAction="http://gyaanedu.com/UpdateSite" style="document" />
+      <wsdl:input>
+        <soap:body use="literal" />
+      </wsdl:input>
+      <wsdl:output>
+        <soap:body use="literal" />
+      </wsdl:output>
+    </wsdl:operation>
+    <wsdl:operation name="GetPassStatus">
+      <soap:operation soapAction="http://gyaanedu.com/GetPassStatus" style="document" />
+      <wsdl:input>
+        <soap:body use="literal" />
+      </wsdl:input>
+      <wsdl:output>
+        <soap:body use="literal" />
+      </wsdl:output>
+    </wsdl:operation>
+    <wsdl:operation name="SetPassStatus">
+      <soap:operation soapAction="http://gyaanedu.com/SetPassStatus" style="document" />
+      <wsdl:input>
+        <soap:body use="literal" />
+      </wsdl:input>
+      <wsdl:output>
+        <soap:body use="literal" />
+      </wsdl:output>
+    </wsdl:operation>
+    <wsdl:operation name="SaveUpdateTrial">
+      <soap:operation soapAction="http://gyaanedu.com/SaveUpdateTrial" style="document" />
+      <wsdl:input>
+        <soap:body use="literal" />
+      </wsdl:input>
+      <wsdl:output>
+        <soap:body use="literal" />
+      </wsdl:output>
+    </wsdl:operation>
+  </wsdl:binding>
+  <wsdl:binding name="GyaanEdu_x0020_TRIANZ_x0020_ServicesSoap12" type="tns:GyaanEdu_x0020_TRIANZ_x0020_ServicesSoap">
+    <soap12:binding transport="http://schemas.xmlsoap.org/soap/http" />
+    <wsdl:operation name="UpdateUser">
+      <soap12:operation soapAction="http://gyaanedu.com/UpdateUser" style="document" />
+      <wsdl:input>
+        <soap12:body use="literal" />
+      </wsdl:input>
+      <wsdl:output>
+        <soap12:body use="literal" />
+      </wsdl:output>
+    </wsdl:operation>
+    <wsdl:operation name="UpdateRole">
+      <soap12:operation soapAction="http://gyaanedu.com/UpdateRole" style="document" />
+      <wsdl:input>
+        <soap12:body use="literal" />
+      </wsdl:input>
+      <wsdl:output>
+        <soap12:body use="literal" />
+      </wsdl:output>
+    </wsdl:operation>
+    <wsdl:operation name="UpdateSite">
+      <soap12:operation soapAction="http://gyaanedu.com/UpdateSite" style="document" />
+      <wsdl:input>
+        <soap12:body use="literal" />
+      </wsdl:input>
+      <wsdl:output>
+        <soap12:body use="literal" />
+      </wsdl:output>
+    </wsdl:operation>
+    <wsdl:operation name="GetPassStatus">
+      <soap12:operation soapAction="http://gyaanedu.com/GetPassStatus" style="document" />
+      <wsdl:input>
+        <soap12:body use="literal" />
+      </wsdl:input>
+      <wsdl:output>
+        <soap12:body use="literal" />
+      </wsdl:output>
+    </wsdl:operation>
+    <wsdl:operation name="SetPassStatus">
+      <soap12:operation soapAction="http://gyaanedu.com/SetPassStatus" style="document" />
+      <wsdl:input>
+        <soap12:body use="literal" />
+      </wsdl:input>
+      <wsdl:output>
+        <soap12:body use="literal" />
+      </wsdl:output>
+    </wsdl:operation>
+    <wsdl:operation name="SaveUpdateTrial">
+      <soap12:operation soapAction="http://gyaanedu.com/SaveUpdateTrial" style="document" />
+      <wsdl:input>
+        <soap12:body use="literal" />
+      </wsdl:input>
+      <wsdl:output>
+        <soap12:body use="literal" />
+      </wsdl:output>
+    </wsdl:operation>
+  </wsdl:binding>
+  <wsdl:service name="GyaanEdu_x0020_TRIANZ_x0020_Services">
+    <wsdl:documentation xmlns:wsdl="http://schemas.xmlsoap.org/wsdl/">GyaanEdu TRIANZ Web Services</wsdl:documentation>
+    <wsdl:port name="GyaanEdu_x0020_TRIANZ_x0020_ServicesSoap" binding="tns:GyaanEdu_x0020_TRIANZ_x0020_ServicesSoap">
+      <soap:address location="http://www.gyaansol.com/gyaanedutrianzservices/gyaanservices/gyaanservice.asmx" />
+    </wsdl:port>
+    <wsdl:port name="GyaanEdu_x0020_TRIANZ_x0020_ServicesSoap12" binding="tns:GyaanEdu_x0020_TRIANZ_x0020_ServicesSoap12">
+      <soap12:address location="http://www.gyaansol.com/gyaanedutrianzservices/gyaanservices/gyaanservice.asmx" />
+    </wsdl:port>
+  </wsdl:service>
+</wsdl:definitions>

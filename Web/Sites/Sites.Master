@@ -1,0 +1,197 @@
+﻿<%@ Master Language="C#" MasterPageFile="~/MasterFiles/Main.Master" AutoEventWireup="true" CodeBehind="Sites.Master.cs" Inherits="Acceliant.Sites.SitesMaster" %>
+
+<%@ Register Src="~/UserControls/HeaderControl.ascx" TagName="HeaderControl" TagPrefix="uc1" %>
+<asp:Content ID="SitesContent" ContentPlaceHolderID="cphMain" runat="server">
+    <table style="width: 100%;" cellpadding="0" cellspacing="0" border="0" class="BackGroundColor">
+        <tr>
+            <td class="<%=Convert.ToString(Session["ALLOWSCROLL"])%> dyn-color">
+                <table cellpadding="0" cellspacing="0" border="0" width="100%">
+                    <tr>
+                        <td align="left">
+                            <table style="width: 100%;" cellpadding="0" cellspacing="0" border="0">
+                                <tr>
+                                    <td align="left">
+                                        <table width="100%" cellpadding="0" cellspacing="0" border="0">
+                                            <tr>
+                                                <td style="width: 1%">&nbsp;</td>
+                                                <%if (Convert.ToString(ViewState["FromPage"]) != "ADMIN")
+                                                  {%>
+                                                <%if (strViewSitePermission == "1")
+                                                  {%>
+                                                <td class="<%=strBackFillSiteList%>" valign="middle" style="width: 100px;">
+                                                    <table width="100%" cellpadding="2" cellspacing="0" border="0">
+                                                        <tr>
+                                                            <td style="width: 5px"></td>
+                                                            <td valign="middle">
+                                                                <asp:Image ID="imgSiteList" runat="server" ImageAlign="AbsMiddle" ImageUrl="../images/lnb_sitelist_n.png" />
+                                                            </td>
+                                                            <td align="left" class="tdnowrap" valign="middle">
+                                                                <asp:HyperLink ID="lnkSiteList" runat="server" NavigateUrl="SiteList.aspx?PageSelected=SiteList"
+                                                                    SkinID="SubMenu"></asp:HyperLink>
+                                                            </td>
+                                                        </tr>
+                                                    </table>
+                                                </td>
+                                                <%}%>
+                                                <td style="width: 2%">&nbsp;</td>
+                                                <%if (strSiteConfigPermission == "1")
+                                                  {%>
+
+                                                <td class="<%=strBackFillCRFConfigure%>" valign="middle" style="width: 100px;">
+                                                    <table width="100%" cellpadding="2" cellspacing="0" border="0">
+                                                        <tr>
+                                                            <td style="width: 5px"></td>
+                                                            <td valign="middle">
+                                                                <asp:Image ID="imgCRFConfigure" runat="server" ImageAlign="AbsMiddle" ImageUrl="../images/lnb_sitecrfconfigure_n.png" />
+                                                            </td>
+                                                            <td align="left" class="tdnowrap" valign="middle">
+                                                                <asp:HyperLink ID="lnkSiteConfigure" runat="server" NavigateUrl="SiteCRFConfigure.aspx?PageSelected=SiteConfigure"
+                                                                    SkinID="SubMenu"></asp:HyperLink>
+                                                            </td>
+                                                        </tr>
+                                                    </table>
+                                                </td>
+                                                <%}%>
+                                                <td style="width: 2%">&nbsp;</td>
+                                                <%if (strViewGroupPermission == "3")
+                                                  {%>
+                                                <td class="<%=strBackFillSiteGroup%>" valign="middle" style="width: 100px;">
+                                                    <table width="100%" cellpadding="2" cellspacing="0" border="0">
+                                                        <tr>
+                                                            <td style="width: 5px"></td>
+                                                            <td valign="middle">
+                                                                <asp:Image ID="imgGroup" runat="server" ImageAlign="AbsMiddle" ImageUrl="../images/lnb_sitegrplist_n.png" />
+                                                            </td>
+                                                            <td align="left" class="tdnowrap" valign="middle">
+                                                                <asp:HyperLink ID="lnkSiteGroupList" runat="server" NavigateUrl="SiteGroupList.aspx?PageSelected=SiteGroup"
+                                                                    SkinID="SubMenu"></asp:HyperLink>
+                                                            </td>
+                                                        </tr>
+                                                    </table>
+                                                </td>
+                                                <%}%>
+                                                <td style="width: 2%">&nbsp;</td>
+                                                <%if (strCreateGroupPermission == "3")
+                                                  {%>
+                                                <td class="<%=strBackFillCreateGroup%>" valign="middle" style="width: 100px;">
+                                                    <table width="100%" cellpadding="2" cellspacing="0" border="0">
+                                                        <tr>
+                                                            <td style="width: 5px"></td>
+                                                            <td valign="middle">
+                                                                <asp:Image ID="imgCreateGroup" runat="server" ImageAlign="AbsMiddle" ImageUrl="../images/lnb_createsitegrp_n.png" />
+                                                            </td>
+                                                            <td align="left" class="tdnowrap" valign="middle">
+                                                                <asp:HyperLink ID="lnkCreateGroup" runat="server" NavigateUrl="CreateUpdateSiteGroup.aspx?PageSelected=CreateSiteGroup"
+                                                                    SkinID="SubMenu"></asp:HyperLink>
+                                                            </td>
+                                                        </tr>
+                                                    </table>
+                                                </td>
+                                                <%}%>
+                                                <td style="width: 2%">&nbsp;</td>
+
+                                                <%if (strImportExportPermission == "3")
+                                                  {%>
+                                                <td class="<%=strBackFillExportImport%>" valign="middle" style="width: 100px;">
+                                                    <table width="100%" cellpadding="2" cellspacing="0" border="0">
+                                                        <tr>
+                                                            <td valign="middle">
+                                                                <asp:Image ID="imgImportExport" runat="server" ImageAlign="AbsMiddle" ImageUrl="../images/lnb_impexpsite_n.png" />
+                                                            </td>
+                                                            <td align="left" class="tdnowrap" valign="middle">
+                                                                <asp:HyperLink ID="lnkExportImport" runat="server" NavigateUrl="ExportImport.aspx?PageSelected=ExportImport"
+                                                                    SkinID="SubMenu"></asp:HyperLink>
+                                                            </td>
+                                                        </tr>
+                                                    </table>
+                                                </td>
+                                                <%}%>
+                                                <td style="width: 2%">&nbsp;</td>
+                                                <%}%>
+                                                <%if (Convert.ToString(ViewState["FromPage"]) == "ADMIN")
+                                                  {%>
+                                                <%if (strViewSiteAdminPermission == "1")
+                                                  {%>
+                                                <td class="<%=strBackFillSiteList%>" valign="middle" style="width: 100px;">
+                                                    <table width="100%" cellpadding="2" cellspacing="0" border="0">
+                                                        <tr>
+                                                            <td style="width: 5px"></td>
+                                                            <td valign="middle">
+                                                                <asp:Image ID="imgSiteListMaster" runat="server" ImageAlign="AbsMiddle" ImageUrl="../images/lnb_sitelist_n.png" />
+                                                            </td>
+                                                            <td align="left" class="tdnowrap" valign="middle">
+                                                                <asp:HyperLink ID="lnkSiteListMaster" runat="server" NavigateUrl="SiteList.aspx?PageSelected=SiteListMaster&FromPage=ADMIN"
+                                                                    SkinID="SubMenu"></asp:HyperLink>
+                                                            </td>
+                                                        </tr>
+                                                    </table>
+                                                </td>
+                                                <%}%>
+                                                <td style="width: 2%">&nbsp;</td>
+                                                <%if (strCreateSitePermission == "1")
+                                                  {%>
+                                                <td class="<%=strBackFillCreateSite%>" valign="middle" style="width: 100px;">
+                                                    <table width="100%" cellpadding="2" cellspacing="0" border="0">
+                                                        <tr>
+                                                            <td style="width: 5px"></td>
+                                                            <td valign="middle">
+                                                                <asp:Image ID="imgCreateSite" runat="server" ImageAlign="AbsMiddle" ImageUrl="../images/lnb_createsite_n.png" />
+                                                            </td>
+                                                            <td align="left" class="tdnowrap" valign="middle">
+                                                                <asp:HyperLink ID="lnkCreateSite" runat="server" NavigateUrl="CreateUpdateSite.aspx?PageSelected=CreateSite&FromPage=ADMIN"
+                                                                    SkinID="SubMenu" Text="Create Site"></asp:HyperLink>
+                                                            </td>
+                                                        </tr>
+                                                    </table>
+                                                </td>
+                                                <%}%>
+                                                <td style="width: 2%">&nbsp;</td>
+                                                <%}%>
+
+                                                <td valign="middle">
+                                                    <table width="100%" cellpadding="2" cellspacing="0" border="0">
+                                                        <tr>
+                                                            <td>&nbsp;&nbsp;&nbsp;&nbsp;</td>
+                                                        </tr>
+                                                    </table>
+                                                </td>
+                                            </tr>
+                                        </table>
+                                    </td>
+                                    <td align="right" style="width: 15%;">
+                                        <uc1:HeaderControl ID="HeaderControl1" runat="server" />
+                                    </td>
+                                </tr>
+                            </table>
+                        </td>
+
+                    </tr>
+                </table>
+            </td>
+        </tr>
+        <%if (Convert.ToString(Session["ALLOWSCROLL"]) == "scroll")
+          {
+        %>
+        <tr style="height: 50px">
+            <td>&nbsp;
+            </td>
+        </tr>
+        <%} %>
+        <tr>
+            <td style="width: 84%; height: 100%" valign="top">
+                <table width="100%" cellpadding="0" cellspacing="0" border="0">
+                    <tr>
+                        <td valign="top">
+                            <!-- Place your right hand content here. Change the content only -->
+                            <asp:ContentPlaceHolder ID="cphSite" runat="server">
+                            </asp:ContentPlaceHolder>
+                        </td>
+                    </tr>
+                </table>
+            </td>
+        </tr>
+    </table>
+    <asp:HiddenField ID="hinhDisplayFlag" runat="server" />
+    <asp:HiddenField ID="hinhCurrMenu" runat="server" />
+</asp:Content>
+

@@ -1,0 +1,135 @@
+﻿<%@ Master Language="C#" MasterPageFile="~/MasterFiles/Main.Master" AutoEventWireup="true" CodeBehind="Coding.Master.cs" Inherits="Acceliant.Coding.CodingMaster" %>
+
+<%@ Register Src="~/UserControls/HeaderControl.ascx" TagName="HeaderControl" TagPrefix="uc1" %>
+<asp:Content ID="CodingContent" ContentPlaceHolderID="cphMain" runat="server">
+    <script type="text/javascript" language="javascript">
+        function SearchDict(strFromPage, strJobID, strPaceJobID, strVTermID) {
+            if (strFromPage != "JobList" && strFromPage != "") {
+                document.getElementById('<%=hinhJobID.ClientID%>').value = document.getElementById("cphMain_cphCoding_hinhJobID").value;
+                document.getElementById('<%=hinhPaceJobID.ClientID%>').value = document.getElementById("cphMain_cphCoding_hinhPaceJobID").value;
+                document.getElementById('<%=hinhVTermID.ClientID%>').value = document.getElementById("cphMain_cphCoding_hinhVTermID").value;
+                document.getElementById('<%=hinhCTermID.ClientID%>').value = document.getElementById("cphMain_cphCoding_hinhCTermID").value;
+                document.getElementById('<%=hinhVTerm.ClientID%>').value = document.getElementById("cphMain_cphCoding_hinhVTerm").value;
+                document.getElementById('<%=hinhDictCode.ClientID%>').value = document.getElementById("cphMain_cphCoding_hinhDictCode").value;
+                document.getElementById('<%=hinhLLTName.ClientID%>').value = document.getElementById("cphMain_cphCoding_hinhLLTName").value;
+                document.getElementById('<%=hinhUID.ClientID%>').value = document.getElementById("cphMain_cphCoding_hinhUID").value;
+                document.getElementById('<%=hinhName.ClientID%>').value = document.getElementById("cphMain_cphCoding_hinhName").value;
+            }
+            else if (strFromPage == "JobList" || strFromPage == "") {
+                document.getElementById('<%=hinhJobID.ClientID%>').value = strJobID;
+                document.getElementById('<%=hinhPaceJobID.ClientID%>').value = strPaceJobID;
+                document.getElementById('<%=hinhVTermID.ClientID%>').value = strVTermID;
+            }
+        return true;
+    }
+    function SelectedFilter(KeyPhraseValue, PhraseValue, Filterby) {
+        document.getElementById('<%=hinhJobID.ClientID%>').value = document.getElementById("cphMain_cphCoding_hinhJobID").value;
+        document.getElementById('<%=hinhPaceJobID.ClientID%>').value = document.getElementById("cphMain_cphCoding_hinhPaceJobID").value;
+        document.getElementById('<%=hinhVTermID.ClientID%>').value = document.getElementById("cphMain_cphCoding_hinhVTermID").value;
+        document.getElementById('<%=hinhCTermID.ClientID%>').value = document.getElementById("cphMain_cphCoding_hinhCTermID").value;
+        document.getElementById('<%=hinhVTerm.ClientID%>').value = document.getElementById("cphMain_cphCoding_hinhVTerm").value;
+        document.getElementById('<%=hinhDictCode.ClientID%>').value = document.getElementById("cphMain_cphCoding_hinhDictCode").value;
+        document.getElementById('<%=hinhLLTName.ClientID%>').value = document.getElementById("cphMain_cphCoding_hinhLLTName").value;
+        document.getElementById('<%=hinhUID.ClientID%>').value = document.getElementById("cphMain_cphCoding_hinhUID").value;
+        document.getElementById('<%=hinhKeyPhraseFilter.ClientID%>').value = KeyPhraseValue;
+        document.getElementById('<%=hinhPhraseFilter.ClientID%>').value = Filterby + '~' + PhraseValue;
+        return true;
+    }
+
+    </script>
+    <table style="width: 100%;" cellpadding="0" cellspacing="0" border="0">
+        <tr>
+            <td class="<%=Convert.ToString(Session["ALLOWSCROLL"])%> dyn-color">
+                <table style="width: 100%; margin-top: 0px;" cellpadding="0" cellspacing="0" border="0">
+                    <tr>
+                        <td style="width: 88%" align="left">
+                            <table width="100%" cellpadding="0" cellspacing="0" border="0">
+                                <tr>
+                                    <td style="width: 1%">&nbsp;</td>
+                                    <td class="<%=strBackFillJobList%>" style="width: 8%" valign="middle">
+                                        <table width="100%" cellpadding="2" cellspacing="0" border="0">
+                                            <tr>
+                                                <td valign="middle" style="width: 5%">
+                                                    <asp:Image ID="imgJobList" runat="server" ImageAlign="AbsMiddle" ImageUrl="../images/lnb_coding_n.png" />
+                                                </td>
+                                                <td style="width: 95%" align="left" class="tdnowrap" valign="middle">
+                                                    <asp:HyperLink ID="lnkJobList" runat="server" NavigateUrl="JobList.aspx?PageSelected=JobList"
+                                                        SkinID="SubMenu"></asp:HyperLink>
+                                                </td>
+                                            </tr>
+                                        </table>
+                                    </td>
+                                    <%if (strCreatePermission == "1")
+                                      { %>
+                                    <td class="<%=strBackFillCreateJob%>" style="width: 10%">
+                                        <table width="100%" cellpadding="2" cellspacing="0" border="0">
+                                            <tr>
+                                                <td valign="middle" style="width: 5%">
+                                                    <asp:Image ID="imgCreateJob" runat="server" ImageAlign="Right" ImageUrl="../images/lnb_createjob_n.png" />
+                                                </td>
+                                                <td style="width: 95%" align="left" class="tdnowrap" valign="middle">
+                                                    <asp:HyperLink ID="lnkCreateJob" runat="server" NavigateUrl="CreateUpdateJob.aspx?PageSelected=CreateJob"
+                                                        SkinID="SubMenu"></asp:HyperLink>
+                                                </td>
+                                            </tr>
+                                        </table>
+                                    </td>
+                                    <%}%>
+                                    <td style="width: 82%">
+                                        <table width="100%" cellpadding="2" cellspacing="0" border="0">
+                                            <tr>
+                                                <td valign="middle" style="width: 5%"></td>
+
+                                                <td style="width: 50%" class="tdnowrap"></td>
+
+                                            </tr>
+                                        </table>
+                                    </td>
+                                </tr>
+                            </table>
+                        </td>
+                        <td align="right" style="width: 12%">
+                            <uc1:HeaderControl ID="HeaderControl1" runat="server" />
+                        </td>
+                    </tr>
+                </table>
+            </td>
+        </tr>
+        <%if (Convert.ToString(Session["ALLOWSCROLL"]) == "scroll")
+          {
+        %>
+        <tr style="height: 50px">
+            <td>&nbsp;
+            </td>
+        </tr>
+        <%} %>
+        <tr>
+            <td style="width: 84%; height: 100%" valign="top">
+                <table width="100%" cellpadding="0" cellspacing="0" border="0">
+                    <tr>
+                        <td valign="top">
+                            <!-- Place your right hand content here. Change the content only -->
+                            <asp:ContentPlaceHolder ID="cphCoding" runat="server">
+                            </asp:ContentPlaceHolder>
+                        </td>
+                    </tr>
+                </table>
+            </td>
+        </tr>
+    </table>
+    <asp:HiddenField ID="hinhDisplayFlag" runat="server" />
+    <asp:HiddenField ID="hinhCurrMenu" runat="server" />
+    <asp:HiddenField ID="hinhJobID" runat="server" />
+    <asp:HiddenField ID="hinhPaceJobID" runat="server" />
+    <asp:HiddenField ID="hinhVTermID" runat="server" />
+    <asp:HiddenField ID="hinhCTermID" runat="server" />
+    <asp:HiddenField ID="hinhVTerm" runat="server" />
+    <asp:HiddenField ID="hinhLLTName" runat="server" />
+    <asp:HiddenField ID="hinhUID" runat="server" />
+    <asp:HiddenField ID="hinhDictCode" runat="server" />
+    <asp:HiddenField ID="hinhDictionaryID" runat="server" />
+    <asp:HiddenField ID="hinhName" runat="server" />
+    <asp:HiddenField ID="hinhKeyPhraseFilter" runat="server" />
+    <asp:HiddenField ID="hinhPhraseFilter" runat="server" />
+</asp:Content>
+

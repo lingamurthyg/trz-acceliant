@@ -1,0 +1,51 @@
+<?xml version="1.0" encoding="utf-8" ?>
+<Trials>
+  <SANITY>
+    <DataFilesPath>\\172.16.50.93\AcceliantData\datafiles\SANITY\</DataFilesPath>
+    <Videos>
+      <Video Name="1st Video">intro.wmv</Video>
+      <Video Name="2nd Video">myFirstWorkflow.wmv</Video>
+    </Videos>
+    <Documents>
+      <Document Name="Why Eectronic patient reported outcomes">Why_Eectronic_patient_reported_outcomes.pdf</Document>
+      <Document Name="Use Of ePro">Use_Of_ePro.pdf</Document>
+    </Documents>
+    <HelpDeskMailID>helpdesk.afferenz@com</HelpDeskMailID>
+  </SANITY>
+  <Trial1>
+    <DataFilesPath>\\172.16.50.57\AcceliantData\datafiles\Trial1\</DataFilesPath>
+    <Videos>
+      <Video Name="1st Video">intro.wmv</Video>
+      <Video Name="2nd Video">myFirstWorkflow.wmv</Video>
+    </Videos>
+    <Documents>
+      <Document Name="Why Eectronic patient reported outcomes">Why_Eectronic_patient_reported_outcomes.pdf</Document>
+      <Document Name="Use Of ePro">Use_Of_ePro.pdf</Document>
+    </Documents>
+    <HelpDeskMailID>helpdesk.afferenz@com</HelpDeskMailID>
+  </Trial1>
+  <Trial5>
+    <DataFilesPath>\\172.16.50.98\AcceliantData\datafiles\Trial5\</DataFilesPath>
+    <Videos>
+      <Video Name="1st Video">intro.wmv</Video>
+      <Video Name="2nd Video">myFirstWorkflow.wmv</Video>
+    </Videos>
+    <Documents>
+      <Document Name="Why Eectronic patient reported outcomes">Why_Eectronic_patient_reported_outcomes.pdf</Document>
+      <Document Name="Use Of ePro">Use_Of_ePro.pdf</Document>
+    </Documents>
+    <HelpDeskMailID>helpdesk.afferenz@com</HelpDeskMailID>
+  </Trial5>
+  <EPROMERGE>
+    <DataFilesPath>\\172.16.50.58\AcceliantData\datafiles\EPROMERGE\</DataFilesPath>
+    <Videos>
+      <Video Name="1st Video">intro.wmv</Video>
+      <Video Name="2nd Video">myFirstWorkflow.wmv</Video>
+    </Videos>
+    <Documents>
+      <Document Name="Why Eectronic patient reported outcomes">Why_Eectronic_patient_reported_outcomes.pdf</Document>
+      <Document Name="Use Of ePro">Use_Of_ePro.pdf</Document>
+    </Documents>
+    <HelpDeskMailID>helpdesk.afferenz@com</HelpDeskMailID>
+  </EPROMERGE>
+</Trials>

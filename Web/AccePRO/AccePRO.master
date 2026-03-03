@@ -1,0 +1,204 @@
+﻿<%@ Master Language="C#" MasterPageFile="~/MasterFiles/Main.Master" AutoEventWireup="true" CodeBehind="AccePRO.master.cs" Inherits="Acceliant.AccePRO.AccePROMaster" %>
+
+<%@ Register Src="~/UserControls/HeaderControl.ascx" TagName="HeaderControl" TagPrefix="uc1" %>
+<asp:Content ID="ePROContent" ContentPlaceHolderID="cphMain" runat="server">
+    <script type="text/javascript" language="javascript">
+
+    </script>
+    <table width="100%" border="0" cellpadding="0" cellspacing="0" class="BackGroundColor">
+        <tr>
+            <td class="<%=Convert.ToString(Session["ALLOWSCROLL"])%> dyn-color">
+                <table cellpadding="0" cellspacing="0" border="0" width="100%">
+                    <tr>
+                        <td align="left">
+                            <table style="margin-top: 0px;" cellpadding="0" cellspacing="0" border="0">
+                                <tr>
+                                    <td align="left" class="tdnowrap" valign="middle">
+                                        <table cellpadding="0" cellspacing="0" border="0">
+                                            <tr>
+                                                <td style="width: 1%">&nbsp;
+                                                </td>
+                                                <%if (strEnrollPermission == "1")
+                                                  {%>
+                                                <td align="left" class="<%=strBackFillEnrollment%>">
+                                                    <table width="100%" cellpadding="2" cellspacing="0" border="0">
+                                                        <tr>
+                                                            <%-- <td style="width: 5px"></td>--%>
+                                                            <td valign="middle">
+                                                                <asp:Image ID="imgEnrollment" runat="server" ImageAlign="AbsMiddle" ImageUrl="../images/lnb_enrollment_n.png" />
+                                                            </td>
+                                                            <td align="left" class="tdnowrap" valign="middle">
+                                                                <asp:HyperLink ID="lnkEnrollment" runat="server" NavigateUrl="~/AccePRO/EProPatientlist.aspx?PageSelected=Enrollment"
+                                                                    SkinID="SubMenu"></asp:HyperLink>
+                                                            </td>
+                                                            <td style="width: 5px"></td>
+                                                        </tr>
+                                                    </table>
+                                                </td>
+                                                <%}%>
+                                                <td valign="middle">
+                                                    <table width="100%" cellpadding="2" cellspacing="0" border="0">
+                                                        <tr>
+                                                            <td>&nbsp;&nbsp;&nbsp;&nbsp;</td>
+                                                        </tr>
+                                                    </table>
+                                                </td>
+                                                <%if (strePROUserListPermission == "1")
+                                                  {%>
+                                                <td align="left" class="<%=strBackFillePROUser%>">
+                                                    <table width="100%" cellpadding="2" cellspacing="0" border="0">
+                                                        <tr>
+                                                            <td style="width: 5px"></td>
+                                                            <td valign="middle">
+                                                                <asp:Image ID="imgPROUsers" runat="server" ImageAlign="AbsMiddle" ImageUrl="../images/user-list-icon.png" />
+                                                            </td>
+                                                            <td align="left" class="tdnowrap" valign="middle">
+                                                                <asp:HyperLink ID="lnkePROUsers" runat="server" NavigateUrl="~/AccePRO/EProUsers.aspx?PageSelected=ePROUser"
+                                                                    SkinID="SubMenu"></asp:HyperLink>
+                                                            </td>
+                                                            <td style="width: 5px"></td>
+                                                        </tr>
+                                                    </table>
+                                                </td>
+                                                <%}%>
+                                                <td valign="middle">
+                                                    <table width="100%" cellpadding="2" cellspacing="0" border="0">
+                                                        <tr>
+                                                            <td>&nbsp;&nbsp;&nbsp;&nbsp;</td>
+                                                        </tr>
+                                                    </table>
+                                                </td>
+                                                <%if (strSectionListPermission == "1")
+                                                  {%>
+                                                <td align="left" class="<%=strBackFillForms%>">
+                                                    <table width="100%" cellpadding="2" cellspacing="0" border="0">
+                                                        <tr>
+                                                            <td style="width: 5px"></td>
+                                                            <td valign="middle">
+                                                                <asp:Image ID="imgSectionList" runat="server" ImageAlign="AbsMiddle" ImageUrl="../images/lnb_forms_n.png" />
+                                                            </td>
+                                                            <td align="left" class="tdnowrap" valign="middle">
+                                                                <asp:HyperLink ID="lnkSectionList" runat="server" NavigateUrl="~/AccePRO/EProSectionList.aspx?PageSelected=SectionList"
+                                                                    SkinID="SubMenu"></asp:HyperLink>
+                                                            </td>
+                                                            <td style="width: 5px"></td>
+                                                        </tr>
+                                                    </table>
+                                                </td>
+                                                <%}%>
+                                                <td valign="middle">
+                                                    <table width="100%" cellpadding="2" cellspacing="0" border="0">
+                                                        <tr>
+                                                            <td>&nbsp;&nbsp;&nbsp;&nbsp;</td>
+                                                        </tr>
+                                                    </table>
+                                                </td>
+                                                <%if (strMessagesPermission == "1")
+                                                  {%>
+                                                <td align="left" class="<%=strBackFillMessages%>">
+                                                    <table width="100%" cellpadding="2" cellspacing="0" border="0">
+                                                        <tr>
+                                                            <td style="width: 5px"></td>
+                                                            <td valign="middle">
+                                                                <asp:Image ID="imgMessages" runat="server" ImageAlign="AbsMiddle" ImageUrl="../images/mail_forward.png" />
+                                                            </td>
+                                                            <td align="left" class="tdnowrap" valign="middle">
+                                                                <asp:HyperLink ID="lnkMessages" runat="server" NavigateUrl="~/AccePRO/Folderdetails.aspx?PageSelected=Messages&FROMPAGE=EPRO&fromFolderID=2"
+                                                                    SkinID="SubMenu"></asp:HyperLink>
+                                                            </td>
+                                                            <td style="width: 5px"></td>
+                                                        </tr>
+                                                    </table>
+                                                </td>
+                                                <%}%>
+                                                <td valign="middle">
+                                                    <table width="100%" cellpadding="2" cellspacing="0" border="0">
+                                                        <tr>
+                                                            <td>&nbsp;&nbsp;&nbsp;&nbsp;</td>
+                                                        </tr>
+                                                    </table>
+                                                </td>
+                                                <%if (strCreateUsersPermission == "1")
+                                                  {%>
+                                                <td align="left" class="<%=strBackFillCreateUser%>">
+                                                    <table width="100%" cellpadding="2" cellspacing="0" border="0">
+                                                        <tr>
+                                                            <td style="width: 5px"></td>
+                                                            <td valign="middle">
+                                                                <asp:Image ID="imgCreateUser" runat="server" ImageAlign="AbsMiddle" ImageUrl="../images/create-usersml-icon.png" />
+                                                            </td>
+                                                            <td align="left" class="tdnowrap" valign="middle">
+                                                                <asp:HyperLink ID="lnkCreateUser" runat="server" NavigateUrl="~/AccePRO/EProCreateUser.aspx?PageSelected=CreateUser"
+                                                                    SkinID="SubMenu"></asp:HyperLink>
+                                                            </td>
+                                                            <td style="width: 5px"></td>
+                                                        </tr>
+                                                    </table>
+                                                </td>
+                                                <%}%>
+                                                <td valign="middle">
+                                                    <table width="100%" cellpadding="2" cellspacing="0" border="0">
+                                                        <tr>
+                                                            <td>&nbsp;&nbsp;&nbsp;&nbsp;</td>
+                                                        </tr>
+                                                    </table>
+                                                </td>
+                                                <%if (strImportPermission == "1")
+                                                  {%>
+                                                <td align="left" class="<%=strBackFillImportPatients%>">
+                                                    <table width="100%" cellpadding="2" cellspacing="0" border="0">
+                                                        <tr>
+                                                            <%--  <td style="width: 5px"></td>--%>
+                                                            <td valign="middle">
+                                                                <asp:Image ID="imgImportPatients" runat="server" ImageAlign="AbsMiddle" ImageUrl="../images/ImportLog.png" />
+                                                            </td>
+                                                            <td align="left" class="tdnowrap" valign="middle">
+                                                                <asp:HyperLink ID="lnkImportPatients" runat="server" NavigateUrl="~/AccePRO/EProImportPatients.aspx?PageSelected=ImportPatients"
+                                                                    SkinID="SubMenu"></asp:HyperLink>
+                                                            </td>
+                                                            <td style="width: 5px"></td>
+                                                        </tr>
+                                                    </table>
+                                                </td>
+                                                <%}%>
+                                            </tr>
+                                        </table>
+                                    </td>
+
+                                </tr>
+                            </table>
+                        </td>
+                        <td align="right" style="width: 12%">
+                            <uc1:HeaderControl ID="HeaderControl2" runat="server" />
+                        </td>
+                    </tr>
+                </table>
+
+
+            </td>
+        </tr>
+        <%if (Convert.ToString(Session["ALLOWSCROLL"]) == "scroll")
+          {
+        %>
+        <tr style="height: 5px;">
+            <td>&#160;
+            </td>
+        </tr>
+        <%} %>
+        <tr>
+            <td>
+                <table style="width: 100%" cellpadding="0" cellspacing="0" border="0">
+                    <tr>
+                        <td valign="top">
+                            <!-- Place your right hand content here. Change the content only -->
+                            <asp:ContentPlaceHolder ID="cphePRO" runat="server">
+                            </asp:ContentPlaceHolder>
+                        </td>
+                    </tr>
+                </table>
+            </td>
+        </tr>
+    </table>
+    <asp:HiddenField ID="hinhDisplayFlag" runat="server" />
+    <asp:HiddenField ID="hinhCurrMenu" runat="server" />
+</asp:Content>

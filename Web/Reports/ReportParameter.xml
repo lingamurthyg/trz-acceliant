@@ -1,0 +1,776 @@
+﻿<?xml version="1.0" encoding="utf-8" ?>
+<ReportParameters>
+  <ReportName Name="AdjudicationLog.rpt">
+    <Parameter Key="Param_Adjudication_Header" Value="RES_LBL_RPTHEADERADJUDICATIONLOG" />
+    <Parameter Key="Param_Adjudication_Sponsor" Value="RES_LBL_RPTSPONSOR" />
+    <Parameter Key="Param_Adjudication_ProtocolNo" Value="RES_LBL_RPTPROTOCOLNUMBER" />
+    <Parameter Key="Param_Adjudication_SiteId" Value="RES_LBL_RPTSITEID" />
+    <Parameter Key="Param_Adjudication_SubjectId" Value="RES_LBL_RPTSUBJECTID" />
+    <Parameter Key="Param_Adjudication_VisitName" Value="RES_LBL_RPTVISITNAME" />
+    <Parameter Key="Param_Adjudication_Section" Value="RES_LBL_RPTSECTION" />
+    <Parameter Key="Param_Adjudication_FieldName" Value="RES_LBL_RPTFIELDNAME" />
+    <Parameter Key="Param_Adjudication_RowLabel" Value="RES_LBL_RPTROWLABEL" />
+    <Parameter Key="Param_Adjudication_FirstUser" Value="RES_LBL_RPTFIRSTUSER" />
+    <Parameter Key="Param_Adjudication_FirstEntry" Value="RES_LBL_RPTFIRSTENTRY" />
+    <Parameter Key="Param_Adjudication_SecondUser" Value="RES_LBL_RPTSECONDUSER" />
+    <Parameter Key="Param_Adjudication_SecondEntry" Value="RES_LBL_RPTSECONDENTRY" />
+    <Parameter Key="Param_Adjudication_Final" Value="RES_LBL_RPTFINAL" />
+    <Parameter Key="Param_Adjudication_Reason" Value="RES_LBL_RPTREASON" />
+    <Parameter Key="Param_Adjudication_DatabaseVersionNo" Value="RES_LBL_RPTDBVERSIONNO" />
+    <Parameter Key="Param_Adjudication_ExecutedData" Value="RES_LBL_RPTEXECUTEDDATE" />
+    <Parameter Key="Param_Adjudication_CreatedDate" Value="RES_LBL_RPTCREATEDDATE" />
+  </ReportName>
+  <ReportName Name="AuditTrail.rpt">
+    <Parameter Key="Param_AuditTrial_Header" Value="RES_LBL_RPTHEADERAUDITTRIAL" />
+    <Parameter Key="Param_AuditTrial_SubjectId" Value="RES_LBL_RPTSUBJECTID" />
+    <Parameter Key="Param_AuditTrial_VisitName" Value="RES_LBL_RPTVISITNAME" />
+    <Parameter Key="Param_AuditTrial_Section" Value="RES_LBL_RPTSECTION" />
+    <Parameter Key="Param_AuditTrial_Field" Value="RES_LBL_RPTFIELD" />
+    <Parameter Key="Param_AuditTrial_Value" Value="RES_LBL_RPTVALUE" />
+    <Parameter Key="Param_AuditTrial_DateTimeStamp" Value="RES_LBL_RPTDATETIMESTAMP" />
+    <Parameter Key="Param_AuditTrial_User" Value="RES_LBL_RPTUSER" />
+    <Parameter Key="Param_AuditTrial_Comments" Value="RES_LBL_RPTCOMMENTS" />
+    <Parameter Key="Param_AuditTrial_EndOfReport" Value="RES_LBL_RPTENDOFREPORT" />
+    <Parameter Key="Param_AuditTrial_Page" Value="RES_LBL_RPTPAGE" />
+    <Parameter Key="Param_AuditTrial_GeneratedBy" Value="RES_LBL_RPTGENERATEDBY" />
+    <Parameter Key="Param_AuditTrial_ClinicalSolution" Value="RES_LBL_RPTCLINICALTRIAL" />
+    <Parameter Key="Param_AuditTrial_PrintDate" Value="RES_LBL_RPTPRINTDATE" />
+    <Parameter Key="Param_AuditTrial_Version" Value="RES_LBL_RPTVERSION" />
+  </ReportName>
+  <ReportName Name="AuditTrails.rpt">
+    <Parameter Key="Param_AuditTrials_Header" Value="RES_LBL_RPTHEADERAUDITTRIALS" />
+    <Parameter Key="Param_AuditTrials_SiteId" Value="RES_LBL_RPTSITEID" />
+    <Parameter Key="Param_AuditTrials_SubjectId" Value="RES_LBL_RPTSUBJECTID" />
+    <Parameter Key="Param_AuditTrials_VisitName" Value="RES_LBL_RPTVISITNAME" />
+    <Parameter Key="Param_AuditTrials_DataSet" Value="RES_LBL_RPTDATASET" />
+    <Parameter Key="Param_AuditTrials_RecordNumber"  Value="RES_LBL_RPTRECORDNUMBER" />
+    <Parameter Key="Param_AuditTrials_Field" Value="RES_LBL_RPTFIELD" />
+    <Parameter Key="Param_AuditTrials_Value" Value="RES_LBL_RPTVALUE" />
+    <Parameter Key="Param_AuditTrials_UserId" Value="RES_LBL_RPTUSERID" />
+    <Parameter Key="Param_AuditTrials_DateTime" Value="RES_LBL_RPTDATETIME" />
+    <Parameter Key="Param_AuditTrials_ReasonForChange" Value="RES_LBL_RPTREASONFORCHANGE" />
+    <Parameter Key="Param_AuditTrials_ActionType" Value="RES_LBL_RPTACTIONTYPE" />
+    <Parameter Key="Param_AuditTrials_DeviceType" Value="RES_LBL_RPTDEVICETYPE" />
+  </ReportName>
+  <ReportName Name="clinicalteam.rpt">
+    <Parameter Key="Param_ClinicalTeam_Header" Value="RES_LBL_RPTHEADERCLINICALTEAM" />
+    <Parameter Key="Param_ClinicalTeam_Site" Value="RES_LBL_RPTSITE" />
+    <Parameter Key="Param_ClinicalTeam_UserName" Value="RES_LBL_RPTUSERNAME" />
+    <Parameter Key="Param_ClinicalTeam_Name" Value="RES_LBL_RPTNAME" />
+    <Parameter Key="Param_ClinicalTeam_Email" Value="RES_LBL_RPTEMAIL" />
+    <Parameter Key="Param_ClinicalTeam_WorkPhone" Value="RES_LBL_RPTWORKPHONE" />
+    <Parameter Key="Param_ClinicalTeam_Fax" Value="RES_LBL_RPTFAX" />
+    <Parameter Key="Param_ClinicalTeam_ActiveSuspended" Value="RES_LBL_RPTACTIVESUSPENDED" />
+    <Parameter Key="Param_ClinicalTeam_EndOfReport" Value="RES_LBL_RPTENDOFREPORT" />
+    <Parameter Key="Param_ClinicalTeam_Page" Value="RES_LBL_RPTPAGE" />
+    <Parameter Key="Param_ClinicalTeam_GeneratedBy" Value="RES_LBL_RPTGENERATEDBYACCELIANT" />
+    <Parameter Key="Param_ClinicalTeam_PrintDate" Value="RES_LBL_RPTPRINTDATE" />
+    <Parameter Key="Param_ClinicalTeam_Version" Value="RES_LBL_RPTVERSION" />
+  </ReportName>
+  <ReportName Name="CodeListReport.rpt">
+    <Parameter Key="Param_CodeList_Header"  Value="RES_LBL_RPTHEADERCODELIST" />
+    <Parameter Key="Param_CodeList_Sponsor"  Value="RES_LBL_RPTSPONSOR" />
+    <Parameter Key="Param_CodeList_ProtocolNumber" Value="RES_LBL_RPTPROTOCOLNUMBER" />
+    <Parameter Key="Param_CodeList_CodeListName"  Value="RES_LBL_RPTCODELISTNAME" />
+    <Parameter Key="Param_CodeList_CodeValue" Value="RES_LBL_RPTCODEVALUE" />
+    <Parameter Key="Param_CodeList_CodeName" Value="RES_LBL_RPTCODENAME" />
+    <Parameter Key="Param_CodeList_SectionName"  Value="RES_LBL_RPTSECTIONNAME" />
+    <Parameter Key="Param_CodeList_DisplayOrder"  Value="RES_LBL_RPTDISPLAYORDER" />
+    <Parameter Key="Param_CodeList_DeploymentDate" Value="RES_LBL_RPTDEPLOYMENTDATE" />
+    <Parameter Key="Param_CodeList_TimeStamp" Value="RES_LBL_RPTTIMESTAMP" />
+    <Parameter Key="Param_CodeList_DatabaseVersionNo" Value="RES_LBL_RPTDBVERSIONNO" />
+    <Parameter Key="Param_CodeList_ExecutedDate" Value="RES_LBL_RPTEXECUTEDDATE" />
+    <Parameter Key="Param_CodeList_CreatedDate" Value="RES_LBL_RPTCREATEDDATE" />
+  </ReportName>
+  <ReportName Name="Coding.rpt">
+    <Parameter Key="Param_Coding_Header"  Value="RES_LBL_RPTHEADERCODING" />
+    <Parameter Key="Param_Coding_JobId"  Value="RES_LBL_RPTJOBID" />
+    <Parameter Key="Param_Coding_JobName" Value="RES_LBL_RPTJOBNAME" />
+    <Parameter Key="Param_Coding_DictName" Value="RES_LBL_RPTDICTNAME" />
+    <Parameter Key="Param_Coding_DateOfCreation" Value="RES_LBL_RPTDATEOFCREATION" />
+    <Parameter Key="Param_Coding_LoginId" Value="RES_LBL_RPTLOGINID" />
+    <Parameter Key="Param_Coding_JobStatus" Value="RES_LBL_RPTJOBSTATUS" />
+    <Parameter Key="Param_Coding_CodingStatus" Value="RES_LBL_RPTCODINGSTATUS" />
+    <Parameter Key="Param_Coding_SubjectId" Value="RES_LBL_RPTSUBJECTIDCAPS" />
+    <Parameter Key="Param_Coding_VisitName" Value="RES_LBL_RPTVISITNAMECAPS" />
+    <Parameter Key="Param_Coding_SectionName" Value="RES_LBL_RPTSECTIONNAMECAPS" />
+    <Parameter Key="Param_Coding_FieldName" Value="RES_LBL_RPTFIELDNAMECAPS" />
+    <Parameter Key="Param_Coding_Term" Value="RES_LBL_RPTTERM" />
+    <Parameter Key="Param_Coding_AutoTermText" Value="RES_LBL_RPTAUTOTERMTEXT" />
+    <Parameter Key="Param_Coding_DbVersionNo" Value="RES_LBL_RPTDBVERSIONNO" />
+    <Parameter Key="Param_Coding_ExecutedDate" Value="RES_LBL_RPTEXECUTEDDATE" />
+    <Parameter Key="Param_Coding_CreatedDate" Value="RES_LBL_RPTCREATEDDATE" />
+  </ReportName>
+  <ReportName Name="CRF Field Lock.rpt">
+    <Parameter Key="Param_CRFFieldLock_Heading" Value="RES_LBL_RPTCRFFIELDLOCK" />
+    <Parameter Key="Param_CRFFieldLock_Sponsor" Value="RES_LBL_RPTSPONSOR" />
+    <Parameter Key="Param_CRFFieldLock_ProtocolNumber" Value="RES_LBL_RPTPROTOCOLNUMBER" />
+    <Parameter Key="Param_CRFFieldLock_SiteId" Value="RES_LBL_RPTSITEID" />
+    <Parameter Key="Param_CRFFieldLock_SubjectId" Value="RES_LBL_RPTSUBJECTID" />
+    <Parameter Key="Param_CRFFieldLock_VisitName" Value="RES_LBL_RPTVISITNAME" />
+    <Parameter Key="Param_CRFFieldLock_SectionName" Value="RES_LBL_RPTSECTIONNAMESMALL" />
+    <Parameter Key="Param_CRFFieldLock_FieldName" Value="RES_LBL_RPTFIELDNAME" />
+    <Parameter Key="Param_CRFFieldLock_DBVersionNo" Value="RES_LBL_RPTDBVERSIONNO" />
+    <Parameter Key="Param_CRFFieldLock_PrintDate" Value="RES_LBL_RPTPRINTDATE" />
+    <Parameter Key="Param_CRFFieldLock_ExecDate" Value="RES_LBL_RPTEXECDATE" />
+  </ReportName>
+  <ReportName Name="CRF Lock.rpt">
+    <Parameter Key="Param_CRFLock_Heading" Value="RES_LBL_RPTHEADERCRFLOCK" />
+    <Parameter Key="Param_CRFLock_Sponsor" Value="RES_LBL_RPTSPONSOR" />
+    <Parameter Key="Param_CRFLock_ProtocolNo" Value="RES_LBL_RPTPROTOCOLNUMBER" />
+    <Parameter Key="Param_CRFLock_SiteId" Value="RES_LBL_RPTSITEID" />
+    <Parameter Key="Param_CRFLock_SubjectId" Value="RES_LBL_RPTSUBJECTID" />
+    <Parameter Key="Param_CRFLock_VisitName" Value="RES_LBL_RPTVISITNAME" />
+    <Parameter Key="Param_CRFLock_SectionName" Value="RES_LBL_RPTSECTIONNAMESMALL" />
+    <Parameter Key="Param_CRFLock_DBVersionNo" Value="RES_LBL_RPTDBVERSIONNO" />
+    <Parameter Key="Param_CRFLock_PrintDate" Value="RES_LBL_RPTPRINTDATE" />
+    <Parameter Key="Param_CRFLock_ExecDate" Value="RES_LBL_RPTEXECDATE" />
+  </ReportName>
+  <ReportName Name="CRFAuditTrial.rpt">
+    <Parameter Key="Param_CRFAuditTrial_Heading" Value="RES_LBL_RPTCRFAUDITTRIAL"  />
+    <Parameter Key="Param_CRFAuditTrial_Sponsor" Value="RES_LBL_RPTSPONSOR"  />
+    <Parameter Key="Param_CRFAuditTrial_ProtocolNo" Value="RES_LBL_RPTPROTOCOLNUMBER"  />
+    <Parameter Key="Param_CRFAuditTrial_SiteId" Value="RES_LBL_RPTSITEID"  />
+    <Parameter Key="Param_CRFAuditTrial_SubjectId" Value="RES_LBL_RPTSUBJECTID"  />
+    <Parameter Key="Param_CRFAuditTrial_VisitName" Value="RES_LBL_RPTVISITNAME"  />
+    <Parameter Key="Param_CRFAuditTrial_Section" Value="RES_LBL_RPTSECTION"  />
+    <Parameter Key="Param_CRFAuditTrial_Field" Value="RES_LBL_RPTFIELD"  />
+    <Parameter Key="Param_CRFAuditTrial_Status" Value="RES_LBL_RPTSTATUS"  />
+    <Parameter Key="Param_CRFAuditTrial_OldValue" Value="RES_LBL_RPTOLDVALUE"  />
+    <Parameter Key="Param_CRFAuditTrial_NewValue" Value="RES_LBL_RPTNEWVALUE"  />
+    <Parameter Key="Param_CRFAuditTrial_DateTime" Value="RES_LBL_RPTDATETIME"  />
+    <Parameter Key="Param_CRFAuditTrial_User" Value="RES_LBL_RPTUSER"  />
+    <Parameter Key="Param_CRFAuditTrial_Comments" Value="RES_LBL_RPTCOMMENTS"  />
+    <Parameter Key="Param_CRFAuditTrial_DBVersionNo" Value="RES_LBL_RPTDBVERSIONNO"  />
+    <Parameter Key="Param_CRFAuditTrial_ExecutedDate" Value="RES_LBL_RPTEXECUTEDDATE"  />
+    <Parameter Key="Param_CRFAuditTrial_CreatedDate" Value="RES_LBL_RPTCREATEDDATE"  />
+  </ReportName>
+  <ReportName Name="CRFTracking.rpt">
+    <Parameter Key="Param_CRFTracking_Heading" Value="RES_LBL_RPTCRFTRACKINGHEADER"  />
+    <Parameter Key="Param_CRFTracking_Sponsor" Value="RES_LBL_RPTSPONSOR"  />
+    <Parameter Key="Param_CRFTracking_ProtocolNo" Value="RES_LBL_RPTPROTOCOLNUMBER"  />
+    <Parameter Key="Param_CRFTracking_SiteId" Value="RES_LBL_RPTSITEID"  />
+    <Parameter Key="Param_CRFTracking_SubjectId" Value="RES_LBL_RPTSUBJECTID"  />
+    <Parameter Key="Param_CRFTracking_VisitName" Value="RES_LBL_RPTVISITNAME"  />
+    <Parameter Key="Param_CRFTracking_Section" Value="RES_LBL_RPTSECTION"  />
+    <Parameter Key="Param_CRFTracking_ActionType" Value="RES_LBL_RPTACTIONTYPE"  />
+    <Parameter Key="Param_CRFTracking_ActionDate" Value="RES_LBL_RPTACTIONDATE"  />
+    <Parameter Key="Param_CRFTracking_UserId" Value="RES_LBL_RPTUSERIDSPACE"  />
+    <Parameter Key="Param_CRFTracking_DBVersionNo" Value="RES_LBL_RPTDBVERSIONNO"  />
+    <Parameter Key="Param_CRFTracking_ReportName" Value="RES_LBL_RPTREPORTNAME"  />
+    <Parameter Key="Param_CRFTracking_ExecutedDate" Value="RES_LBL_RPTEXECUTEDDATE"  />
+    <Parameter Key="Param_CRFTracking_CreatedDate" Value="RES_LBL_RPTCREATEDDATE"  />
+  </ReportName>
+  <ReportName Name="CRFTrackingMetrics.rpt">
+    <Parameter Key="Param_CRFTrackingMetrics_Header" Value="RES_LBL_RPTCRFTRACKINGMETRICSHEADER"  />
+    <Parameter Key="Param_CRFTrackingMetrics_Sponsor" Value="RES_LBL_RPTSPONSOR"  />
+    <Parameter Key="Param_CRFTrackingMetrics_Protocol" Value="RES_LBL_RPTPROTOCOLNUMBER"  />
+    <Parameter Key="Param_CRFTrackingMetrics_SiteId" Value="RES_LBL_RPTSITEID"  />
+    <Parameter Key="Param_CRFTrackingMetrics_SubjectId" Value="RES_LBL_RPTSUBJECTID"  />
+    <Parameter Key="Param_CRFTrackingMetrics_VisitName" Value="RES_LBL_RPTVISITNAME"  />
+    <Parameter Key="Param_CRFTrackingMetrics_SectionName" Value="RES_LBL_RPTSECTIONNAMESMALL"  />
+    <Parameter Key="Param_CRFTrackingMetrics_Page" Value="RES_LBL_RPTPAGECOL"  />
+    <Parameter Key="Param_CRFTrackingMetrics_TotalSite" Value="RES_LBL_RPTTOTALSITE"  />
+    <Parameter Key="Param_CRFTrackingMetrics_TotalSubject" Value="RES_LBL_RPTTOTALSUBJECT"  />
+    <Parameter Key="Param_CRFTrackingMetrics_TotalVisit" Value="RES_LBL_RPTTOTALVISIT"  />
+    <Parameter Key="Param_CRFTrackingMetrics_TotalSection" Value="RES_LBL_RPTTOTALSECTION"  />
+    <Parameter Key="Param_CRFTrackingMetrics_DBVersionNo" Value="RES_LBL_RPTDBVERSIONNO"  />
+    <Parameter Key="Param_CRFTrackingMetrics_ExecutedDate" Value="RES_LBL_RPTEXECUTEDDATE"  />
+    <Parameter Key="Param_CRFTrackingMetrics_CreatedDate" Value="RES_LBL_RPTCREATEDDATE"  />
+  </ReportName>
+  <ReportName Name="CRFTrackingMissing.rpt">
+    <Parameter Key="Param_CRFTrackingMissing_Header" Value="RES_LBL_RPTCRFTRACKINGHEADER"  />
+    <Parameter Key="Param_CRFTrackingMissing_SubHeading" Value="RES_LBL_RPTMISSINGSECTIONS"  />
+    <Parameter Key="Param_CRFTrackingMissing_Sponsor" Value="RES_LBL_RPTSPONSOR"  />
+    <Parameter Key="Param_CRFTrackingMissing_ProtocolNo" Value="RES_LBL_RPTPROTOCOLNUMBER"  />
+    <Parameter Key="Param_CRFTrackingMissing_SiteId" Value="RES_LBL_RPTSITEID"  />
+    <Parameter Key="Param_CRFTrackingMissing_SubjectId" Value="RES_LBL_RPTSUBJECTID"  />
+    <Parameter Key="Param_CRFTrackingMissing_VisitName" Value="RES_LBL_RPTVISITNAME"  />
+    <Parameter Key="Param_CRFTrackingMissing_SectionName" Value="RES_LBL_RPTSECTIONNAMESMALL"  />
+    <Parameter Key="Param_CRFTrackingMissing_DbVersionNo" Value="RES_LBL_RPTDBVERSIONNO"  />
+    <Parameter Key="Param_CRFTrackingMissing_PrintDate" Value="RES_LBL_RPTPRINTDATE"  />
+  </ReportName>
+  <ReportName Name="CRFTrackMissingSecMetrics.rpt">
+    <Parameter Key="Param_CRFTrackMissingSecMetrics_Heading" Value="RES_LBL_RPTCRFTRACKINGMISSUNGMETRICS"  />
+    <Parameter Key="Param_CRFTrackMissingSecMetrics_SubHeading" Value="RES_LBL_RPTMISSINGSECTIONS"  />
+    <Parameter Key="Param_CRFTrackMissingSecMetrics_Sponsor" Value="RES_LBL_RPTSPONSOR"  />
+    <Parameter Key="Param_CRFTrackMissingSecMetrics_ProtocolNo" Value="RES_LBL_RPTPROTOCOLNUMBER"  />
+    <Parameter Key="Param_CRFTrackMissingSecMetrics_SiteId" Value="RES_LBL_RPTSITEID"  />
+    <Parameter Key="Param_CRFTrackMissingSecMetrics_SubjectId" Value="RES_LBL_RPTSUBJECTID"  />
+    <Parameter Key="Param_CRFTrackMissingSecMetrics_VisitName" Value="RES_LBL_RPTVISITNAME"  />
+    <Parameter Key="Param_CRFTrackMissingSecMetrics_SectionName" Value="RES_LBL_RPTSECTIONNAMESMALL"  />
+    <Parameter Key="Param_CRFTrackMissingSecMetrics_TotalSite" Value="RES_LBL_RPTTOTALSITE"  />
+    <Parameter Key="Param_CRFTrackMissingSecMetrics_TotalSubject" Value="RES_LBL_RPTTOTALSUBJECT"  />
+    <Parameter Key="Param_CRFTrackMissingSecMetrics_TotalVisit" Value="RES_LBL_RPTTOTALVISIT"  />
+    <Parameter Key="Param_CRFTrackMissingSecMetrics_TotalSections" Value="RES_LBL_RPTTOTALSECTIONS"  />
+    <Parameter Key="Param_CRFTrackMissingSecMetrics_DbVersionNo" Value="RES_LBL_RPTDBVERSIONNO"  />
+    <Parameter Key="Param_CRFTrackMissingSecMetrics_PrintDate" Value="RES_LBL_RPTPRINTDATE"  />
+  </ReportName>
+  <ReportName Name="CTusers.rpt">
+    <Parameter Key="Param_CTUsers_Header" Value="RES_LBL_RPTTRIALUSERHEADING"  />
+    <Parameter Key="Param_CTUsers_LoginId" Value="RES_LBL_RPTLOGINIDSPACE"  />
+    <Parameter Key="Param_CTUsers_FirstName" Value="RES_LBL_RPTFIRSTNAME"  />
+    <Parameter Key="Param_CTUsers_LastName" Value="RES_LBL_RPTLASTNAME"  />
+    <Parameter Key="Param_CTUsers_DateTimeCreated" Value="RES_LBL_RPTDATETIMECREATED"  />
+    <Parameter Key="Param_CTUsers_Phone" Value="RES_LBL_RPTPHONE"  />
+    <Parameter Key="Param_CTUsers_Fax" Value="RES_LBL_RPTFAX"  />
+    <Parameter Key="Param_CTUsers_Email" Value="RES_LBL_RPTEMAIL"  />
+    <Parameter Key="Param_CTUsers_CreatedBy" Value="RES_LBL_RPTCREATEDBY"  />
+    <Parameter Key="Param_CTUsers_EndOfReport" Value="RES_LBL_RPTENDOFREPORT"  />
+    <Parameter Key="Param_CTUsers_Page" Value="RES_LBL_RPTPAGE"  />
+    <Parameter Key="Param_CTUsers_GeneratedBy" Value="RES_LBL_RPTGENERATEDBYACCELIANT"  />
+    <Parameter Key="Param_CTUsers_PrintDate" Value="RES_LBL_RPTPRINTDATE"  />
+    <Parameter Key="Param_CTUsers_Version" Value="RES_LBL_RPTVERSION"  />
+  </ReportName>
+  <ReportName Name="Data Clarification.rpt">
+    <Parameter Key="Param_DataClarification_Header" Value="RES_LBL_RPTDATACLARIFICATIONHEADER"  />
+    <Parameter Key="Param_DataClarification_Subheading" Value="RES_LBL_RPTDATACLARIFICATIONFORM"  />
+    <Parameter Key="Param_DataClarification_ProtocolNo" Value="RES_LBL_RPTPROTOCOLNUMBER"  />
+    <Parameter Key="Param_DataClarification_ReturnedBy" Value="RES_LBL_RPTPLEASERETURNEDBY"  />
+    <Parameter Key="Param_DataClarification_To" Value="RES_LBL_RPTTO"  />
+    <Parameter Key="Param_DataClarification_Site" Value="RES_LBL_RPTSITECOLON"  />
+    <Parameter Key="Param_DataClarification_Investigator" Value="RES_LBL_RPTINVESTIGATORCOLON"  />
+    <Parameter Key="Param_DataClarification_SubjectNo" Value="RES_LBL_RPTSUBJECTNUMBER"  />
+    <Parameter Key="Param_DataClarification_SubjectInitials" Value="RES_LBL_RPTSUBJECTINITIALS"  />
+    <Parameter Key="Param_DataClarification_Section" Value="RES_LBL_RPTSECTIONCOLON"  />
+    <Parameter Key="Param_DataClarification_Field" Value="RES_LBL_RPTFIELDCOLON"  />
+    <Parameter Key="Param_DataClarification_queryId" Value="RES_LBL_RPTQUERYID"  />
+    <Parameter Key="Param_DataClarification_DateIssued" Value="RES_LBL_RPTDATEISSUED"  />
+    <Parameter Key="Param_DataClarification_CurrentValue" Value="RES_LBL_RPTCURRENTVALUE"  />
+    <Parameter Key="Param_DataClarification_Question" Value="RES_LBL_RPTQUESTION"  />
+    <Parameter Key="Param_DataClarification_Details1" Value="RES_LBL_RPTDCDETAILS1"  />
+    <Parameter Key="Param_DataClarification_Details2" Value="RES_LBL_RPTDCDETAILS2"  />
+    <Parameter Key="Param_DataClarification_PrintName" Value="RES_LBL_RPTPRINTNAME"  />
+    <Parameter Key="Param_DataClarification_Signature" Value="RES_LBL_RPTSIGNATURE"  />
+    <Parameter Key="Param_DataClarification_Date" Value="RES_LBL_RPTDATE"  />
+    <Parameter Key="Param_DataClarification_Page" Value="RES_LBL_RPTPAGE"  />
+    <Parameter Key="Param_DataClarification_GeneratedBy" Value="RES_LBL_RPTGENERATEDBYACCELIANT"  />
+    <Parameter Key="Param_DataClarification_PrintDate" Value="RES_LBL_RPTPRINTDATE"  />
+    <Parameter Key="Param_DataClarification_Version" Value="RES_LBL_RPTVERSION"  />
+  </ReportName>
+  <ReportName Name="DataDictionary.rpt">
+    <Parameter Key="Param_DataDictionary_Header" Value="RES_LBL_RPTDATADICTIONARYHEADING"  />
+    <Parameter Key="Param_DataDictionary_Sponsor" Value="RES_LBL_RPTSPONSOR"  />
+    <Parameter Key="Param_DataDictionary_ProtocolNo" Value="RES_LBL_RPTPROTOCOLNUMBER"  />
+    <Parameter Key="Param_DataDictionary_SectionName" Value="RES_LBL_RPTSECTIONNAMESMALL"  />
+    <Parameter Key="Param_DataDictionary_FieldName" Value="RES_LBL_RPTFIELDNAME"  />
+    <Parameter Key="Param_DataDictionary_FieldLabel" Value="RES_LBL_RPTFIELDLABEL"  />
+    <Parameter Key="Param_DataDictionary_FieldFormat" Value="RES_LBL_RPTFIELDFORMAT"  />
+    <Parameter Key="Param_DataDictionary_FieldDataType" Value="RES_LBL_RPTFIELDDATATYPE"  />
+    <Parameter Key="Param_DataDictionary_FieldMaxLength" Value="RES_LBL_RPTFIELDMAXLENGTH"  />
+    <Parameter Key="Param_DataDictionary_CodeListName" Value="RES_LBL_RPTCODELISTNAME"  />
+    <Parameter Key="Param_DataDictionary_InitialValue" Value="RES_LBL_RPTINITIALVALUE"  />
+    <Parameter Key="Param_DataDictionary_ControlEnable" Value="RES_LBL_RPTCONTROLENABLE"  />
+    <Parameter Key="Param_DataDictionary_ControlEditable" Value="RES_LBL_RPTCONTROLEDITABLE"  />
+    <Parameter Key="Param_DataDictionary_NullYN" Value="RES_LBL_RPTNULLYN"  />
+    <Parameter Key="Param_DataDictionary_DBVersionNo" Value="RES_LBL_RPTDBVERSIONNO"  />
+    <Parameter Key="Param_DataDictionary_ExecutedDate" Value="RES_LBL_RPTEXECUTEDDATE"  />
+    <Parameter Key="Param_DataDictionary_CreatedDate" Value="RES_LBL_RPTCREATEDDATE"  />
+  </ReportName>
+  <ReportName Name="DataQuery.rpt">
+    <Parameter Key="PreparedBy" Value="LOGINID"  />
+    <Parameter Key="Param_DataQuery_Header" Value="RES_LBL_RPTDATAMGMTQUERYFORMHEADER"  />
+    <Parameter Key="Param_DataQuery_Sponsor" Value="RES_LBL_RPTSPONSOR"  />
+    <Parameter Key="Param_DataQuery_ProtocolNo" Value="RES_LBL_RPTPROTOCOLNUMBER"  />
+    <Parameter Key="Param_DataQuery_SubjectId" Value="RES_LBL_RPTSUBJECTIDCOLON"  />
+    <Parameter Key="Param_DataQuery_SubjectInitials" Value="RES_LBL_RPTSUBJECTINITIALSCOLON"  />
+    <Parameter Key="Param_DataQuery_SiteId" Value="RES_LBL_RPTSITEIDCOLON"  />
+    <Parameter Key="Param_DataQuery_InvestigatorName" Value="RES_LBL_RPTINVESTIGATORNAMECOLON"  />
+    <Parameter Key="Param_DataQuery_Query" Value="RES_LBL_RPTQUERYCOLON"  />
+    <Parameter Key="Param_DataQuery_DateIssued" Value="RES_LBL_RPTDATEISSUED"  />
+    <Parameter Key="Param_DataQuery_PreparedBy" Value="RES_LBL_RPTPREPAREDBYCOLON"  />
+    <Parameter Key="Param_DataQuery_VisitName" Value="RES_LBL_RPTVISITNAMECOLON"  />
+    <Parameter Key="Param_DataQuery_Page" Value="RES_LBL_RPTPAGE"  />
+    <Parameter Key="Param_DataQuery_Section" Value="RES_LBL_RPTSECTIONCOLON"  />
+    <Parameter Key="Param_DataQuery_Record" Value="RES_LBL_RPTRECORDCOLON"  />
+    <Parameter Key="Param_DataQuery_QueryIssue" Value="RES_LBL_RPTQUERYISSUECOLON"  />
+    <Parameter Key="Param_DataQuery_CorrectiveAction" Value="RES_LBL_RPTCORRECTIVEACTION"  />
+    <Parameter Key="Param_DataQuery_ForSiteUse" Value="RES_LBL_RPTFORSITEUSEONLY"  />
+    <Parameter Key="Param_DataQuery_EnteredBy" Value="RES_LBL_RPTPENTEREDBY"  />
+    <Parameter Key="Param_DataQuery_PiSignature" Value="RES_LBL_RPTPISIGNATURE"  />
+    <Parameter Key="Param_DataQuery_PiDesigneeSign" Value="RES_LBL_RPTPIDESIGNEESIGNATURE"  />
+    <Parameter Key="Param_DataQuery_Date" Value="RES_LBL_RPTDATE"  />
+    <Parameter Key="Param_DataQuery_DmComments" Value="RES_LBL_RPTDMCOMMENTS"  />
+    <Parameter Key="Param_DataQuery_A" Value="RES_LBL_RPTA"  />
+    <Parameter Key="Param_DataQuery_B" Value="RES_LBL_RPTB"  />
+    <Parameter Key="Param_DataQuery_NC" Value="RES_LBL_RPTNC"  />
+    <Parameter Key="Param_DataQuery_V" Value="RES_LBL_RPTV"  />
+    <Parameter Key="Param_DataQuery_ACorrectionmadeCRF" Value="RES_LBL_RPTCORRECTIONTOCRF"  />
+    <Parameter Key="Param_DataQuery_BCorrectionmadeDB" Value="RES_LBL_RPTCORRECTIONTODB"  />
+    <Parameter Key="Param_DataQuery_NCNoChange" Value="RES_LBL_RPTNOCHANGE"  />
+    <Parameter Key="Param_DataQuery_VVerificationofChange" Value="RES_LBL_RPTVERIFICATIONOFCHANGE"  />
+    <Parameter Key="Param_DataQuery_EndOfPage" Value="RES_LBL_RPTENDOFPAGE"  />
+  </ReportName>
+  <ReportName Name="Delete Log.rpt">
+    <Parameter Key="Param_DeleteLog_Header" Value="RES_LBL_RPTDELETELOGHEADER"  />
+    <Parameter Key="Param_DeleteLog_Sponsor" Value="RES_LBL_RPTSPONSOR"  />
+    <Parameter Key="Param_DeleteLog_ProtocolNo" Value="RES_LBL_RPTPROTOCOLNUMBER"  />
+    <Parameter Key="Param_DeleteLog_SiteId" Value="RES_LBL_RPTSITEID"  />
+    <Parameter Key="Param_DeleteLog_SubjectId" Value="RES_LBL_RPTSUBJECTID"  />
+    <Parameter Key="Param_DeleteLog_VisitName" Value="RES_LBL_RPTVISITNAME"  />
+    <Parameter Key="Param_DeleteLog_Section" Value="RES_LBL_RPTSECTION"  />
+    <Parameter Key="Param_DeleteLog_Field" Value="RES_LBL_RPTFIELD"  />
+    <Parameter Key="Param_DeleteLog_Status" Value="RES_LBL_RPTSTATUS"  />
+    <Parameter Key="Param_DeleteLog_DateTime" Value="RES_LBL_RPTDATETIME"  />
+    <Parameter Key="Param_DeleteLog_User" Value="RES_LBL_RPTUSER"  />
+    <Parameter Key="Param_DeleteLog_Comments" Value="RES_LBL_RPTCOMMENTS"  />
+    <Parameter Key="Param_DeleteLog_DBVersionNo" Value="RES_LBL_RPTDBVERSIONNO"  />
+    <Parameter Key="Param_DeleteLog_PrintDate" Value="RES_LBL_RPTPRINTDATE"  />
+  </ReportName>
+  <ReportName Name="OutstandingQuery.rpt">
+    <Parameter Key="Param_OutstandingQry_Header" Value="RES_LBL_RPTOUTSTANDINGQUERIESHEADER"  />
+    <Parameter Key="Param_OutstandingQry_Subject" Value="RES_LBL_RPTSUBJECT"  />
+    <Parameter Key="Param_OutstandingQry_Visit" Value="RES_LBL_RPTVISIT"  />
+    <Parameter Key="Param_OutstandingQry_Section" Value="RES_LBL_RPTSECTION"  />
+    <Parameter Key="Param_OutstandingQry_Field" Value="RES_LBL_RPTFIELD"  />
+    <Parameter Key="Param_OutstandingQry_QueryId" Value="RES_LBL_RPTQUERYID"  />
+    <Parameter Key="Param_OutstandingQry_Status" Value="RES_LBL_RPTSTATUS"  />
+    <Parameter Key="Param_OutstandingQry_Description" Value="RES_LBL_RPTDESCRIPTION"  />
+    <Parameter Key="Param_OutstandingQry_DaysOutstanding" Value="RES_LBL_RPTDAYSOUTSTANDING"  />
+    <Parameter Key="Param_OutstandingQry_EndofReport" Value="RES_LBL_RPTENDOFREPORT"  />
+    <Parameter Key="Param_OutstandingQry_Page" Value="RES_LBL_RPTPAGE"  />
+    <Parameter Key="Param_OutstandingQry_GeneratedBy" Value="RES_LBL_RPTGENERATEDBYACCELIANT"  />
+    <Parameter Key="Param_OutstandingQry_PrintDate" Value="RES_LBL_RPTPRINTDATE"  />
+    <Parameter Key="Param_OutstandingQry_Version" Value="RES_LBL_RPTVERSION"  />
+  </ReportName>
+  <ReportName Name="PPDDataQuery.rpt">
+    <Parameter Key="Param_PPDDataQry_Header" Value="RES_LBL_RPTPPDDATAMGMTQUERYHEADER"  />
+    <Parameter Key="Param_PPDDataQry_Sponsor" Value="RES_LBL_RPTSPONSOR"  />
+    <Parameter Key="Param_PPDDataQry_ProtocolNumber" Value="RES_LBL_RPTPROTOCOLNUMBER"  />
+    <Parameter Key="Param_PPDDataQry_SubjectId" Value="RES_LBL_RPTSUBJECTIDCOLON"  />
+    <Parameter Key="Param_PPDDataQry_SubjectInitials" Value="RES_LBL_RPTSUBJECTINITIALSCOLON"  />
+    <Parameter Key="Param_PPDDataQry_SiteId" Value="RES_LBL_RPTSITEIDCOLON"  />
+    <Parameter Key="Param_PPDDataQry_InvestigatorName" Value="RES_LBL_RPTINVESTIGATORNAMECOLON"  />
+    <Parameter Key="Param_PPDDataQry_QueryNo" Value="RES_LBL_RPTQUERYCOLON"  />
+    <Parameter Key="Param_PPDDataQry_DateIssued" Value="RES_LBL_RPTDATEISSUED"  />
+    <Parameter Key="Param_PPDDataQry_PreparedBy" Value="RES_LBL_RPTPREPAREDBYCOLON"  />
+    <Parameter Key="Param_PPDDataQry_VisitName" Value="RES_LBL_RPTVISITNAMECOLON"  />
+    <Parameter Key="Param_PPDDataQry_Page" Value="RES_LBL_RPTPAGE"  />
+    <Parameter Key="Param_PPDDataQry_Section" Value="RES_LBL_RPTSECTIONCOLON"  />
+    <Parameter Key="Param_PPDDataQry_RecordNo" Value="RES_LBL_RPTRECORDCOLON"  />
+    <Parameter Key="Param_PPDDataQry_QueryIssue" Value="RES_LBL_RPTQUERYISSUECOLON"  />
+    <Parameter Key="Param_PPDDataQry_CorrectiveAction" Value="RES_LBL_RPTCORRECTIVEACTION"  />
+    <Parameter Key="Param_PPDDataQry_ForSiteUseOnly" Value="RES_LBL_RPTFORSITEUSEONLY"  />
+    <Parameter Key="Param_PPDDataQry_EnteredBy" Value="RES_LBL_RPTPENTEREDBY"  />
+    <Parameter Key="Param_PPDDataQry_PISignature" Value="RES_LBL_RPTPISIGNATURE"  />
+    <Parameter Key="Param_PPDDataQry_PIDesigneeSignature" Value="RES_LBL_RPTPIDESIGNEESIGNATURE"  />
+    <Parameter Key="Param_PPDDataQry_Date" Value="RES_LBL_RPTDATE"  />
+    <Parameter Key="Param_PPDDataQry_PPDDMCOmments" Value="RES_LBL_RPTPPDDMCOMMENTS"  />
+    <Parameter Key="Param_PPDDataQry_A" Value="RES_LBL_RPTA"  />
+    <Parameter Key="Param_PPDDataQry_B" Value="RES_LBL_RPTB"  />
+    <Parameter Key="Param_PPDDataQry_NC" Value="RES_LBL_RPTNC"  />
+    <Parameter Key="Param_PPDDataQry_V" Value="RES_LBL_RPTV"  />
+    <Parameter Key="Param_PPDDataQry_ACorrectionToCRF" Value="RES_LBL_RPTCORRECTIONTOCRF"  />
+    <Parameter Key="Param_PPDDataQry_BCorrectionToDB" Value="RES_LBL_RPTCORRECTIONTODB"  />
+    <Parameter Key="Param_PPDDataQry_NCNoChange" Value="RES_LBL_RPTNOCHANGE"  />
+    <Parameter Key="Param_PPDDataQry_VerificationOfChange" Value="RES_LBL_RPTVERIFICATIONOFCHANGE"  />
+    <Parameter Key="Param_PPDDataQry_EndOfPage" Value="RES_LBL_RPTENDOFPAGE"  />
+  </ReportName>
+  <ReportName Name="Query.rpt">
+    <Parameter Key="Param_Query_Header" Value="RES_LBL_RPTQUERYREPORTHEADER"  />
+    <Parameter Key="Param_Query_Sponsor" Value="RES_LBL_RPTSPONSOR"  />
+    <Parameter Key="Param_Query_ProtocolNo" Value="RES_LBL_RPTPROTOCOLNUMBER"  />
+    <Parameter Key="Param_Query_SiteId" Value="RES_LBL_RPTSITEID"  />
+    <Parameter Key="Param_Query_SubjectId" Value="RES_LBL_RPTSUBJECTID"  />
+    <Parameter Key="Param_Query_VisitName" Value="RES_LBL_RPTVISITNAME"  />
+    <Parameter Key="Param_Query_Section" Value="RES_LBL_RPTSECTION"  />
+    <Parameter Key="Param_Query_QueryId" Value="RES_LBL_RPTQUERYIDCAPS"  />
+    <Parameter Key="Param_Query_FieldName" Value="RES_LBL_RPTFIELDNAME"  />
+    <Parameter Key="Param_Query_Status" Value="RES_LBL_RPTSTATUS"  />
+    <Parameter Key="Param_Query_DaysOutstanding" Value="RES_LBL_RPTDAYSOUTSTANDING"  />
+    <Parameter Key="Param_Query_NewValue" Value="RES_LBL_RPTNEWVALUE"  />
+    <Parameter Key="Param_Query_QueryIssue" Value="RES_LBL_RPTQUERYISSUE"  />
+    <Parameter Key="Param_Query_CommentsResolution" Value="RES_LBL_RPTCOMMENTSRESOLUTION"  />
+    <Parameter Key="Param_Query_DBVersionNo" Value="RES_LBL_RPTDBVERSIONNO"  />
+    <Parameter Key="Param_Query_ExecutedDate" Value="RES_LBL_RPTEXECUTEDDATE"  />
+    <Parameter Key="Param_Query_CreatedDate" Value="RES_LBL_RPTCREATEDDATE"  />
+  </ReportName>
+  <ReportName Name="Manual_Query.rpt">
+    <Parameter Key="Param_Query_Header" Value="RES_LBL_RPTQUERYREPORTHEADER"  />
+    <Parameter Key="Param_Query_Sponsor" Value="RES_LBL_RPTSPONSOR"  />
+    <Parameter Key="Param_Query_ProtocolNo" Value="RES_LBL_RPTPROTOCOLNUMBER"  />
+    <Parameter Key="Param_Query_SiteId" Value="RES_LBL_RPTSITEID"  />
+    <Parameter Key="Param_Query_SubjectId" Value="RES_LBL_RPTSUBJECTID"  />
+    <Parameter Key="Param_Query_VisitName" Value="RES_LBL_RPTVISITNAME"  />
+    <Parameter Key="Param_Query_Section" Value="RES_LBL_RPTSECTION"  />
+    <Parameter Key="Param_Query_QueryId" Value="RES_LBL_RPTQUERYIDCAPS"  />
+    <Parameter Key="Param_Query_FieldName" Value="RES_LBL_RPTFIELDNAME"  />
+    <Parameter Key="Param_Query_Status" Value="RES_LBL_RPTSTATUS"  />
+    <Parameter Key="Param_Query_DaysOutstanding" Value="RES_LBL_RPTDAYSOUTSTANDING"  />
+    <Parameter Key="Param_Query_NewValue" Value="RES_LBL_RPTNEWVALUE"  />
+    <Parameter Key="Param_Query_QueryIssue" Value="RES_LBL_RPTQUERYISSUE"  />
+    <Parameter Key="Param_Query_CommentsResolution" Value="RES_LBL_RPTCOMMENTSRESOLUTION"  />
+    <Parameter Key="Param_Query_DBVersionNo" Value="RES_LBL_RPTDBVERSIONNO"  />
+    <Parameter Key="Param_Query_ExecutedDate" Value="RES_LBL_RPTEXECUTEDDATE"  />
+    <Parameter Key="Param_Query_CreatedDate" Value="RES_LBL_RPTCREATEDDATE"  />
+    <Parameter Key="Param_Query_Raisedby" Value="RES_LBL_RPTRAISEDBY"  />
+  </ReportName>
+    <ReportName Name="SYSTEM_Query.rpt">
+    <Parameter Key="Param_Query_Header" Value="RES_LBL_RPTQUERYREPORTHEADER"  />
+    <Parameter Key="Param_Query_Sponsor" Value="RES_LBL_RPTSPONSOR"  />
+    <Parameter Key="Param_Query_ProtocolNo" Value="RES_LBL_RPTPROTOCOLNUMBER"  />
+    <Parameter Key="Param_Query_SiteId" Value="RES_LBL_RPTSITEID"  />
+    <Parameter Key="Param_Query_SubjectId" Value="RES_LBL_RPTSUBJECTID"  />
+    <Parameter Key="Param_Query_VisitName" Value="RES_LBL_RPTVISITNAME"  />
+    <Parameter Key="Param_Query_Section" Value="RES_LBL_RPTSECTION"  />
+    <Parameter Key="Param_Query_QueryId" Value="RES_LBL_RPTQUERYIDCAPS"  />
+    <Parameter Key="Param_Query_FieldName" Value="RES_LBL_RPTFIELDNAME"  />
+    <Parameter Key="Param_Query_Status" Value="RES_LBL_RPTSTATUS"  />
+    <Parameter Key="Param_Query_DaysOutstanding" Value="RES_LBL_RPTDAYSOUTSTANDING"  />
+    <Parameter Key="Param_Query_NewValue" Value="RES_LBL_RPTNEWVALUE"  />
+    <Parameter Key="Param_Query_QueryIssue" Value="RES_LBL_RPTQUERYISSUE"  />
+    <Parameter Key="Param_Query_CommentsResolution" Value="RES_LBL_RPTCOMMENTSRESOLUTION"  />
+    <Parameter Key="Param_Query_DBVersionNo" Value="RES_LBL_RPTDBVERSIONNO"  />
+    <Parameter Key="Param_Query_ExecutedDate" Value="RES_LBL_RPTEXECUTEDDATE"  />
+    <Parameter Key="Param_Query_CreatedDate" Value="RES_LBL_RPTCREATEDDATE"  />
+    <Parameter Key="Param_Query_Raisedby" Value="RES_LBL_RPTRAISEDBY"  />
+  </ReportName>
+  <ReportName Name="QueryLog.rpt">
+    <Parameter Key="Param_QueryLog_Header" Value="RES_LBL_RPTQUERYLOGHEADER"  />
+    <Parameter Key="Param_QueryLog_Spopnsor" Value="RES_LBL_RPTSPONSOR"  />
+    <Parameter Key="Param_QueryLog_ProtocolNo" Value="RES_LBL_RPTPROTOCOLNUMBER"  />
+    <Parameter Key="Param_QueryLog_TimeStamp" Value="RES_LBL_RPTTIMESTAMP"  />
+    <Parameter Key="Param_QueryLog_QueryId" Value="RES_LBL_RPTQUERYIDCAPS"  />
+    <Parameter Key="Param_QueryLog_Description" Value="RES_LBL_RPTDESCRIPTION"  />
+    <Parameter Key="Param_QueryLog_Comment" Value="RES_LBL_RPTCOMMENT"  />
+    <Parameter Key="Param_QueryLog_QueryDescription" Value="RES_LBL_RPTQUERYDESCRIPTION"  />
+    <Parameter Key="Param_QueryLog_QueryEntryTimeStamp" Value="RES_LBL_RPTQRYENTRYTIMESTAMP"  />
+    <Parameter Key="Param_QueryLog_QueryResvdTimeStamp" Value="RES_LBL_RPTQRYRESVDTIMESTAMP"  />
+    <Parameter Key="Param_QueryLog_NewValue" Value="RES_LBL_RPTNEWVALUE"  />
+    <Parameter Key="Param_QueryLog_OriginalValue" Value="RES_LBL_RPTORIGINALVALUE"  />
+    <Parameter Key="Param_QueryLog_VisitName" Value="RES_LBL_RPTVISITNAME"  />
+    <Parameter Key="Param_QueryLog_SectionName" Value="RES_LBL_RPTSECTIONNAMESMALL"  />
+    <Parameter Key="Param_QueryLog_FieldName" Value="RES_LBL_RPTFIELDNAME"  />
+    <Parameter Key="Param_QueryLog_DbVersionNo" Value="RES_LBL_RPTDBVERSIONNO"  />
+    <Parameter Key="Param_QueryLog_PrintDate" Value="RES_LBL_RPTPRINTDATE"  />
+  </ReportName>
+  <ReportName Name="Querymetrics.rpt">
+    <Parameter Key="Param_QueryMetric_Header" Value="RES_LBL_RPTQUERYMETRICSHEADING"  />
+    <Parameter Key="Param_QueryMetric_Sponsor" Value="RES_LBL_RPTSPONSOR"  />
+    <Parameter Key="Param_QueryMetric_ProtocolNo" Value="RES_LBL_RPTPROTOCOLNUMBER"  />
+    <Parameter Key="Param_QueryMetric_SiteId" Value="RES_LBL_RPTSITEID"  />
+    <Parameter Key="Param_QueryMetric_SubjectId" Value="RES_LBL_RPTSUBJECTID"  />
+    <Parameter Key="Param_QueryMetric_QueryId" Value="RES_LBL_RPTQUERYID"  />
+    <Parameter Key="Param_QueryMetric_DaysOutstanding" Value="RES_LBL_RPTDAYSOUTSTANDING"  />
+    <Parameter Key="Param_QueryMetric_Status" Value="RES_LBL_RPTSTATUS"  />
+    <Parameter Key="Param_QueryMetric_TotalQuery" Value="RES_LBL_RPTTOTALQUERY"  />
+    <Parameter Key="Param_QueryMetric_TotalSubject" Value="RES_LBL_RPTTOTALSUBJECT"  />
+    <Parameter Key="Param_QueryMetric_TotalSite" Value="RES_LBL_RPTTOTALSITE"  />
+    <Parameter Key="Param_QueryMetric_TotalOutstandingQueries" Value="RES_LBL_RPTTOTALOUTSTANDINGQUERIES"  />
+    <Parameter Key="Param_QueryMetric_TotalClosedQueries" Value="RES_LBL_RPTTOTALCLOSEDQUERIES"  />
+    <Parameter Key="Param_QueryMetric_UniqueSubjectId" Value="RES_LBL_RPTUNIQUESUBJECTID"  />
+    <Parameter Key="Param_QueryMetric_UniqueSiteId" Value="RES_LBL_RPTUNIQUESITEID"  />
+    <Parameter Key="Param_QueryMetric_CumulativeSubjectId" Value="RES_LBL_RPTCUMULATIVESUBJECTID"  />
+    <Parameter Key="Param_QueryMetric_CumulativeSiteId" Value="RES_LBL_RPTCUMULATIVESITEID"  />
+    <Parameter Key="Param_QueryMetric_DbVersionNo" Value="RES_LBL_RPTDBVERSIONNO"  />
+    <Parameter Key="Param_QueryMetric_ExecutedDate" Value="RES_LBL_RPTEXECUTEDDATE"  />
+    <Parameter Key="Param_QueryMetric_CreatedDate" Value="RES_LBL_RPTCREATEDDATE"  />
+  </ReportName>
+  <ReportName Name="Querytrailsaudit.rpt">
+    <Parameter Key="Param_QueryAuditTrials_Header" Value="RES_LBL_RPTQUERYAUDITTRIALHEADING"  />
+    <Parameter Key="Param_QueryAuditTrials_SubjectId" Value="RES_LBL_RPTSUBJECTIDSMALL"  />
+    <Parameter Key="Param_QueryAuditTrials_FieldName" Value="RES_LBL_RPTFIELDNAME"  />
+    <Parameter Key="Param_QueryAuditTrials_QueryId" Value="RES_LBL_RPTQUERYID"  />
+    <Parameter Key="Param_QueryAuditTrials_FieldValue" Value="RES_LBL_RPTFIELDVALUE"  />
+    <Parameter Key="Param_QueryAuditTrials_Status" Value="RES_LBL_RPTSTATUS"  />
+    <Parameter Key="Param_QueryAuditTrials_TimeStamp" Value="RES_LBL_RPTTIMESTAMP"  />
+    <Parameter Key="Param_QueryAuditTrials_Comments" Value="RES_LBL_RPTCOMMENTS"  />
+    <Parameter Key="Param_QueryAuditTrials_Description" Value="RES_LBL_RPTDESCRIPTION"  />
+    <Parameter Key="Param_QueryAuditTrials_User" Value="RES_LBL_RPTUSER"  />
+    <Parameter Key="Param_QueryAuditTrials_EndOfReport" Value="RES_LBL_RPTENDOFREPORT"  />
+    <Parameter Key="Param_QueryAuditTrials_Page" Value="RES_LBL_RPTPAGE"  />
+    <Parameter Key="Param_QueryAuditTrials_GeneratedBy" Value="RES_LBL_RPTGENERATEDBYACCELIANT"  />
+    <Parameter Key="Param_QueryAuditTrials_PrintDate" Value="RES_LBL_RPTPRINTDATE"  />
+    <Parameter Key="Param_QueryAuditTrials_Version" Value="RES_LBL_RPTVERSION"  />
+  </ReportName>
+  <ReportName Name="RoleList.rpt">
+    <Parameter Key="Param_RoleList_Header" Value="RES_LBL_RPTROLELISTHEADER"  />
+    <Parameter Key="Param_RoleList_Sponsor" Value="RES_LBL_RPTSPONSOR"  />
+    <Parameter Key="Param_RoleList_ProtocolNo" Value="RES_LBL_RPTPROTOCOLNUMBER"  />
+    <Parameter Key="Param_RoleList_RoleName" Value="RES_LBL_RPTROLENAME"  />
+    <Parameter Key="Param_RoleList_ResourceName" Value="RES_LBL_RPTRESOURCENAME"  />
+    <Parameter Key="Param_RoleList_DbVersionNo" Value="RES_LBL_RPTDBVERSIONNO"  />
+    <Parameter Key="Param_RoleList_ExecutedDate" Value="RES_LBL_RPTEXECUTEDDATE"  />
+    <Parameter Key="Param_RoleList_CreatedDate" Value="RES_LBL_RPTCREATEDDATE"  />
+  </ReportName>
+  <ReportName Name="StatusCRF.rpt">
+    <Parameter Key="Param_CRFStatus_Header" Value="RES_LBL_RPTCRFSTATUSHEADER"  />
+    <Parameter Key="Param_CRFStatus_SiteIdentifier" Value="RES_LBL_RPTSITEIDENTIFIER"  />
+    <Parameter Key="Param_CRFStatus_CompletedSubjects" Value="RES_LBL_RPTCOMPLETEDSUBJECTS"  />
+    <Parameter Key="Param_CRFStatus_TotalForAllSites" Value="RES_LBL_RPTTOTALFORALLSITES"  />
+    <Parameter Key="Param_CRFStatus_GeneratedBy" Value="RES_LBL_RPTGENERATEDBYACCELIANT"  />
+    <Parameter Key="Param_CRFStatus_PrintDate" Value="RES_LBL_RPTPRINTDATE"  />
+    <Parameter Key="Param_CRFStatus_Version" Value="RES_LBL_RPTVERSION"  />
+  </ReportName>
+  <ReportName Name="SubjectProgress.rpt">
+    <Parameter Key="Param_SubjectProgress_Header" Value="RES_LBL_RPTSUBJECTPROGRESSHEADER"  />
+    <Parameter Key="Param_SubjectProgress_SiteId" Value="RES_LBL_RPTSITEID"  />
+    <Parameter Key="Param_SubjectProgress_InvestigatorName" Value="RES_LBL_RPTINVESTIGATORNAME"  />
+    <Parameter Key="Param_SubjectProgress_SubjectId" Value="RES_LBL_RPTSUBJECTIDSMALL"  />
+    <Parameter Key="Param_SubjectProgress_Initials" Value="RES_LBL_RPTINITIALS"  />
+    <Parameter Key="Param_SubjectProgress_SubjectStatus" Value="RES_LBL_RPTSUBJECTSTATUS"  />
+    <Parameter Key="Param_SubjectProgress_EnrollmentDate" Value="RES_LBL_RPTENROLLMENTDATE"  />
+    <Parameter Key="Param_SubjectProgress_DBVersionNo" Value="RES_LBL_RPTDBVERSIONNO"  />
+    <Parameter Key="Param_SubjectProgress_ExecutedDate" Value="RES_LBL_RPTEXECUTEDDATE"  />
+    <Parameter Key="Param_SubjectProgress_CreatedDate" Value="RES_LBL_RPTCREATEDDATE"  />
+  </ReportName>
+  <ReportName Name="Subjects.rpt">
+    <Parameter Key="Param_Subjects_Header" Value="RES_LBL_RPTSUBJECTSHEADER"  />
+    <Parameter Key="Param_Subjects_Site" Value="RES_LBL_RPTSITE"  />
+    <Parameter Key="Param_Subjects_SubjectId" Value="RES_LBL_RPTSUBJECTIDSMALL"  />
+    <Parameter Key="Param_Subjects_Initials" Value="RES_LBL_RPTINITIALS"  />
+    <Parameter Key="Param_Subjects_EnrollmentDate" Value="RES_LBL_RPTENROLLMENTDATE"  />
+    <Parameter Key="Param_Subjects_LockStatus" Value="RES_LBL_RPTLOCKSTATUS"  />
+    <Parameter Key="Param_Subjects_PopulationTotal" Value="RES_LBL_RPTPOPULATIONTOTAL"  />
+    <Parameter Key="Param_Subjects_EndOfReport" Value="RES_LBL_RPTENDOFREPORT"  />
+    <Parameter Key="Param_Subjects_Page" Value="RES_LBL_RPTPAGE"  />
+    <Parameter Key="Param_Subjects_GeneratedBy" Value="RES_LBL_RPTGENERATEDBYACCELIANT"  />
+    <Parameter Key="Param_Subjects_PrintDate" Value="RES_LBL_RPTPrintDate"  />
+    <Parameter Key="Param_Subjects_Version" Value="RES_LBL_RPTVERSION"  />
+  </ReportName>
+  <ReportName Name="TaskListReport.rpt">
+    <Parameter Key="Param_TaskList_Header" Value="RES_LBL_RPTTASKLISTHEADER"  />
+    <Parameter Key="Param_TaskList_Sponsor" Value="RES_LBL_RPTSPONSOR"  />
+    <Parameter Key="Param_TaskList_ProtocolNo" Value="RES_LBL_RPTPROTOCOLNUMBER"  />
+    <Parameter Key="Param_TaskList_SelectUsers" Value="RES_LBL_RPTSELECTUSERS"  />
+    <Parameter Key="Param_TaskList_TaskTitle" Value="RES_LBL_RPTTASKTITLE"  />
+    <Parameter Key="Param_TaskList_Priority" Value="RES_LBL_RPTPRIORITY"  />
+    <Parameter Key="Param_TaskList_DueDate" Value="RES_LBL_RPTDUEDATE"  />
+    <Parameter Key="Param_TaskList_Repeat" Value="RES_LBL_RPTREPEAT"  />
+    <Parameter Key="Param_TaskList_Duration" Value="RES_LBL_RPTDURATION"  />
+    <Parameter Key="Param_TaskList_Message" Value="RES_LBL_RPTMESSAGE"  />
+    <Parameter Key="Param_TaskList_SentDate" Value="RES_LBL_RPTSENTDATE"  />
+    <Parameter Key="Param_TaskList_CompletedDate" Value="RES_LBL_RPTCOMPLETEDDATE"  />
+    <Parameter Key="Param_TaskList_Status" Value="RES_LBL_RPTSTATUS"  />
+    <Parameter Key="Param_TaskList_DBVersionNo" Value="RES_LBL_RPTDBVERSIONNO"  />
+    <Parameter Key="Param_TaskList_ExecutedDate" Value="RES_LBL_RPTEXECUTEDDATE"  />
+    <Parameter Key="Param_TaskList_CreatedDate" Value="RES_LBL_RPTCREATEDDATE"  />
+  </ReportName>
+  <ReportName Name="UserSecurity.rpt">
+    <Parameter Key="Param_UserSecurity_Header" Value="RES_LBL_RPTUSERSECURITYHEADER"  />
+    <Parameter Key="Param_UserSecurity_Sponsor" Value="RES_LBL_RPTSPONSOR"  />
+    <Parameter Key="Param_UserSecurity_ProtocolNo" Value="RES_LBL_RPTPROTOCOLNUMBER"  />
+    <Parameter Key="Param_UserSecurity_UserLastName" Value="RES_LBL_RPTUSERLASTNAME"  />
+    <Parameter Key="Param_UserSecurity_UserFirstName" Value="RES_LBL_RPTUSERFIRSTNAME"  />
+    <Parameter Key="Param_UserSecurity_UserId" Value="RES_LBL_RPTUSERIDSPACE"  />
+    <Parameter Key="Param_UserSecurity_Title" Value="RES_LBL_RPTTITLE"  />
+    <Parameter Key="Param_UserSecurity_Role" Value="RES_LBL_RPTROLE"  />
+    <Parameter Key="Param_UserSecurity_DBVersionNo" Value="RES_LBL_RPTDBVERSIONNO"  />
+    <Parameter Key="Param_UserSecurity_ExecutedDate" Value="RES_LBL_RPTEXECUTEDDATE"  />
+    <Parameter Key="Param_UserSecurity_CreatedDate" Value="RES_LBL_RPTCREATEDDATE"  />
+  </ReportName>
+  <ReportName Name="WeeklyReminderList.rpt">
+    <Parameter Key="Param_WeeklyReminder_Header" Value="RES_LBL_RPTWEEKLYREMINDERHEADER"  />
+    <Parameter Key="Param_WeeklyReminder_Site" Value="RES_LBL_RPTSITE"  />
+    <Parameter Key="Param_WeeklyReminder_SubjectId" Value="RES_LBL_RPTSUBJECTID"  />
+    <Parameter Key="Param_WeeklyReminder_VisitName" Value="RES_LBL_RPTVISITNAME"  />
+    <Parameter Key="Param_WeeklyReminder_VisitDate" Value="RES_LBL_RPTVISITDATE"  />
+    <Parameter Key="Param_WeeklyReminder_DueInDays" Value="RES_LBL_RPTDUESINDAYS"  />
+    <Parameter Key="Param_WeeklyReminder_OverDueDays" Value="RES_LBL_RPTOVERDUEDAYS"  />
+    <Parameter Key="Param_WeeklyReminder_PrintDate" Value="RES_LBL_RPTPRINTDATE"  />
+  </ReportName>
+  <ReportName Name="AdjudicationLogNumeric.rpt">
+    <Parameter Key="Param_AdjudicationLog_Header" Value="RES_LBL_RPTHEADERADJUDICATIONLOG"  />
+    <Parameter Key="Param_AdjudicationLog_Sponsor" Value="RES_LBL_RPTSPONSOR"  />
+    <Parameter Key="Param_AdjudicationLog_ProtocolNo" Value="RES_LBL_RPTPROTOCOLNUMBER"  />
+    <Parameter Key="Param_AdjudicationLog_SiteId" Value="RES_LBL_RPTSITEID"  />
+    <Parameter Key="Param_AdjudicationLog_SubjectId" Value="RES_LBL_RPTSUBJECTID"  />
+    <Parameter Key="Param_AdjudicationLog_VisitName" Value="RES_LBL_RPTVISITNAME"  />
+    <Parameter Key="Param_AdjudicationLog_Section" Value="RES_LBL_RPTSECTION"  />
+    <Parameter Key="Param_AdjudicationLog_FieldName" Value="RES_LBL_RPTFIELDNAME"  />
+    <Parameter Key="Param_AdjudicationLog_RowLabel" Value="RES_LBL_RPTROWLABEL"  />
+    <Parameter Key="Param_AdjudicationLog_FirstUser" Value="RES_LBL_RPTFIRSTUSER"  />
+    <Parameter Key="Param_AdjudicationLog_FirstEntry" Value="RES_LBL_RPTFIRSTENTRY"  />
+    <Parameter Key="Param_AdjudicationLog_SecondUser" Value="RES_LBL_RPTSECONDUSER"  />
+    <Parameter Key="Param_AdjudicationLog_SecondEntry" Value="RES_LBL_RPTSECONDENTRY"  />
+    <Parameter Key="Param_AdjudicationLog_Final" Value="RES_LBL_RPTFINAL"  />
+    <Parameter Key="Param_AdjudicationLog_Reason" Value="RES_LBL_RPTREASON"  />
+    <Parameter Key="Param_AdjudicationLog_DbVersionNo" Value="RES_LBL_RPTDBVERSIONNO"  />
+    <Parameter Key="Param_AdjudicationLog_PrintDate" Value="RES_LBL_RPTPRINTDATE"  />
+    <Parameter Key="Param_AdjudicationLog_ExecDate" Value="RES_LBL_RPTEXECDATE"  />
+  </ReportName>
+  <ReportName Name="CRFAuditTrialNumeric.rpt">
+    <Parameter Key="Param_CRFAuditTrialNumeric_Header" Value="RES_LBL_RPTCRFAUDITTRIAL"  />
+    <Parameter Key="Param_CRFAuditTrialNumeric_Sponsor" Value="RES_LBL_RPTSPONSOR"  />
+    <Parameter Key="Param_CRFAuditTrialNumeric_ProtocolNo" Value="RES_LBL_RPTPROTOCOLNUMBER"  />
+    <Parameter Key="Param_CRFAuditTrialNumeric_SiteId" Value="RES_LBL_RPTSITEID"  />
+    <Parameter Key="Param_CRFAuditTrialNumeric_SubjectId" Value="RES_LBL_RPTSUBJECTID"  />
+    <Parameter Key="Param_CRFAuditTrialNumeric_VisitName" Value="RES_LBL_RPTVISITNAME"  />
+    <Parameter Key="Param_CRFAuditTrialNumeric_Section" Value="RES_LBL_RPTSECTION"  />
+    <Parameter Key="Param_CRFAuditTrialNumeric_Field" Value="RES_LBL_RPTFIELD"  />
+    <Parameter Key="Param_CRFAuditTrialNumeric_Status" Value="RES_LBL_RPTSTATUS"  />
+    <Parameter Key="Param_CRFAuditTrialNumeric_OldValue" Value="RES_LBL_RPTOLDVALUE"  />
+    <Parameter Key="Param_CRFAuditTrialNumeric_NewValue" Value="RES_LBL_RPTNEWVALUE"  />
+    <Parameter Key="Param_CRFAuditTrialNumeric_DateTime" Value="RES_LBL_RPTDATETIME"  />
+    <Parameter Key="Param_CRFAuditTrialNumeric_User" Value="RES_LBL_RPTUSER"  />
+    <Parameter Key="Param_CRFAuditTrialNumeric_Comments" Value="RES_LBL_RPTCOMMENTS"  />
+    <Parameter Key="Param_CRFAuditTrialNumeric_DbVersionNo" Value="RES_LBL_RPTDBVERSIONNO"  />
+    <Parameter Key="Param_CRFAuditTrialNumeric_PrintDate" Value="RES_LBL_RPTPRINTDATE"  />
+    <Parameter Key="Param_CRFAuditTrialNumeric_ExecDate" Value="RES_LBL_RPTEXECDATE"  />
+  </ReportName>
+  <ReportName Name="CRFTrackingMetricsNumeric.rpt">
+    <Parameter Key="Param_CRFTrackingMetricsNumeric_Header" Value="RES_LBL_RPTCRFTRACKINGMETRICSHEADER"  />
+    <Parameter Key="Param_CRFTrackingMetricsNumeric_Sponsor" Value="RES_LBL_RPTSPONSOR"  />
+    <Parameter Key="Param_CRFTrackingMetricsNumeric_ProtocolNo" Value="RES_LBL_RPTPROTOCOLNUMBER"  />
+    <Parameter Key="Param_CRFTrackingMetricsNumeric_SiteId" Value="RES_LBL_RPTSITEID"  />
+    <Parameter Key="Param_CRFTrackingMetricsNumeric_SubjectId" Value="RES_LBL_RPTSUBJECTID"  />
+    <Parameter Key="Param_CRFTrackingMetricsNumeric_VisitName" Value="RES_LBL_RPTVISITNAME"  />
+    <Parameter Key="Param_CRFTrackingMetricsNumeric_SectionName" Value="RES_LBL_RPTSECTIONNAMESMALL"  />
+    <Parameter Key="Param_CRFTrackingMetricsNumeric_Page" Value="RES_LBL_RPTPAGECOL"  />
+    <Parameter Key="Param_CRFTrackingMetricsNumeric_Totalsite" Value="RES_LBL_RPTTOTALSITE"  />
+    <Parameter Key="Param_CRFTrackingMetricsNumeric_TotalSubject" Value="RES_LBL_RPTTOTALSUBJECT"  />
+    <Parameter Key="Param_CRFTrackingMetricsNumeric_TotalVisit" Value="RES_LBL_RPTTOTALVISIT"  />
+    <Parameter Key="Param_CRFTrackingMetricsNumeric_TotalSection" Value="RES_LBL_RPTTOTALSECTION"  />
+    <Parameter Key="Param_CRFTrackingMetricsNumeric_DbVersionNo" Value="RES_LBL_RPTDBVERSIONNO"  />
+    <Parameter Key="Param_CRFTrackingMetricsNumeric_PrintDate" Value="RES_LBL_RPTPRINTDATE"  />
+    <Parameter Key="Param_CRFTrackingMetricsNumeric_ExecDate" Value="RES_LBL_RPTEXECDATE"  />
+  </ReportName>
+  <ReportName Name="CRFTrackingNumeric.rpt">
+    <Parameter Key="Param_CRFTrackingNumeric_Header" Value="RES_LBL_RPTCRFTRACKINGHEADER"  />
+    <Parameter Key="Param_CRFTrackingNumeric_Sponsor" Value="RES_LBL_RPTSPONSOR"  />
+    <Parameter Key="Param_CRFTrackingNumeric_ProtocolNo" Value="RES_LBL_RPTPROTOCOLNUMBER"  />
+    <Parameter Key="Param_CRFTrackingNumeric_SiteId" Value="RES_LBL_RPTSITEID"  />
+    <Parameter Key="Param_CRFTrackingNumeric_SubjectId" Value="RES_LBL_RPTSUBJECTID"  />
+    <Parameter Key="Param_CRFTrackingNumeric_VisitName" Value="RES_LBL_RPTVISITNAME"  />
+    <Parameter Key="Param_CRFTrackingNumeric_Section" Value="RES_LBL_RPTSECTION"  />
+    <Parameter Key="Param_CRFTrackingNumeric_ActionType" Value="RES_LBL_RPTACTIONTYPE"  />
+    <Parameter Key="Param_CRFTrackingNumeric_ActionDate" Value="RES_LBL_RPTACTIONDATE"  />
+    <Parameter Key="Param_CRFTrackingNumeric_UserId" Value="RES_LBL_RPTUSERIDSPACE"  />
+    <Parameter Key="Param_CRFTrackingNumeric_DbVersionNo" Value="RES_LBL_RPTDBVERSIONNO"  />
+    <Parameter Key="Param_CRFTrackingNumeric_ReportName" Value="RES_LBL_RPTREPORTNAME"  />
+    <Parameter Key="Param_CRFTrackingNumeric_PrintDate" Value="RES_LBL_RPTPRINTDATE"  />
+    <Parameter Key="Param_CRFTrackingNumeric_ExecDate" Value="RES_LBL_RPTEXECDATE"  />
+  </ReportName>
+  <ReportName Name="QuerymetricsNumeric.rpt">
+    <Parameter Key="Param_QueryMetricsNumeric_Header" Value="RES_LBL_RPTQUERYREPORTMETRICS"  />
+    <Parameter Key="Param_QueryMetricsNumeric_Sponsor" Value="RES_LBL_RPTSPONSOR"  />
+    <Parameter Key="Param_QueryMetricsNumeric_ProtocolNo" Value="RES_LBL_RPTPROTOCOLNUMBER"  />
+    <Parameter Key="Param_QueryMetricsNumeric_SiteId" Value="RES_LBL_RPTSITEID"  />
+    <Parameter Key="Param_QueryMetricsNumeric_SubjectId" Value="RES_LBL_RPTSUBJECTID"  />
+    <Parameter Key="Param_QueryMetricsNumeric_QueryId" Value="RES_LBL_RPTQUERYID"  />
+    <Parameter Key="Param_QueryMetricsNumeric_DaysOutstanding" Value="RES_LBL_RPTDAYSOUTSTANDING"  />
+    <Parameter Key="Param_QueryMetricsNumeric_Status" Value="RES_LBL_RPTSTATUS"  />
+    <Parameter Key="Param_QueryMetricsNumeric_TotalQuery" Value="RES_LBL_RPTTOTALQUERY"  />
+    <Parameter Key="Param_QueryMetricsNumeric_TotalSite" Value="RES_LBL_RPTTOTALSITE"  />
+    <Parameter Key="Param_QueryMetricsNumeric_TotalSubject" Value="RES_LBL_RPTTOTALSUBJECT"  />
+    <Parameter Key="Param_QueryMetricsNumeric_TotalOutstandingQueries" Value="RES_LBL_RPTTOTALOUTSTANDINGQUERIES"  />
+    <Parameter Key="Param_QueryMetricsNumeric_TotalClosedQueries" Value="RES_LBL_RPTTOTALCLOSEDQUERIES"  />
+    <Parameter Key="Param_QueryMetricsNumeric_CumulativeSubjectId" Value="RES_LBL_RPTCUMULATIVESUBJECTID"  />
+    <Parameter Key="Param_QueryMetricsNumeric_CumulativeSiteId" Value="RES_LBL_RPTCUMULATIVESITEID"  />
+    <Parameter Key="Param_QueryMetricsNumeric_UniqueSubjectId" Value="RES_LBL_RPTUNIQUESUBJECTID"  />
+    <Parameter Key="Param_QueryMetricsNumeric_UniqueSiteId" Value="RES_LBL_RPTUNIQUESITEID"  />
+    <Parameter Key="Param_QueryMetricsNumeric_DbVersionNo" Value="RES_LBL_RPTDBVERSIONNO"  />
+    <Parameter Key="Param_QueryMetricsNumeric_PrintDate" Value="RES_LBL_RPTPRINTDATE"  />
+    <Parameter Key="Param_QueryMetricsNumeric_ExecDate" Value="RES_LBL_RPTEXECDATE"  />
+  </ReportName>
+  <ReportName Name="QueryNumeric.rpt">
+    <Parameter Key="Param_QueryNumeric_Header" Value="RES_LBL_RPTQUERYREPORTHEADER"  />
+    <Parameter Key="Param_QueryNumeric_Sponsor" Value="RES_LBL_RPTSPONSOR"  />
+    <Parameter Key="Param_QueryNumeric_ProtocolNo" Value="RES_LBL_RPTPROTOCOLNUMBER"  />
+    <Parameter Key="Param_QueryNumeric_SiteId" Value="RES_LBL_RPTSITEID"  />
+    <Parameter Key="Param_QueryNumeric_SubjectId" Value="RES_LBL_RPTSUBJECTID"  />
+    <Parameter Key="Param_QueryNumeric_VisitName" Value="RES_LBL_RPTVISITNAME"  />
+    <Parameter Key="Param_QueryNumeric_Section" Value="RES_LBL_RPTSECTION"  />
+    <Parameter Key="Param_QueryNumeric_QueryId" Value="RES_LBL_RPTQUERYIDCAPS"  />
+    <Parameter Key="Param_QueryNumeric_FieldName" Value="RES_LBL_RPTFIELDNAME"  />
+    <Parameter Key="Param_QueryNumeric_Status" Value="RES_LBL_RPTSTATUS"  />
+    <Parameter Key="Param_QueryNumeric_DaysOutstanding" Value="RES_LBL_RPTDAYSOUTSTANDING"  />
+    <Parameter Key="Param_QueryNumeric_NewValue" Value="RES_LBL_RPTNEWVALUE"  />
+    <Parameter Key="Param_QueryNumeric_QueryIssue" Value="RES_LBL_RPTQUERYISSUE"  />
+    <Parameter Key="Param_QueryNumeric_CommentsResolution" Value="RES_LBL_RPTCOMMENTSRESOLUTION"  />
+    <Parameter Key="Param_QueryNumeric_DbVersionNo" Value="RES_LBL_RPTDBVERSIONNO"  />
+    <Parameter Key="Param_QueryNumeric_PrintDate" Value="RES_LBL_RPTPRINTDATE"  />
+    <Parameter Key="Param_QueryNumeric_ExecDate" Value="RES_LBL_RPTEXECDATE"  />
+  </ReportName>
+  <ReportName Name="SubjectVisitQueries.rpt">
+    <Parameter Key="Param_SubVisitRPT_Header" Value="RES_LBL_RPTQRYHEADER"  />
+    <Parameter Key="Param_SubVisitRPT_Sponsor" Value="RES_LBL_RPTSPONSOR"  />
+    <Parameter Key="Param_SubVisitRPT_Protocol" Value="RES_LBL_RPTPROTOCOLNUMBER"  />
+    <Parameter Key="Param_SubVisitRPT_SiteId" Value="RES_LBL_RPTSITEID"  />
+    <Parameter Key="Param_SubVisitRPT_SubjectId" Value="RES_LBL_RPTSUBJECTID"  />
+    <Parameter Key="Param_SubVisitRPT_VisitName" Value="RES_LBL_RPTVISITNAME"  />
+    <Parameter Key="Param_SubVisitRPT_OutStandingQueries" Value="RES_LBL_RPTOUTSTANDINGQUERIES"  />
+    <Parameter Key="Param_SubVisitRPT_DbVersionNo" Value="RES_LBL_RPTDBVERSIONNO"  />
+    <Parameter Key="Param_SubVisitRPT_PrintDate" Value="RES_LBL_RPTPRINTDATE"  />
+    <Parameter Key="Param_SubVisitRPT_ExecDate" Value="RES_LBL_RPTEXECDATE"  />
+  </ReportName>
+  <ReportName Name="UserSessionList.rpt">
+    <Parameter Key="Param_UserSession_Header" Value="RES_LBL_RPTUSERSESSIONHEADER" />
+    <Parameter Key="Param_UserSession_Sponsor" Value="RES_LBL_RPTSPONSOR" />
+    <Parameter Key="Param_UserSession_Protocol" Value="RES_LBL_RPTPROTOCOLNUMBER" />
+    <Parameter Key="Param_UserSession_ExecDate" Value="RES_LBL_RPTLOGINID" />
+    <Parameter Key="Param_UserSession_LoginId" Value="RES_LBL_RPTSITEID" />
+    <Parameter Key="Param_UserSession_SiteId" Value="RES_LBL_RPTDBVERSIONNO" />
+    <Parameter Key="Param_UserSession_DbVersionNo" Value="RES_LBL_RPTPRINTDATE" />
+    <Parameter Key="Param_UserSession_PrintDate" Value="RES_LBL_RPTEXECDATE" />
+  </ReportName>
+  <ReportName Name="Enrollment.rpt">
+    <Parameter Key="Param_Enroll_Header" Value="RES_LBL_RPTENROLLHEADER"  />
+    <Parameter Key="Param_Enroll_Sponsor" Value="RES_LBL_RPTSPONSOR"  />
+    <Parameter Key="Param_Enroll_Protocol" Value="RES_LBL_RPTPROTOCOLNUMBER"  />
+    <Parameter Key="Param_Enroll_SiteId" Value="RES_LBL_RPTSITEID"  />
+    <Parameter Key="Param_Enroll_Screening" Value="RES_LBL_RPTSCREENING"  />
+    <Parameter Key="Param_Enroll_ScreenFailure" Value="RES_LBL_RPTSCRFAILURE"  />
+    <Parameter Key="Param_Enroll_Enrolled" Value="RES_LBL_RPTENROLLED"  />
+    <Parameter Key="Param_Enroll_Completed" Value="RES_LBL_RPTCOMPLETED"  />
+    <Parameter Key="Param_Enroll_SignRequired" Value="RES_LBL_RPTSIGNREQUIRED"  />
+    <Parameter Key="Param_Enroll_Signed" Value="RES_LBL_RPTSIGNED"  />
+    <Parameter Key="Param_Enroll_DbVersionNo" Value="RES_LBL_RPTDBVERSIONNO"  />
+    <Parameter Key="Param_Enroll_PrintDate" Value="RES_LBL_RPTPRINTDATE"  />
+    <Parameter Key="Param_Enroll_ExecDate" Value="RES_LBL_RPTEXECDATE"  />
+  </ReportName>
+  <ReportName Name="EsignatueReport.rpt">
+    <Parameter Key="Param_ESign_Header" Value="RES_LBL_RPTESIGNHEADER"  />
+    <Parameter Key="Param_ESign_Sponsor" Value="RES_LBL_RPTSPONSOR"  />
+    <Parameter Key="Param_ESign_Protocol" Value="RES_LBL_RPTPROTOCOLNUMBER"  />
+    <Parameter Key="Param_ESign_LoginId" Value="RES_LBL_RPTLOGINID"  />
+    <Parameter Key="Param_ESign_SiteId" Value="RES_LBL_RPTSITEID"  />
+    <Parameter Key="Param_ESign_SubjectId" Value="RES_LBL_RPTSUBJECTID"  />
+    <Parameter Key="Param_ESign_SectionName" Value="RES_LBL_RPTSECTIONNAMESMALL"  />
+    <Parameter Key="Param_ESign_UserName" Value="RES_LBL_RPTSIGNEDBY"  />
+    <Parameter Key="Param_ESign_DateTime" Value="RES_LBL_RPTDATETIME"  />
+    <Parameter Key="Param_ESign_DbVersionNo" Value="RES_LBL_RPTDBVERSIONNO"  />
+    <Parameter Key="Param_ESign_PrintDate" Value="RES_LBL_RPTPRINTDATE"  />
+    <Parameter Key="Param_ESign_ExecDate" Value="RES_LBL_RPTEXECDATE"  />
+    <Parameter Key="Param_ESign_VisitLabel" Value="RES_LBL_VISITLABEL"  />
+    
+  </ReportName>
+  <ReportName Name="Monitorlisting.rpt">
+    <Parameter Key="Param_Monitor_Header" Value="RES_LBL_RPTMONHEADER"  />
+    <Parameter Key="Param_Monitor_Sponsor" Value="RES_LBL_RPTSPONSOR"  />
+    <Parameter Key="Param_Monitor_Protocol" Value="RES_LBL_RPTPROTOCOLNUMBER"  />
+    <Parameter Key="Param_Monitor_LoginId" Value="RES_LBL_RPTLOGINID"  />
+    <Parameter Key="Param_Monitor_SiteId" Value="RES_LBL_RPTSITEID"  />
+    <Parameter Key="Param_Monitor_SubjectId" Value="RES_LBL_RPTSUBJECTID"  />
+    <Parameter Key="Param_Monitor_SectionName" Value="RES_LBL_RPTSECTIONNAMESMALL"  />
+    <Parameter Key="Param_Monitor_VisitName" Value="RES_LBL_RPTVISITNAME"  />
+    <Parameter Key="Param_Monitor_Notes" Value="RES_LBL_RPTNOTES"  />
+    <Parameter Key="Param_Monitor_DateTime" Value="RES_LBL_RPTDATETIME"  />
+    <Parameter Key="Param_Monitor_DbVersionNo" Value="RES_LBL_RPTDBVERSIONNO"  />
+    <Parameter Key="Param_Monitor_PrintDate" Value="RES_LBL_RPTPRINTDATE"  />
+    <Parameter Key="Param_Monitor_ExecDate" Value="RES_LBL_RPTEXECDATE"  />
+    <Parameter Key="Para_Monitor_Status" Value="RES_LBL_STATUS"  />
+    <Parameter Key="Param_Monitor_Sectionlabel" Value="RES_LBL_SECTIONLABEL"  />
+    <Parameter Key="Param_Monitor_VisitLabel" Value="RES_LBL_VISITLABEL"  />
+  </ReportName>
+  <ReportName Name="Sitestatuscnt.rpt">
+    <Parameter Key="Param_SiteCount_Header" Value="RES_LBL_RPTESITEHEADER"  />
+    <Parameter Key="Param_SiteCount_SiteId" Value="RES_LBL_RPTSITEID"  />
+    <Parameter Key="Param_SiteCount_SubCnt" Value="RES_LBL_RPTSUBCNT"  />
+    <Parameter Key="Param_SiteCount_Total" Value="RES_LBL_RPTTOTAL"  />
+  </ReportName>
+  <ReportName Name="TotalOutStandingQueriesGraphical.rpt">
+    <Parameter Key="Param_QryGraph_Header" Value="RES_LBL_RPTEQRYGRAPHHEADER"  />
+  </ReportName>
+  <ReportName Name="ENROLLMENTGRAPHICAL.rpt">
+    <Parameter Key="Param_Enrolldate_Header" Value="RES_LBL_RPTENROLLDATEGRAPHHEADER"  />
+  </ReportName>
+  <ReportName Name="LastVisitStatusReport.rpt">
+    <Parameter Key="Param_LastvisitStatus_Header" Value="RES_LBL_LASTVISITSTATUSREPORT"  />
+    <Parameter Key="Param_LVS_Invname" Value="RES_LBL_RPTINVESTIGATORNAME"  />
+    <Parameter Key="Param_LVS_SubID" Value="RES_CRFTRCKPGDTLS_SUBID"  />
+    <Parameter Key="Param_LVS_Visitname" Value="RES_LBL_LASTVISITCOMPLETED"  />
+    <Parameter Key="Param_LVS_VisitDate" Value="RES_LBL_VISITDATE"  />
+    <Parameter Key="Param_LVS_Status" Value="RES_LBL_WHOLEVISITDATA"  />
+  </ReportName>
+</ReportParameters>

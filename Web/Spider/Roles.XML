@@ -1,0 +1,21 @@
+﻿<?xml version="1.0" encoding="utf-8" ?> 
+<Roles>
+	<Role Name="View Access" identity="1" Fetch="1" Update="0" Delete="0">
+		<startWith>SELECT</startWith>
+	</Role>
+	<Role Name="Modify Access" identity="2" Fetch="1" Update="1" Delete="0">
+		<startWith>SELECT</startWith>
+		<startWith>UPDATE</startWith>
+	</Role>
+	<Role Name="Delete Access" identity="4" Fetch="1" Update="1" Delete="1">
+		<startWith>SELECT</startWith>
+		<startWith>UPDATE</startWith>
+		<startWith>DELETE</startWith>
+	</Role>
+	<Role Name="Execute All Access" identity="8" Fetch="1" Update="1" Delete="1">
+		<startWith>SELECT</startWith>
+		<startWith>UPDATE</startWith>
+		<startWith>DELETE</startWith>
+		<startWith>INSERT</startWith>
+	</Role>
+</Roles>

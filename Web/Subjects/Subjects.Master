@@ -1,0 +1,383 @@
+﻿<%@ Master Language="C#" MasterPageFile="~/MasterFiles/Main.Master" AutoEventWireup="true" CodeBehind="Subjects.Master.cs" Inherits="Acceliant.Subjects.SubjectsMaster" %>
+
+<%@ Register Src="~/UserControls/HeaderControl.ascx" TagName="HeaderControl" TagPrefix="uc1" %>
+<asp:Content ID="SubjectContent" ContentPlaceHolderID="cphMain" runat="server">
+    <table width="100%" cellpadding="0" cellspacing="0" border="0">
+        <tr>
+            <td class="<%=Convert.ToString(Session["ALLOWSCROLL"])%> dyn-color">
+                <table cellpadding="0" cellspacing="0" border="0" width="100%">
+                    <tr>
+                        <td align="left">
+                            <table style="margin-top: 0px;" cellpadding="0" cellspacing="0" border="0">
+                                <tr>
+                                    <td align="left">
+                                        <table width="100%" cellpadding="0" cellspacing="0" border="0">
+                                            <tr>
+                                                <td style="width: 1%">&nbsp;</td>
+                                                <td class="<%=strBackFillSubjectList%>" valign="middle">
+                                                    <table width="100%" cellpadding="2" cellspacing="0" border="0">
+                                                        <tr>
+                                                            <td style="width: 5px"></td>
+                                                            <td valign="middle">
+                                                                <asp:Image ID="imgSubjectList" runat="server" ImageAlign="Right" ImageUrl="../images/lnb_advancedview_n.png" />
+                                                            </td>
+                                                            <td align="left" class="tdnowrap" valign="middle">
+                                                                <asp:HyperLink ID="lnkSubjectList" runat="server" NavigateUrl="SubjectList.aspx?PageSelected=SubjectList"
+                                                                    SkinID="SubMenu"></asp:HyperLink>
+                                                            </td>
+                                                            <td style="width: 5px"></td>
+                                                        </tr>
+                                                    </table>
+                                                </td>
+                                                <td valign="middle">
+                                                    <table width="100%" cellpadding="2" cellspacing="0" border="0">
+                                                        <tr>
+                                                            <td>&nbsp;&nbsp;&nbsp;&nbsp;</td>
+                                                        </tr>
+                                                    </table>
+                                                </td>
+                                                <%if (strDeployedTrial == "1")
+                                                  { %>
+                                                <%if (strCreatePermission == "1")
+                                                  { %>
+                                                <td class="<%=strBackFillCreateSubject%>">
+                                                    <table width="100%" cellpadding="2" cellspacing="0" border="0">
+                                                        <tr>
+                                                            <td style="width: 5px"></td>
+                                                            <td valign="middle">
+                                                                <asp:Image ID="imgCreateSubject" runat="server" ImageAlign="Right" ImageUrl="../images/lnb_createsubject_n.png" />
+                                                            </td>
+                                                            <td align="left" class="tdnowrap" valign="middle">
+                                                                <asp:HyperLink ID="lnkCreateSubject" runat="server" NavigateUrl="CreateSubject.aspx?PageSelected=CreateSubject"
+                                                                    SkinID="SubMenu"></asp:HyperLink>
+                                                            </td>
+                                                            <td style="width: 5px"></td>
+                                                        </tr>
+                                                    </table>
+                                                </td>
+                                                <%}%>
+                                                <td valign="middle">
+                                                    <table width="100%" cellpadding="2" cellspacing="0" border="0">
+                                                        <tr>
+                                                            <td>&nbsp;&nbsp;&nbsp;&nbsp;</td>
+                                                        </tr>
+                                                    </table>
+                                                </td>
+                                                <td class="<%=strBackFillSubjectTotals%>">
+                                                    <asp:Panel ID="pnlTotals" Visible="false" runat="server">
+                                                        <table width="100%" cellpadding="2" cellspacing="0" border="0">
+                                                            <tr>
+                                                                <td style="width: 5px"></td>
+                                                                <td valign="middle">
+                                                                    <asp:Image ID="imgSubjectTotals" runat="server" ImageAlign="Right" ImageUrl="../images/lnb_totals_n.png" />
+                                                                </td>
+                                                                <td align="left" class="tdnowrap" valign="middle">
+                                                                    <asp:HyperLink ID="lnkSubjectTotals" runat="server" NavigateUrl="SubjectTotals.aspx?PageSelected=SubjectTotals"
+                                                                        SkinID="SubMenu"></asp:HyperLink>
+                                                                </td>
+                                                                <td style="width: 5px"></td>
+                                                            </tr>
+                                                        </table>
+                                                    </asp:Panel>
+                                                </td>
+                                                <td valign="middle">
+                                                    <table width="100%" cellpadding="2" cellspacing="0" border="0">
+                                                        <tr>
+                                                            <td>&nbsp;&nbsp;&nbsp;&nbsp;</td>
+                                                        </tr>
+                                                    </table>
+                                                </td>
+                                                <%if (strRulesPermission == "1")
+                                                  { %>
+                                                <td class="<%=strBackFillRules%>">
+                                                    <table width="100%" cellpadding="2" cellspacing="0" border="0">
+                                                        <tr>
+                                                            <td style="width: 5px"></td>
+                                                            <td valign="middle">
+                                                                <asp:Image ID="imgRules" runat="server" ImageAlign="Right" ImageUrl="../images/lnb_rules_n.png" />
+                                                            </td>
+                                                            <td align="left" class="tdnowrap" valign="middle">
+                                                                <asp:HyperLink ID="lnkRules" runat="server" NavigateUrl="RulesRerun.aspx?PageSelected=Rules"
+                                                                    SkinID="SubMenu"></asp:HyperLink>
+                                                            </td>
+                                                            <td style="width: 5px"></td>
+                                                        </tr>
+                                                    </table>
+                                                </td>
+                                                <%}%>
+                                                <td valign="middle">
+                                                    <table width="100%" cellpadding="2" cellspacing="0" border="0">
+                                                        <tr>
+                                                            <td>&nbsp;&nbsp;&nbsp;&nbsp;</td>
+                                                        </tr>
+                                                    </table>
+                                                </td>
+                                                <%if (strTrackPermission == "1")
+                                                  { %>
+                                                <td class="<%=strBackFillTrack%>">
+                                                    <table width="100%" cellpadding="2" cellspacing="0" border="0">
+                                                        <tr>
+                                                            <td style="width: 5px"></td>
+                                                            <td valign="middle">
+                                                                <asp:Image ID="imgTrack" runat="server" ImageAlign="Right" ImageUrl="../images/lnb_track_n.png" />
+                                                            </td>
+                                                            <td align="left" class="tdnowrap" valign="middle">
+                                                                <asp:HyperLink ID="lnkTrack" runat="server" NavigateUrl="TrackList.aspx?PageSelected=Track&VISITNAME=&VISITID="
+                                                                    SkinID="SubMenu"></asp:HyperLink>
+                                                            </td>
+                                                            <td style="width: 5px"></td>
+                                                        </tr>
+                                                    </table>
+                                                </td>
+                                                <%}%>
+
+                                                <%if (strPaperDualBlinded == "1")
+                                                  {
+                                                      if (strAdjudicationPermission == "1")
+                                                      { %>
+                                                <td class="<%=strBackFillAdjudication%>">
+                                                    <table width="100%" cellpadding="2" cellspacing="0" border="0">
+                                                        <tr>
+                                                            <td style="width: 5px"></td>
+                                                            <td valign="middle">
+                                                                <asp:Image ID="imgAdjudication" runat="server" ImageAlign="Right" ImageUrl="../images/lnb_adjudicationlog_n.png" />
+                                                            </td>
+                                                            <td align="left" class="tdnowrap" valign="middle">
+                                                                <asp:HyperLink ID="lnkAdjudication" runat="server" NavigateUrl="AdjudicationLog.aspx?PageSelected=Adjudication"
+                                                                    SkinID="SubMenu"></asp:HyperLink>
+                                                            </td>
+                                                            <td style="width: 5px"></td>
+                                                        </tr>
+                                                    </table>
+                                                </td>
+                                                <%}
+                                                  }%>
+                                                <td valign="middle">
+                                                    <table width="100%" cellpadding="2" cellspacing="0" border="0">
+                                                        <tr>
+                                                            <td>&nbsp;&nbsp;&nbsp;&nbsp;</td>
+                                                        </tr>
+                                                    </table>
+                                                </td>
+                                                <%if (strCRFBulkPrint == "1")
+                                                  {%>
+                                                <td class="<%=strBackFillCRFBulkPrint%>">
+                                                    <table width="100%" cellpadding="2" cellspacing="0" border="0">
+                                                        <tr>
+                                                            <td style="width: 5px"></td>
+                                                            <td valign="middle">
+                                                                <asp:Image ID="imgcrfbulkprint" runat="server" ImageAlign="Right" ImageUrl="../images/lnb_crfbulkprint_n.png" />
+                                                            </td>
+                                                            <td align="left" class="tdnowrap" valign="middle">
+                                                                <asp:HyperLink ID="lnkCrfBulkPrint" runat="server" NavigateUrl="CRFBulkPrint.aspx?PageSelected=CRFBulkPrint"
+                                                                    SkinID="SubMenu"></asp:HyperLink>
+                                                            </td>
+                                                            <td style="width: 5px"></td>
+                                                        </tr>
+                                                    </table>
+                                                </td>
+                                                <%}%>
+                                                <td valign="middle">
+                                                    <table width="100%" cellpadding="2" cellspacing="0" border="0">
+                                                        <tr>
+                                                            <td>&nbsp;&nbsp;&nbsp;&nbsp;</td>
+                                                        </tr>
+                                                    </table>
+                                                </td>
+                                                <%if (strLockPermission == "1")
+                                                  {%>
+                                                <td class="<%=strBackFillBulkLockUnLock%>">
+                                                    <table width="100%" cellpadding="2" cellspacing="0" border="0">
+                                                        <tr>
+                                                            <td style="width: 5px"></td>
+                                                            <td valign="middle">
+                                                                <asp:Image ID="imglockunlock" runat="server" ImageAlign="Right" ImageUrl="../images/lnb_bulklockunlock_n.png" />
+                                                            </td>
+                                                            <td align="left" class="tdnowrap" valign="middle">
+                                                                <asp:HyperLink ID="lnkBulkLockUnLock" runat="server" NavigateUrl="BulkLockUnLock.aspx?PageSelected=BulkLockUnLock"
+                                                                    SkinID="SubMenu"></asp:HyperLink>
+                                                            </td>
+                                                            <td style="width: 5px"></td>
+                                                        </tr>
+                                                    </table>
+                                                </td>
+                                                <%}%>
+                                                <%if (strFreezePermission == "1")
+                                                  {%>
+                                                <td class="<%=strBackFillBulkFreezeUnFreeze%>">
+                                                    <table width="100%" cellpadding="2" cellspacing="0" border="0">
+                                                        <tr>
+                                                            <td style="width: 5px"></td>
+                                                            <td valign="middle">
+                                                                <asp:Image ID="imgFreezeunFreeze" runat="server" ImageAlign="Right" ImageUrl="../images/bulkFreezeunFreeze.png" />
+                                                            </td>
+                                                            <td align="left" class="tdnowrap" valign="middle">
+                                                                <asp:HyperLink ID="lnkBulkFreezeUnFreeze" runat="server" NavigateUrl="BulkFreezeUnFreeze.aspx?PageSelected=BulkFreezeUnFreeze"
+                                                                    SkinID="SubMenu"></asp:HyperLink>
+                                                            </td>
+                                                            <td style="width: 5px"></td>
+                                                        </tr>
+                                                    </table>
+                                                </td>
+                                                <%}%>
+                                                <%if (strMonitorPermission == "1")
+                                                  {%>
+                                                <td class="<%=strBackFillBulkMonitorUnMonitor%>">
+                                                    <table width="100%" cellpadding="2" cellspacing="0" border="0">
+                                                        <tr>
+                                                            <td style="width: 5px"></td>
+                                                            <td valign="middle">
+                                                                <asp:Image ID="Image1" runat="server" ImageAlign="Right" ImageUrl="../images/BulkMonUnMonitor.png" />
+                                                            </td>
+                                                            <td align="left" class="tdnowrap" valign="middle">
+                                                                <asp:HyperLink ID="lnkBulkMonitorUnMonitor" runat="server" NavigateUrl="BulkMonitorUnMonitor.aspx?PageSelected=BulkMonitorUnMonitor"
+                                                                    SkinID="SubMenu"></asp:HyperLink>
+                                                            </td>
+                                                            <td style="width: 5px"></td>
+                                                        </tr>
+                                                    </table>
+                                                </td>
+                                                <%}%>
+                                                <%if (strEsignRevokePermission == "1")
+                                                  {%>
+                                                <td class="<%=strBackFillBulkEsignRevoke%>">
+                                                    <table width="100%" cellpadding="2" cellspacing="0" border="0">
+                                                        <tr>
+                                                            <td style="width: 5px"></td>
+                                                            <td valign="middle">
+                                                                <asp:Image ID="Image4" runat="server" ImageAlign="Right" ImageUrl="../images/BulkEsign.png" />
+                                                            </td>
+                                                            <td align="left" class="tdnowrap" valign="middle">
+                                                                <asp:HyperLink ID="lnkBulkEsignRevoke" runat="server" NavigateUrl="BulkEsignRevoke.aspx?PageSelected=BulkEsignRevoke"
+                                                                    SkinID="SubMenu"></asp:HyperLink>
+                                                            </td>
+                                                            <td style="width: 5px"></td>
+                                                        </tr>
+                                                    </table>
+                                                </td>
+                                                <%}%>
+                                                <%if (strCRFBulkPrint == "1")
+                                                  {%>
+                                                <td class="">
+                                                    <table width="100%" cellpadding="2" cellspacing="0" border="0">
+                                                        <tr>
+                                                            <td style="width: 5px"></td>
+                                                            <td valign="middle">
+                                                                <asp:Image ID="imgPrintBlankCrf" runat="server" ImageAlign="Right" ImageUrl="../images/lnb_printblankcrf_n.png" />
+                                                            </td>
+                                                            <td align="left" class="tdnowrap" valign="middle">
+                                                                <a href="#" class="bg-itxt1" runat="server" id="alnkPrintBlankCRF">Print Blank CRF</a>
+                                                            </td>
+                                                            <td style="width: 5px"></td>
+                                                        </tr>
+                                                    </table>
+                                                </td>
+                                                <%}%>
+                                                <%}%>
+
+                                                <%if (strRandomListViewPermission == "1")
+                                                  {%>
+                                                <td class="<%=strBackFillRandomizationList%>">
+                                                    <table width="100%" cellpadding="2" cellspacing="0" border="0">
+                                                        <tr>
+                                                            <td style="width: 5px"></td>
+                                                            <td valign="middle">
+                                                                <asp:Image ID="Image2" runat="server" ImageAlign="Right" ImageUrl="../images/RanSubject.png" />
+                                                            </td>
+                                                            <td align="left" class="tdnowrap" valign="middle">
+                                                                <asp:HyperLink ID="lnkRandomizationlist" runat="server" NavigateUrl="RandomizationList.aspx?PageSelected=RandomizationList"
+                                                                    SkinID="SubMenu"></asp:HyperLink>
+                                                            </td>
+                                                            <td style="width: 5px"></td>
+                                                        </tr>
+                                                    </table>
+                                                </td>
+                                                <%}%>
+                                                <%if (strRandomCreatePermission == "1")
+                                                  {%>
+                                                <td class="<%=strBackFillRandomization%>">
+                                                    <table width="100%" cellpadding="2" cellspacing="0" border="0">
+                                                        <tr>
+                                                            <td style="width: 5px"></td>
+                                                            <td valign="middle">
+                                                                <asp:Image ID="Image3" runat="server" ImageAlign="Right" ImageUrl="../images/Randomize.png" />
+                                                            </td>
+                                                            <td align="left" class="tdnowrap" valign="middle">
+                                                                <asp:HyperLink ID="lnkRandomization" runat="server" NavigateUrl="Randomization.aspx?PageSelected=Randomization"
+                                                                    SkinID="SubMenu"></asp:HyperLink>
+                                                            </td>
+                                                            <td style="width: 5px"></td>
+                                                        </tr>
+                                                    </table>
+                                                </td>
+                                                <%}%>
+
+
+
+                                                <td valign="middle">
+                                                    <table width="100%" cellpadding="2" cellspacing="0" border="0">
+                                                        <tr>
+                                                            <td>&nbsp;&nbsp;&nbsp;&nbsp;</td>
+                                                        </tr>
+                                                    </table>
+                                                </td>
+                                                <td style="width: 21.5%">
+                                                    <table width="100%" cellpadding="2" cellspacing="0" border="0">
+                                                        <tr>
+                                                            <td valign="middle" style="width: 5%"></td>
+
+                                                            <td style="width: 50%" class="tdnowrap"></td>
+
+                                                        </tr>
+                                                    </table>
+                                                </td>
+                                            </tr>
+                                        </table>
+                                    </td>
+                                </tr>
+                            </table>
+                        </td>
+                        <td align="right" style="width: 12%">
+                            <uc1:HeaderControl ID="HeaderControl1" runat="server" />
+                        </td>
+                    </tr>
+                </table>
+            </td>
+
+        </tr>
+        <%if (Convert.ToString(Session["ALLOWSCROLL"]) == "scroll")
+          {
+        %>
+        <tr style="height: 50px">
+            <td>&nbsp;
+            </td>
+        </tr>
+        <%} %>
+        <tr>
+            <td style="width: 84%; height: 100%" valign="top">
+                <table width="100%" cellpadding="0" cellspacing="0" border="0">
+                    <tr>
+                        <td valign="top">
+                            <!-- Place your right hand content here. Change the content only -->
+                            <asp:ContentPlaceHolder ID="cphSubjects" runat="server">
+                            </asp:ContentPlaceHolder>
+                        </td>
+                    </tr>
+                </table>
+            </td>
+        </tr>
+    </table>
+    <asp:HiddenField ID="hinhDisplayFlag" runat="server" />
+    <asp:HiddenField ID="hinhCurrMenu" runat="server" />
+    <asp:HiddenField ID="hinhJobID" runat="server" />
+    <asp:HiddenField ID="hinhPaceJobID" runat="server" />
+    <asp:HiddenField ID="hinhVTermID" runat="server" />
+    <asp:HiddenField ID="hinhCTermID" runat="server" />
+    <asp:HiddenField ID="hinhVTerm" runat="server" />
+    <asp:HiddenField ID="hinhLLTName" runat="server" />
+    <asp:HiddenField ID="hinhUID" runat="server" />
+    <asp:HiddenField ID="hinhDictCode" runat="server" />
+    <asp:HiddenField ID="hinhDictionaryID" runat="server" />
+
+</asp:Content>
+

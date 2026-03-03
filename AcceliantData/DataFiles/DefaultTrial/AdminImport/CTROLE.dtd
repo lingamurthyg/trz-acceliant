@@ -1,0 +1,55 @@
+  <!ELEMENT xml (s:Schema,rs:data)>
+  <!ATTLIST xml xmlns:s CDATA #FIXED "uuid:BDC6E3F0-6DA3-11d1-A2A3-00AA00C14882" 
+		xmlns:dt CDATA #FIXED "uuid:C2F41010-65B3-11d1-A29F-00AA00C14882"
+		xmlns:rs CDATA #FIXED "urn:schemas-microsoft-com:rowset"
+		xmlns:z CDATA #FIXED "#RowsetSchema"> 
+  <!ELEMENT s:Schema (s:ElementType+)>
+  <!ATTLIST s:Schema 
+  	xmlns:s CDATA #FIXED "uuid:BDC6E3F0-6DA3-11d1-A2A3-00AA00C14882"
+    id CDATA #REQUIRED >
+  <!ELEMENT s:ElementType (s:AttributeType+,s:extends)>
+  <!ATTLIST s:ElementType 
+  			  xmlns:s CDATA #FIXED "uuid:BDC6E3F0-6DA3-11d1-A2A3-00AA00C14882"
+			  xmlns:rs CDATA #FIXED "urn:schemas-microsoft-com:rowset"  		  
+  			  name CDATA #REQUIRED
+			  content CDATA #REQUIRED
+			  rs:updatable CDATA #REQUIRED>
+  <!ELEMENT s:AttributeType  (s:datatype)>
+  <!ATTLIST s:AttributeType  
+  				xmlns:s CDATA #FIXED "uuid:BDC6E3F0-6DA3-11d1-A2A3-00AA00C14882"
+	   		    xmlns:rs CDATA #FIXED "urn:schemas-microsoft-com:rowset"  		  
+  				name CDATA #REQUIRED
+  				rs:number  CDATA #IMPLIED
+				rs:nullable CDATA #IMPLIED
+				rs:writeunknown CDATA #IMPLIED
+				rs:basecolumn CDATA #IMPLIED>
+  <!ELEMENT s:extends EMPTY>
+  <!ATTLIST s:extends  
+  			xmlns:s CDATA #FIXED "uuid:BDC6E3F0-6DA3-11d1-A2A3-00AA00C14882"
+  			type CDATA #REQUIRED>
+  <!ELEMENT s:datatype EMPTY>
+  <!ATTLIST s:datatype 
+			xmlns:s CDATA #FIXED "uuid:BDC6E3F0-6DA3-11d1-A2A3-00AA00C14882"
+			xmlns:dt CDATA #FIXED "uuid:C2F41010-65B3-11d1-A29F-00AA00C14882"
+  			xmlns:rs CDATA #FIXED "urn:schemas-microsoft-com:rowset"  		  
+  			dt:type CDATA #REQUIRED
+  			rs:dbtype CDATA #REQUIRED
+  			dt:maxLength  CDATA #IMPLIED
+			rs:precision  CDATA #IMPLIED 
+			rs:scale  CDATA #IMPLIED 
+			rs:fixedlength  CDATA #IMPLIED 
+			rs:maybenull  CDATA #IMPLIED>
+  <!ELEMENT rs:data (z:row)*>
+  <!ATTLIST rs:data
+		xmlns:rs CDATA #FIXED "urn:schemas-microsoft-com:rowset">
+  
+  		
+  <!ELEMENT z:row EMPTY>
+  <!ATTLIST z:row 
+  			ROLEID CDATA #IMPLIED
+			ROLETIMESTAMP CDATA #IMPLIED
+			ROLENAME CDATA #IMPLIED
+			ISDELETED  CDATA #IMPLIED
+			LASTUPDATEDLOGINID  CDATA #IMPLIED
+			xmlns:z CDATA #FIXED "#RowsetSchema"> 
+

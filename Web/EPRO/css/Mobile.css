@@ -1,0 +1,365 @@
+﻿body   
+{
+    font-size: .80em;
+    font-family: "Helvetica Neue", "Lucida Grande", "Segoe UI", Arial, Helvetica, Verdana, sans-serif;
+    margin: 0px 0px 0px 0px;
+    padding: 0px 0px 0px 0px;
+    color: #696969;
+}
+
+.header
+{
+    position: relative;
+    margin: 0px 0px 0px 0px;
+    padding: 0px 0px 0px 0px;
+    background: #ffffff;
+    width: 100%;
+    height:100%;
+}
+a:link, a:visited
+{
+    color: #034af3;
+}
+
+a:hover
+{
+    color: #1d60ff;
+    text-decoration: none;
+}
+
+a:active
+{
+    color: #034af3;
+}
+
+p
+{
+    margin-bottom: 10px;
+    line-height: 1.6em;
+}
+
+
+/* HEADINGS   
+----------------------------------------------------------*/
+
+h1, h2, h3, h4, h5, h6
+{
+    font-size: 1.5em;
+    color: #cd8506;
+    font-variant: small-caps;
+    text-transform: none;
+    font-weight: 200;
+    margin-bottom: 0px;
+}
+
+h1
+{
+    font-size: 1.6em;
+    padding-bottom: 0px;
+    margin-bottom: 0px;
+}
+
+h2
+{
+    font-size: 1.5em;
+    font-weight: 600;
+}
+
+h3
+{
+    font-size: 1.2em;
+}
+
+h4
+{
+    font-size: 1.1em;
+}
+
+h5, h6
+{
+    font-size: 0.75em;
+    margin:1px 0px 0px 0px;
+}
+
+/* this rule styles <h1> and <h2> tags that are the 
+first child of the left and right table columns */
+.rightColumn > h1, .rightColumn > h2, .leftColumn > h1, .leftColumn > h2
+{
+    margin-top: 0px;
+}
+
+.MobileLayOut-page
+{
+    width:100%;
+}
+
+.mobile-main
+{
+    padding: 0px 0px;
+    margin: 0px 0px 0px 0px;
+    width:100%;
+}
+
+/* MENU - FOR MOBILE APP */
+div.hideSkiplink-mobile
+{
+    background: #2b8dbc url(../Images/grad-blue-links.PNG);
+}
+
+div.menu-mobile
+{
+    padding: 0px 0px 3px 0px;
+    height:20px;
+}
+
+div.menu-mobile ul
+{
+    list-style: none;
+    margin: 0px;
+    padding: 0px;
+    width: auto;
+    font-size:0.75em;
+}
+
+div.menu-mobile ul li a, div.menu-mobile ul li a:visited
+{
+    background-color: #0099cc;
+    border: 1px #e8e8e7 solid;
+    color: #dde4ec;
+    display: block;
+    font-size:0.75em;
+    line-height: 1em;
+    padding: 2px 2px;
+    text-decoration: none;
+    white-space: nowrap;
+}
+
+div.menu-mobile ul li a:hover
+{
+    background-color: #cd8506;
+    color: #dde4ec;
+    text-decoration: none;
+}
+
+div.menu-mobile ul li a:active
+{
+    background-color: #465c71;
+    color: #cfdbe6;
+    text-decoration: none;
+}
+
+/* END MENU - FOR MOBILE APP */
+
+/* FORM ELEMENTS   
+----------------------------------------------------------*/
+
+fieldset
+{
+    margin-left: 5px;
+    margin-top:0px;
+    margin-bottom:0px;
+    border: 1px solid #ccc;
+    height:100%;
+}
+
+fieldset p 
+{
+    margin-left: 0px;
+    margin-top:0px;
+    margin-bottom:0px;
+    margin-right: 0px;
+    padding-bottom: 0px;
+    padding-left: 0px;
+    padding-right: 0px;
+    padding-top: 0px;
+    line-height:5px;
+}
+
+fieldset.login label, fieldset.register label, fieldset.changePassword label
+{
+    font-size: 0.75em;
+    display: block;
+}
+
+fieldset label.inline 
+{
+    display:inline;
+    
+}
+
+legend 
+{
+    font-size: 0.75em;
+    font-weight: 600;
+    width:auto;
+}
+
+input.textEntry 
+{
+    font-size: 0.75em;
+    width: 250px;
+    border: 1px solid #ccc;
+}
+
+input.passwordEntry 
+{
+    font-size: 0.75em;
+    width: 250px;
+    border: 1px solid #ccc;
+}
+
+div.accountInfo
+{
+    width: 100%;
+}
+.label
+{
+    font-size: 0.75em;
+    padding: 0px 0px 0px 0px;
+}
+.textbox
+{
+    font-size: 0.75em;
+    padding: 0px 0px 0px 0px;
+    margin: 0px 0px 5px 0px;
+}
+.dropdown
+{
+    font-size: 0.75em;
+    padding: 0px 0px 0px 0px;
+    height:18px;
+    width:95px;
+    margin: 0px 0px 5px 0px;
+}
+
+
+/* MISC  
+----------------------------------------------------------*/
+.loginDisplay
+{
+    font-size: 0.8em;
+    display: block;
+    text-align: right;
+    height:20px;
+    color: #cd8506;
+    padding-right:3px;
+}
+.mobile-title
+{
+    display: block;
+    float: left;
+    text-align: left;
+    width: 100%;
+    height:20px; 
+}
+.mobile-body
+{
+    width: 100%;
+    padding: 5px 5px 5px 5px;
+    vertical-align:top;
+}
+.clear
+{
+    clear: both;
+}
+.failureNotification
+{
+    font-size: 0.75em;
+    color: Red;
+}
+
+.bold
+{
+    font-weight: bold;
+}
+
+.submitButton
+{
+    font-size: 0.75em;
+    text-align: right;
+    padding-right: 1px;
+}
+
+
+/*Start-Footer styles startes here*/
+.footer {  
+font-size: 0.5em;
+color:White;
+height:16px;
+padding-top: 0px; 
+padding-right: 4px; 
+padding-bottom: 0px; 
+padding-left: 4px;
+background: #2b8dbc url(../Images/grad-blue-links.PNG);
+}
+/*End-Footer styles startes here*/
+
+
+.font2
+{
+    font-family: Tahoma;
+    font-size: 12px;
+    font-weight: normal;
+}
+.fonth
+{
+    font-family: Tahoma;
+    font-size: 12px;
+    font-weight: bold;
+}
+.bg
+{
+    background-image: url(../Images/cont_heading1_bg.jpg);
+    font-family: Tahoma;
+    height: 22px;
+    font-size: 12px;
+    font-weight: bold;
+}
+.mand
+{
+    font-family: Tahoma;
+    color: red;
+    font-size: 12px;
+    font-weight: normal;
+}
+.tableBorder
+{
+    border-bottom: #6699cc 1px solid;
+    border-left: #6699cc 1px solid;
+    border-right: #6699cc 1px solid;
+}
+.label-view
+{
+	font: Arial;
+	font-size: 9pt;
+	font-family: Arial;
+	color: White;
+	vertical-align: middle;
+}
+.EPRODropDownBox
+{
+	height: 17px;
+	margin-top:4px;
+	border-bottom:  thin ridge;
+	border-left:  thin ridge;
+	border-right:  thin ridge;
+	border-top:  thin ridge;
+	background: white;
+	color: black;
+	font-family: Arial;
+	font-size: 8pt;
+}
+.EPROTextBox
+{
+	
+	border-bottom:LightBlue thin inset;
+	border-left: LightBlue thin ridge;
+	border-right: LightBlue thin ridge;
+	border-top: LightBlue thin ridge;
+	border-width: 1pt;
+	background: #FFFFFF;
+	color: #000000;
+	font-family: Arial;
+	font-size: 12px;
+	vertical-align: top;	
+}

@@ -1,0 +1,97 @@
+﻿<%--//////////////////////////////////////////////////////////////////////////////////
+//                      COPYRIGHT 2010 TRIANZ HOLDINGS PVT LTD
+//	   	    	             ALL RIGHTS RESERVED.                       
+//
+//////////////////////////////////////////////////////////////////////////////////
+//   FILE NAME		    : MobilePage.master
+//   CLASS NAME(S)	    : 
+//   ORIGINATOR		    : Hari Kishan Yedulla
+//   DATE OF ORIGIN	    : 18-Sep-2010
+//   Current Version #	: <1.000>
+//
+/////////////////////////////////////// REVISIONS ////////////////////////////////
+//
+// Date		     Name			         Version#    Description
+// -----------	----------------------- ----------  ------------------------------
+// 
+//////////////////////////////////////////////////////////////////////////////////--%>
+<%@ master language="C#" autoeventwireup="true" inherits="Acceliant.EPRO.Mobile.MobilePage" Codebehind="MobilePage.master.cs" %>
+
+<!DOCTYPE html PUBLIC "-//W3C//DTD XHTML 1.0 Transitional//EN" "http://www.w3.org/TR/xhtml1/DTD/xhtml1-transitional.dtd">
+
+<html xmlns="http://www.w3.org/1999/xhtml">
+<head runat="server">
+    <title>electronic Patient Reported Outcome</title>
+    <link type="text/css" href="../Styles/Mobile.css" rel="stylesheet" />
+    <meta name="viewport" content="width=device-width,initial-scale=1.0" />
+    <asp:ContentPlaceHolder ID="HeadContent" runat="server">
+    </asp:ContentPlaceHolder>
+</head>
+<body id="MainTbl" runat="server">
+    <form id="form1" runat="server">
+    <table class="MobileLayOut-page" cellpadding="0" cellspacing="0">
+        <tr class="eproheader">
+            <td class="mobile-title">
+                <asp:Label ID="lblErrorMsg" runat="server"></asp:Label>
+                <table width="100%" cellpadding="0" cellspacing="0">
+                    <tr>
+                        <td align="left">
+                            <asp:Image ID="imgTrianzLogo" ImageAlign="Middle" runat="server" />&nbsp;
+                            <asp:Image ID="imgAcceliantLogo" ImageAlign="Middle" runat="server" />
+                        </td>
+                        <td class="loginDisplay" align="right">
+                            <asp:LoginView ID="lvDefault" runat="server" EnableViewState="false">
+                                <AnonymousTemplate>
+                                    [ <a href="../Mobile/Login.aspx?TrialName=<%=Request.QueryString["TrialName"]%>&amp;ReturnUrl=Home.aspx">
+                                        <asp:Label ID="lblLogin" runat="server"></asp:Label></a>]
+                                </AnonymousTemplate>
+                                <LoggedInTemplate>
+                                    <asp:Label ID="lblWelcome" runat="server"></asp:Label><span class="bold">
+                                    <asp:LoginName ID="HeadLoginName" runat="server" />
+                                    ! [<asp:LoginStatus ID="HeadLoginStatus" runat="server" LogoutAction="Redirect" OnLoggingOut="LoggingOut_Click"
+                                        LogoutText="Log Out" />
+                                    ] [<asp:LinkButton ID="MobileHelp" runat="server" OnClick="Help_Click"></asp:LinkButton>]
+                                </LoggedInTemplate>
+                            </asp:LoginView>
+                        </td>
+                    </tr>
+                </table>
+            </td>
+        </tr>
+        <tr>
+            <td>
+                <div class="clear hideSkiplink-mobile menu-mobile">
+                    <table width="100%" cellpadding="0" cellspacing="0">
+                        <tr>
+                            <td>
+                                <asp:Menu ID="NavigationMenu" runat="server" CssClass="menu" EnableViewState="true"
+                                    IncludeStyleBlock="false" Orientation="Horizontal">
+                                </asp:Menu>
+                            </td>
+                            <td align="right" style="display:none">
+                                <asp:DropDownList ID="drpdnlLanguage" runat="server" CssClass="EPRODropDownBox" AutoPostBack="true"
+                                    OnSelectedIndexChanged="drpdnlLanguage_SelectedIndexChanged">
+                                </asp:DropDownList>
+                            </td>
+                        </tr>
+                    </table>
+                </div>
+            </td>
+        </tr>
+        <tr>
+            <td id="tdMobileBody" class="mobile-body" runat="server">
+                <asp:ContentPlaceHolder ID="MainContent" runat="server">
+                </asp:ContentPlaceHolder>
+            </td>
+        </tr>
+        <tr class="footer">
+            <td>
+                <center>
+                    @ 2010 All Rights Reserved | Trianz
+                </center>
+            </td>
+        </tr>
+    </table>
+    </form>
+</body>
+</html>

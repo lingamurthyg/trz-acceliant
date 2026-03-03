@@ -1,0 +1,9 @@
+﻿<?xml version='1.0' encoding='utf-8'?>
+<SettingsFile xmlns="http://schemas.microsoft.com/VisualStudio/2004/01/settings" CurrentProfile="(Default)" GeneratedClassNamespace="Acceliant.Properties" GeneratedClassName="Settings">
+  <Profiles />
+  <Settings>
+    <Setting Name="AcceliantMaster_gyaansolLMS_GyaanEdu_x0020_TRIANZ_x0020_Services" Type="(Web Service URL)" Scope="Application">
+      <Value Profile="(Default)">http://www.gyaansol.com/gyaanedutrianzservices/gyaanservices/gyaanservice.asmx</Value>
+    </Setting>
+  </Settings>
+</SettingsFile>

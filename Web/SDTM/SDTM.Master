@@ -1,0 +1,137 @@
+﻿<%@ Master Language="C#" MasterPageFile="~/MasterFiles/Main.Master" AutoEventWireup="true" CodeBehind="SDTM.master.cs" Inherits="Acceliant.SDTM.SDTM" %>
+
+<%@ Register Src="~/UserControls/HeaderControl.ascx" TagName="HeaderControl" TagPrefix="uc1" %>
+<asp:Content ID="SDTMContent" ContentPlaceHolderID="cphMain" runat="server">
+    <script type="text/javascript" language="javascript">
+
+    </script>
+    <asp:Panel ID="pnlMessage" runat="server">
+        <table width="100%" cellpadding="0" cellspacing="0" style="height: 30px;">
+            <tr valign="middle">
+                <td align="left" valign="middle">
+                    <asp:Label ID="lblDeployedMsg" runat="server" Style="font-size: 21px" SkinID="Note"></asp:Label><br />
+                </td>
+            </tr>
+        </table>
+    </asp:Panel>
+    <asp:Panel ID="pnlSDTMPageDetail" runat="server">
+    <table width="100%" border="0" cellpadding="0" cellspacing="0" class="BackGroundColor">
+        <tr>
+            <td class="<%=Convert.ToString(Session["ALLOWSCROLL"])%> dyn-color">
+                <table cellpadding="0" cellspacing="0" border="0" width="100%">
+                    <tr>
+                        <td align="left">
+                            <table style="margin-top: 0px;" cellpadding="0" cellspacing="0" border="0">
+                                <tr>
+                                    <td align="left" class="tdnowrap" valign="middle">
+                                        <table cellpadding="0" cellspacing="0" border="0">
+                                            <tr>
+                                                <td style="width: 2%">&nbsp;
+                                                </td>                                             
+                                                <%if (strSdtmSectionMappingPermission == "1")
+                                                  {%>
+                                                <td align="left" class="<%=strBackFillSdtmSectionMapping%>">
+                                                    <table width="100%" cellpadding="2" cellspacing="0" border="0">
+                                                        <tr>
+                                                            <%--   <td style="width: 3px"></td>--%>
+                                                            <td valign="middle">
+                                                                <asp:Image ID="imgSdtmSectionMapping" runat="server" ImageAlign="AbsMiddle" ImageUrl="../images/SDTMmapping.png" />
+                                                            </td>
+                                                            <td align="left" class="tdnowrap" valign="middle">
+                                                                <asp:HyperLink ID="lnkSdtmSectionMapping" runat="server" NavigateUrl="~/SDTM/SdtmSectionMapping.aspx?PageSelected=SdtmSectionMapping"
+                                                                    SkinID="SubMenu"></asp:HyperLink>
+                                                            </td>
+                                                            <td style="width: 5px"></td>
+                                                        </tr>
+                                                    </table>
+                                                </td>
+                                                <%}%>
+                                                  <td valign="middle">
+                                                    <table width="100%" cellpadding="2" cellspacing="0" border="0">
+                                                        <tr>
+                                                            <td>&nbsp;&nbsp;&nbsp;&nbsp;</td>
+                                                        </tr>
+                                                    </table>
+                                                </td>
+                                                <%if (strCodeListMappingPermission == "1")
+                                                  {%>
+                                                <td align="left" class="<%=strBackFillCodeListMapping%>">
+                                                    <table width="100%" cellpadding="2" cellspacing="0" border="0">
+                                                        <tr>
+                                                            <%--   <td style="width: 3px"></td>--%>
+                                                            <td valign="middle">
+                                                                <asp:Image ID="imgCodeListMapping" runat="server" ImageAlign="AbsMiddle" ImageUrl="../images/CodeList.png" />
+                                                            </td>
+                                                            <td align="left" class="tdnowrap" valign="middle">
+                                                                <asp:HyperLink ID="lnkCodeListMapping" runat="server" NavigateUrl="~/SDTM/CodeListMapping.aspx?PageSelected=CodeListMapping"
+                                                                    SkinID="SubMenu"></asp:HyperLink>
+                                                            </td>
+                                                            <td style="width: 5px"></td>
+                                                        </tr>
+                                                    </table>
+                                                </td>
+                                                <%}%>
+                                                 <td valign="middle">
+                                                    <table width="100%" cellpadding="2" cellspacing="0" border="0">
+                                                        <tr>
+                                                            <td>&nbsp;&nbsp;&nbsp;&nbsp;</td>
+                                                        </tr>
+                                                    </table>
+                                                </td>
+                                                 <%if (strSDTMExportPermission == "1")
+                                                  {%>
+                                                <td align="left" class="<%=strBackFillSDTMExport%>">
+                                                    <table width="100%" cellpadding="2" cellspacing="0" border="0">
+                                                        <tr>
+                                                            <%--   <td style="width: 3px"></td>--%>
+                                                            <td valign="middle">
+                                                                <asp:Image ID="imgSDTMExport" runat="server" ImageAlign="AbsMiddle" ImageUrl="../images/CreateModifyExport.png" />
+                                                            </td>
+                                                            <td align="left" class="tdnowrap" valign="middle">
+                                                                <asp:HyperLink ID="lnkSdtmExport" runat="server" NavigateUrl="~/SDTM/SdtmExport.aspx?PageSelected=SDTMExport"
+                                                                    SkinID="SubMenu"></asp:HyperLink>
+                                                            </td>
+                                                            <td style="width: 5px"></td>
+                                                        </tr>
+                                                    </table>
+                                                </td>
+                                                <%}%>
+                                            </tr>
+                                        </table>
+                                    </td>
+                                </tr>
+                            </table>
+                        </td>
+                        <td align="right" style="width: 12%">
+                            <uc1:HeaderControl ID="HeaderControl1" runat="server" />
+                        </td>
+                    </tr>
+                </table>
+            </td>
+        </tr>
+        <%if (Convert.ToString(Session["ALLOWSCROLL"]) == "scroll")
+          {
+        %>
+        <tr style="height: 50px;">
+            <td>&#160;
+            </td>
+        </tr>
+        <%} %>
+        <tr>
+            <td>
+                <table style="width: 100%" cellpadding="0" cellspacing="0" border="0">
+                    <tr>
+                        <td valign="top">
+                            <!-- Place your right hand content here. Change the content only -->
+                            <asp:ContentPlaceHolder ID="cphSDTM" runat="server">
+                            </asp:ContentPlaceHolder>
+                        </td>
+                    </tr>
+                </table>
+            </td>
+        </tr>
+    </table>
+    </asp:Panel>
+    <asp:HiddenField ID="hinhDisplayFlag" runat="server" />
+    <asp:HiddenField ID="hinhCurrMenu" runat="server" />
+</asp:Content>

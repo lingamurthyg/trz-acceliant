@@ -1,0 +1,38 @@
+a.annotation {
+  position: absolute;
+  border: 2px groove black;
+  padding: 0;
+  display: none;
+}
+a.annotation span {
+  display: block;
+  background: white;
+  width: 100%;
+  height: 100%;
+  opacity: 0.3;
+  -moz-opacity: 0.3;
+  filter:alpha(opacity=30);
+}
+a.annotation:hover {
+  border-color: yellow;
+}
+img.annotated {
+  border-width: 0;
+}
+A.annotation1 {
+    BORDER-BOTTOM: black 2px groove;
+    POSITION: absolute;
+    BORDER-LEFT: black 2px groove;
+    PADDING-BOTTOM: 0px;
+    PADDING-LEFT: 0px;
+    PADDING-RIGHT: 0px;
+    DISPLAY: none;
+    BORDER-TOP: black 2px groove;
+    BORDER-RIGHT: black 2px groove;
+    PADDING-TOP: 0px;
+    BORDER-BOTTOM-COLOR: blue;
+    BORDER-TOP-COLOR: blue;
+    BORDER-RIGHT-COLOR: blue;
+    BORDER-LEFT-COLOR: blue;
+    background: grey;
+}

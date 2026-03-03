@@ -1,0 +1,55 @@
+﻿<%@ Master Language="C#" AutoEventWireup="true" CodeBehind="AcceliantSite.Master.cs" Inherits="Acceliant.Logging.AcceliantSiteMaster" %>
+
+<!DOCTYPE html PUBLIC "-//W3C//DTD XHTML 1.0 Strict//EN" "http://www.w3.org/TR/xhtml1/DTD/xhtml1-strict.dtd">
+<html xmlns="http://www.w3.org/1999/xhtml" xml:lang="en">
+<head runat="server">
+    <title></title>
+    <link href="~/Styles/Acceliant.css" rel="stylesheet" type="text/css" />
+    <asp:ContentPlaceHolder ID="HeadContent" runat="server">
+    </asp:ContentPlaceHolder>
+    <style type="text/css">
+        .style1
+        {
+            width: 100%;
+        }
+    </style>
+</head>
+<body leftmargin="0" topmargin="0" bottommargin="0" rightmargin="0">
+    <form runat="server">
+     <table cellpadding="0" cellspacing="0" width="100%">
+            <tr>
+                <td width="100%">
+                  <table width="100%" border="0" cellspacing="0" cellpadding="0" ID="Table1">
+			        <tr  scope="row" >
+				        <td width="232" height="130" background="image/loginpg_headerbg.gif" valign="baseline" align="left" ><img src="image/logo_header.gif" /></td>
+				        <td width="88" background="image/loginpg_headerbg.gif">&nbsp;</td>
+				        <td  background="image/loginpg_headerbg.gif" align="right"><font face="Arial" size="+3" color="#FFFFFF"><b>Acceliant<font size="+2"><sup>TM</sup></font></b></font><br />
+				        <br />
+				        <font face="Arial" size="+2" color="#FFFFFF"></font></td>
+				        <td width="17" background="image/loginpg_headerbg.gif" align="right">&nbsp;</td>
+			        </tr>
+			        </table>
+                  </td>
+            </tr>
+            <tr>
+                <td width="100%">
+                    <asp:ContentPlaceHolder ID="MainContent" runat="server"></asp:ContentPlaceHolder>
+                 </td>
+            </tr>
+            <tr>
+                <td width="100%">
+                    <TABLE width="100%"cellpadding="0" height="80px" cellspacing="0" border="0">
+			        <tr>
+					    <td class="login" align="center">By logging into the AcceliantTM web site,I,as a user,<BR />agree to the terms and conditions expressed in the General AcceliantTM User Sublicense Agreement 
+and in the applicable AcceliantTM license agreement.<br />
+2009 All Rights Reserved | Privacy & Security Statement | Best Viewed in 1024X768 Resolution 
+  
+      				    </td>
+				    </tr>
+			        </TABLE>
+                 </td>
+            </tr>
+        </table>
+    </form>
+</body>
+</html>

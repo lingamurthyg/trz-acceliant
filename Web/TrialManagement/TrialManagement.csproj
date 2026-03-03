@@ -1,0 +1,602 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<Project ToolsVersion="4.0" DefaultTargets="Build" xmlns="http://schemas.microsoft.com/developer/msbuild/2003">
+  <Import Project="$(MSBuildExtensionsPath)\$(MSBuildToolsVersion)\Microsoft.Common.props" Condition="Exists('$(MSBuildExtensionsPath)\$(MSBuildToolsVersion)\Microsoft.Common.props')" />
+  <PropertyGroup>
+    <Configuration Condition=" '$(Configuration)' == '' ">Debug</Configuration>
+    <Platform Condition=" '$(Platform)' == '' ">AnyCPU</Platform>
+    <ProductVersion>
+    </ProductVersion>
+    <SchemaVersion>2.0</SchemaVersion>
+    <ProjectGuid>{DF281FCF-32F2-4F27-9978-2254A0312F75}</ProjectGuid>
+    <ProjectTypeGuids>{349c5851-65df-11da-9384-00065b846f21};{fae04ec0-301f-11d3-bf4b-00c04f79efbc}</ProjectTypeGuids>
+    <OutputType>Library</OutputType>
+    <AppDesignerFolder>Properties</AppDesignerFolder>
+    <RootNamespace>TrialManagement</RootNamespace>
+    <AssemblyName>TrialManagement</AssemblyName>
+    <TargetFrameworkVersion>v4.0</TargetFrameworkVersion>
+    <UseIISExpress>true</UseIISExpress>
+    <IISExpressSSLPort />
+    <IISExpressAnonymousAuthentication />
+    <IISExpressWindowsAuthentication />
+    <IISExpressUseClassicPipelineMode />
+    <TargetFrameworkProfile />
+  </PropertyGroup>
+  <PropertyGroup Condition=" '$(Configuration)|$(Platform)' == 'Debug|AnyCPU' ">
+    <DebugSymbols>true</DebugSymbols>
+    <DebugType>full</DebugType>
+    <Optimize>false</Optimize>
+    <OutputPath>bin\</OutputPath>
+    <DefineConstants>DEBUG;TRACE</DefineConstants>
+    <ErrorReport>prompt</ErrorReport>
+    <WarningLevel>4</WarningLevel>
+  </PropertyGroup>
+  <PropertyGroup Condition=" '$(Configuration)|$(Platform)' == 'Release|AnyCPU' ">
+    <DebugType>pdbonly</DebugType>
+    <Optimize>true</Optimize>
+    <OutputPath>bin\</OutputPath>
+    <DefineConstants>TRACE</DefineConstants>
+    <ErrorReport>prompt</ErrorReport>
+    <WarningLevel>4</WarningLevel>
+  </PropertyGroup>
+  <ItemGroup>
+    <Reference Include="AcceliantDataHandler">
+      <HintPath>..\Web\Portal\bin\AcceliantDataHandler.dll</HintPath>
+    </Reference>
+    <Reference Include="AcceliantEventHandler, Version=1.0.0.0, Culture=neutral, processorArchitecture=MSIL">
+      <SpecificVersion>False</SpecificVersion>
+      <HintPath>..\..\CommonLib\Utilities\AcceliantEventHandler\EventHandler\bin\Release\AcceliantEventHandler.dll</HintPath>
+    </Reference>
+    <Reference Include="AcceliantLogHandler">
+      <HintPath>..\Web\Portal\bin\AcceliantLogHandler.dll</HintPath>
+    </Reference>
+    <Reference Include="Microsoft.CSharp" />
+    <Reference Include="System.Data.DataSetExtensions" />
+    <Reference Include="System.Web.DataVisualization" />
+    <Reference Include="System.Web.DynamicData" />
+    <Reference Include="System.Web.Entity" />
+    <Reference Include="System.Web.ApplicationServices" />
+    <Reference Include="System.ComponentModel.DataAnnotations" />
+    <Reference Include="System" />
+    <Reference Include="System.Data" />
+    <Reference Include="System.Web.Extensions" />
+    <Reference Include="System.Drawing" />
+    <Reference Include="System.Web" />
+    <Reference Include="System.Xml" />
+    <Reference Include="System.Configuration" />
+    <Reference Include="System.Web.Services" />
+    <Reference Include="System.EnterpriseServices" />
+    <Reference Include="System.Xml.Linq" />
+  </ItemGroup>
+  <ItemGroup>
+    <Content Include="BackupTrial.aspx" />
+    <Content Include="BackupTrialLog.aspx" />
+    <Content Include="ClientList.aspx" />
+    <Content Include="CreateUpdateClient.aspx" />
+    <Content Include="CreateUpdateBackupTrial.aspx" />
+    <Content Include="CreateUpdateTrial.aspx" />
+    <Content Include="DashBoard.aspx" />
+    <Content Include="Images\addfollow.png" />
+    <Content Include="Images\AddPageIcon.png" />
+    <Content Include="Images\AddPageIcon1.png" />
+    <Content Include="Images\addunsch.png" />
+    <Content Include="Images\aduser.png" />
+    <Content Include="Images\Alert.png" />
+    <Content Include="Images\AllView.png" />
+    <Content Include="Images\arrowhide.png" />
+    <Content Include="Images\arrowshow.png" />
+    <Content Include="Images\arrow_right.png" />
+    <Content Include="Images\attach.png" />
+    <Content Include="Images\Attachment.png" />
+    <Content Include="Images\attch.png" />
+    <Content Include="Images\audit.png" />
+    <Content Include="Images\AuditTrail.png" />
+    <Content Include="Images\AuditTrial.png" />
+    <Content Include="Images\bg.png" />
+    <Content Include="Images\bg2.png" />
+    <Content Include="Images\BK_reportdefinition.png" />
+    <Content Include="Images\black_bg.png" />
+    <Content Include="Images\bulkFreezeunFreeze.png" />
+    <Content Include="Images\cal.png" />
+    <Content Include="Images\calendar.png" />
+    <Content Include="Images\cancelled.png" />
+    <Content Include="Images\changedata.png" />
+    <Content Include="Images\checklistfolder.png" />
+    <Content Include="Images\clinical.png" />
+    <Content Include="Images\clipboard.png" />
+    <Content Include="Images\clipboardContent.png" />
+    <Content Include="Images\clipboardNothing.png" />
+    <Content Include="Images\close.png" />
+    <Content Include="Images\CloseDiv.png" />
+    <Content Include="Images\closewd.png" />
+    <Content Include="Images\coding_1.png" />
+    <Content Include="Images\coding_2.png" />
+    <Content Include="Images\ColorPicker.png" />
+    <Content Include="Images\colors.png" />
+    <Content Include="Images\copychecklist.png" />
+    <Content Include="Images\create-role-icon.png" />
+    <Content Include="Images\create-usersml-icon.png" />
+    <Content Include="Images\CreateModifyExport.png" />
+    <Content Include="Images\CreateNotifyGroup.png" />
+    <Content Include="Images\createreport.png" />
+    <Content Include="Images\CreateSite.png" />
+    <Content Include="Images\crfdet.png" />
+    <Content Include="Images\crfsidebar.png" />
+    <Content Include="Images\crfsplitbar.png" />
+    <Content Include="Images\delete.png" />
+    <Content Include="Images\dock.png" />
+    <Content Include="Images\docs_1.png" />
+    <Content Include="Images\docs_2.png" />
+    <Content Include="Images\document.png" />
+    <Content Include="Images\documentcopy.png" />
+    <Content Include="Images\documentIcon.png" />
+    <Content Include="Images\down.png" />
+    <Content Include="Images\dropdown.png" />
+    <Content Include="Images\dropdown_createrole.png" />
+    <Content Include="Images\editCRFIcon.png" />
+    <Content Include="Images\email_icon.png" />
+    <Content Include="Images\epro_1.png" />
+    <Content Include="Images\epro_2.png" />
+    <Content Include="Images\ExecuteQuery.png" />
+    <Content Include="Images\exportimport.png" />
+    <Content Include="Images\Exportlog.png" />
+    <Content Include="Images\export_1.png" />
+    <Content Include="Images\export_2.png" />
+    <Content Include="Images\Fax.png" />
+    <Content Include="Images\folderlock.png" />
+    <Content Include="Images\footer_bg.png" />
+    <Content Include="Images\formflow.png" />
+    <Content Include="Images\forum.png" />
+    <Content Include="Images\Freeze.png" />
+    <Content Include="Images\globalgrey.png" />
+    <Content Include="Images\globalupdate.png" />
+    <Content Include="Images\Help.png" />
+    <Content Include="Images\helpicon1.png" />
+    <Content Include="Images\helpicon2.png" />
+    <Content Include="Images\hide.png" />
+    <Content Include="Images\homeicon1.png" />
+    <Content Include="Images\homeicon2.png" />
+    <Content Include="Images\i.png" />
+    <Content Include="Images\icon_folder.png" />
+    <Content Include="Images\icon_freeze.png" />
+    <Content Include="Images\icon_global.png" />
+    <Content Include="Images\icon_lock.png" />
+    <Content Include="Images\icon_unfreeze.png" />
+    <Content Include="Images\icon_unlock.png" />
+    <Content Include="Images\icon_view.png" />
+    <Content Include="Images\importdefinition.png" />
+    <Content Include="Images\importexport_icon.png" />
+    <Content Include="Images\ImportLog.png" />
+    <Content Include="Images\ImportLog1.png" />
+    <Content Include="Images\incompleteSection.png" />
+    <Content Include="Images\Investigator.png" />
+    <Content Include="Images\ListPageIcon.png" />
+    <Content Include="Images\lms_1.png" />
+    <Content Include="Images\lms_2.png" />
+    <Content Include="Images\lnb_adjudicationlog_n.png" />
+    <Content Include="Images\lnb_advancedview_n.png" />
+    <Content Include="Images\lnb_bulklockunlock_n.png" />
+    <Content Include="Images\lnb_coding_n.png" />
+    <Content Include="Images\lnb_createjob_n.png" />
+    <Content Include="Images\lnb_createsitegrp_n.png" />
+    <Content Include="Images\lnb_createsite_n.png" />
+    <Content Include="Images\lnb_createsubject_n.png" />
+    <Content Include="Images\lnb_crfbulkprint_n.png" />
+    <Content Include="Images\lnb_enrollment_n.png" />
+    <Content Include="Images\lnb_forms_n.png" />
+    <Content Include="Images\lnb_impexpsite_n-org.png" />
+    <Content Include="Images\lnb_impexpsite_n.png" />
+    <Content Include="Images\lnb_message_n.png" />
+    <Content Include="Images\lnb_rules_n.png" />
+    <Content Include="Images\lnb_sitecrfconfigure_n.png" />
+    <Content Include="Images\lnb_sitecrfconfigure_n_1.png" />
+    <Content Include="Images\lnb_sitegrplist_n.png" />
+    <Content Include="Images\lnb_sitelist_n.png" />
+    <Content Include="Images\lnb_totals_n.png" />
+    <Content Include="Images\lnb_track_n.png" />
+    <Content Include="Images\lock.png" />
+    <Content Include="Images\loginbackground.png" />
+    <Content Include="Images\loginbottom.png" />
+    <Content Include="Images\loginpg_headerbg.png" />
+    <Content Include="Images\logo.png" />
+    <Content Include="Images\logouticon1.png" />
+    <Content Include="Images\logouticon2.png" />
+    <Content Include="Images\mail_forward.png" />
+    <Content Include="Images\medNext1.png" />
+    <Content Include="Images\medPrev1.png" />
+    <Content Include="Images\meeting.png" />
+    <Content Include="Images\middle.png" />
+    <Content Include="Images\Missing.png" />
+    <Content Include="Images\monitor.png" />
+    <Content Include="Images\news.png" />
+    <Content Include="Images\next.png" />
+    <Content Include="Images\noattach.png" />
+    <Content Include="Images\noattachment.png" />
+    <Content Include="Images\nodeclose.png" />
+    <Content Include="Images\nodeopen.png" />
+    <Content Include="Images\nonotes.png" />
+    <Content Include="Images\noqry.png" />
+    <Content Include="Images\NormalView.png" />
+    <Content Include="Images\note.png" />
+    <Content Include="Images\notes.png" />
+    <Content Include="Images\notification-group-icon.png" />
+    <Content Include="Images\NotifyGroupList.png" />
+    <Content Include="Images\OpenDiv.png" />
+    <Content Include="Images\outstandingqry.png" />
+    <Content Include="Images\pain-0-32x32.PNG" />
+    <Content Include="Images\pain-1-32x32.PNG" />
+    <Content Include="Images\pain-2-32x32.PNG" />
+    <Content Include="Images\pain-3-32x32.PNG" />
+    <Content Include="Images\pass1.png" />
+    <Content Include="Images\Pass2.png" />
+    <Content Include="Images\password.png" />
+    <Content Include="Images\patientsummary.png" />
+    <Content Include="Images\phone_icon.png" />
+    <Content Include="Images\plain_bg.png" />
+    <Content Include="Images\prefchnpwdicon.png" />
+    <Content Include="Images\preference.png" />
+    <Content Include="Images\prev.png" />
+    <Content Include="Images\Print.png" />
+    <Content Include="Images\protocolicon1.png" />
+    <Content Include="Images\protocolicon2.png" />
+    <Content Include="Images\qryapp.png" />
+    <Content Include="Images\qryclosed.png" />
+    <Content Include="Images\qrypend.png" />
+    <Content Include="Images\qrypq.png" />
+    <Content Include="Images\qryqc.png" />
+    <Content Include="Images\qryrcvd.png" />
+    <Content Include="Images\qryslvd.png" />
+    <Content Include="Images\queries_1.png" />
+    <Content Include="Images\queries_2.png" />
+    <Content Include="Images\query-org.png" />
+    <Content Include="Images\query.png" />
+    <Content Include="Images\raisequery.png" />
+    <Content Include="Images\read.png" />
+    <Content Include="Images\renamechecklist.png" />
+    <Content Include="Images\renoitify-icon.png" />
+    <Content Include="Images\repeat.png" />
+    <Content Include="Images\reportdefinition.png" />
+    <Content Include="Images\reportdetails.png" />
+    <Content Include="Images\reportlist.png" />
+    <Content Include="Images\reportschedule.png" />
+    <Content Include="Images\reports_1.png" />
+    <Content Include="Images\reports_2.png" />
+    <Content Include="Images\role-list-icon.png" />
+    <Content Include="Images\role-list-icon_old.png" />
+    <Content Include="Images\rulesrerun.png" />
+    <Content Include="Images\search.png" />
+    <Content Include="Images\secattach.png" />
+    <Content Include="Images\secfreeze.png" />
+    <Content Include="Images\seclock.png" />
+    <Content Include="Images\secnoattach.png" />
+    <Content Include="Images\secnonotes.png" />
+    <Content Include="Images\secnotes.png" />
+    <Content Include="Images\secunfreeze.png" />
+    <Content Include="Images\secunlock.png" />
+    <Content Include="Images\separator.png" />
+    <Content Include="Images\settings.png" />
+    <Content Include="Images\show.png" />
+    <Content Include="Images\signed.png" />
+    <Content Include="Images\signreq.png" />
+    <Content Include="Images\sitecrfconfig-icon.png" />
+    <Content Include="Images\sitecrfconfig.png" />
+    <Content Include="Images\sitestatus.png" />
+    <Content Include="Images\sites_1.png" />
+    <Content Include="Images\sites_2.png" />
+    <Content Include="Images\SliderValueReverse.png" />
+    <Content Include="Images\SortDown.png" />
+    <Content Include="Images\SortUp.png" />
+    <Content Include="Images\spacer.png" />
+    <Content Include="Images\spider_1.png" />
+    <Content Include="Images\spider_2.png" />
+    <Content Include="Images\subjectdet.png" />
+    <Content Include="Images\subject_1.png" />
+    <Content Include="Images\subject_2.png" />
+    <Content Include="Images\SubMenubg.png" />
+    <Content Include="Images\submittedSection.png" />
+    <Content Include="Images\Suggestion.png" />
+    <Content Include="Images\summary.png" />
+    <Content Include="Images\tasks.png" />
+    <Content Include="Images\teamsite_1.png" />
+    <Content Include="Images\teamsite_2.png" />
+    <Content Include="Images\triallogo.png" />
+    <Content Include="Images\trigger.png" />
+    <Content Include="Images\undelete.png" />
+    <Content Include="Images\undo.png" />
+    <Content Include="Images\unlock.png" />
+    <Content Include="Images\unread.png" />
+    <Content Include="Images\UnscheduleIcon.gif" />
+    <Content Include="Images\up.png" />
+    <Content Include="Images\updateimage.jpg" />
+    <Content Include="Images\updateimage.png" />
+    <Content Include="Images\user-list-icon.png" />
+    <Content Include="Images\username.png" />
+    <Content Include="Images\users-icon.png" />
+    <Content Include="Images\users-icon1.png" />
+    <Content Include="Images\users_1.png" />
+    <Content Include="Images\users_2.png" />
+    <Content Include="Images\user_photo.png" />
+    <Content Include="Images\viewdeleted.png" />
+    <Content Include="Images\visitcomplete.png" />
+    <Content Include="Images\visitfolder.png" />
+    <Content Include="Images\visitreminder.png" />
+    <Content Include="Images\WeeklyView.png" />
+    <Content Include="SDTMImport.aspx" />
+    <Content Include="UserTrialsPopup.aspx" />
+    <Content Include="UserTrialList.aspx" />
+    <Content Include="Properties\Settings.settings">
+      <Generator>SettingsSingleFileGenerator</Generator>
+      <LastGenOutput>Settings.Designer.cs</LastGenOutput>
+    </Content>
+    <Content Include="Web References\APIService\AcceliantAPIService.disco" />
+    <Content Include="Web.config">
+      <SubType>Designer</SubType>
+    </Content>
+  </ItemGroup>
+  <ItemGroup>
+    <Compile Include="BackupTrial.aspx.cs">
+      <DependentUpon>BackupTrial.aspx</DependentUpon>
+      <SubType>ASPXCodeBehind</SubType>
+    </Compile>
+    <Compile Include="BackupTrial.aspx.designer.cs">
+      <DependentUpon>BackupTrial.aspx</DependentUpon>
+    </Compile>
+    <Compile Include="BackupTrialLog.aspx.cs">
+      <DependentUpon>BackupTrialLog.aspx</DependentUpon>
+      <SubType>ASPXCodeBehind</SubType>
+    </Compile>
+    <Compile Include="BackupTrialLog.aspx.designer.cs">
+      <DependentUpon>BackupTrialLog.aspx</DependentUpon>
+    </Compile>
+    <Compile Include="ClientList.aspx.cs">
+      <DependentUpon>ClientList.aspx</DependentUpon>
+      <SubType>ASPXCodeBehind</SubType>
+    </Compile>
+    <Compile Include="ClientList.aspx.designer.cs">
+      <DependentUpon>ClientList.aspx</DependentUpon>
+    </Compile>
+    <Compile Include="CreateUpdateClient.aspx.cs">
+      <DependentUpon>CreateUpdateClient.aspx</DependentUpon>
+      <SubType>ASPXCodeBehind</SubType>
+    </Compile>
+    <Compile Include="CreateUpdateClient.aspx.designer.cs">
+      <DependentUpon>CreateUpdateClient.aspx</DependentUpon>
+    </Compile>
+    <Compile Include="CreateUpdateBackupTrial.aspx.cs">
+      <DependentUpon>CreateUpdateBackupTrial.aspx</DependentUpon>
+      <SubType>ASPXCodeBehind</SubType>
+    </Compile>
+    <Compile Include="CreateUpdateBackupTrial.aspx.designer.cs">
+      <DependentUpon>CreateUpdateBackupTrial.aspx</DependentUpon>
+    </Compile>
+    <Compile Include="CreateUpdateTrial.aspx.cs">
+      <DependentUpon>CreateUpdateTrial.aspx</DependentUpon>
+      <SubType>ASPXCodeBehind</SubType>
+    </Compile>
+    <Compile Include="CreateUpdateTrial.aspx.designer.cs">
+      <DependentUpon>CreateUpdateTrial.aspx</DependentUpon>
+    </Compile>
+    <Compile Include="DashBoard.aspx.cs">
+      <DependentUpon>DashBoard.aspx</DependentUpon>
+      <SubType>ASPXCodeBehind</SubType>
+    </Compile>
+    <Compile Include="DashBoard.aspx.designer.cs">
+      <DependentUpon>DashBoard.aspx</DependentUpon>
+    </Compile>
+    <Compile Include="Properties\AssemblyInfo.cs" />
+    <Compile Include="Properties\Settings.Designer.cs">
+      <AutoGen>True</AutoGen>
+      <DesignTimeSharedInput>True</DesignTimeSharedInput>
+      <DependentUpon>Settings.settings</DependentUpon>
+    </Compile>
+    <Compile Include="SDTMImport.aspx.cs">
+      <DependentUpon>SDTMImport.aspx</DependentUpon>
+      <SubType>ASPXCodeBehind</SubType>
+    </Compile>
+    <Compile Include="SDTMImport.aspx.designer.cs">
+      <DependentUpon>SDTMImport.aspx</DependentUpon>
+    </Compile>
+    <Compile Include="SdtmImportData.cs" />
+    <Compile Include="UserTrialsPopup.aspx.cs">
+      <DependentUpon>UserTrialsPopup.aspx</DependentUpon>
+      <SubType>ASPXCodeBehind</SubType>
+    </Compile>
+    <Compile Include="UserTrialsPopup.aspx.designer.cs">
+      <DependentUpon>UserTrialsPopup.aspx</DependentUpon>
+    </Compile>
+    <Compile Include="TrialManagement.Master.cs">
+      <DependentUpon>TrialManagement.Master</DependentUpon>
+      <SubType>ASPXCodeBehind</SubType>
+    </Compile>
+    <Compile Include="TrialManagement.Master.designer.cs">
+      <DependentUpon>TrialManagement.Master</DependentUpon>
+    </Compile>
+    <Compile Include="UserTrialList.aspx.cs">
+      <DependentUpon>UserTrialList.aspx</DependentUpon>
+      <SubType>ASPXCodeBehind</SubType>
+    </Compile>
+    <Compile Include="UserTrialList.aspx.designer.cs">
+      <DependentUpon>UserTrialList.aspx</DependentUpon>
+    </Compile>
+    <Compile Include="Web References\APIService\Reference.cs">
+      <AutoGen>True</AutoGen>
+      <DesignTime>True</DesignTime>
+      <DependentUpon>Reference.map</DependentUpon>
+    </Compile>
+  </ItemGroup>
+  <ItemGroup>
+    <Content Include="TrialManagement.Master" />
+    <Content Include="Web References\APIService\AcceliantAPIService.wsdl" />
+    <Content Include="Web References\APIService\AccessRights.datasource">
+      <DependentUpon>Reference.map</DependentUpon>
+    </Content>
+    <Content Include="Web References\APIService\clsStatus.datasource">
+      <DependentUpon>Reference.map</DependentUpon>
+    </Content>
+    <Content Include="Web References\APIService\CrfObject.datasource">
+      <DependentUpon>Reference.map</DependentUpon>
+    </Content>
+    <Content Include="Web References\APIService\DashBoardAllProcess.datasource">
+      <DependentUpon>Reference.map</DependentUpon>
+    </Content>
+    <Content Include="Web References\APIService\Group.datasource">
+      <DependentUpon>Reference.map</DependentUpon>
+    </Content>
+    <Content Include="Web References\APIService\ListSecretQuestion.datasource">
+      <DependentUpon>Reference.map</DependentUpon>
+    </Content>
+    <Content Include="Web References\APIService\Mail.datasource">
+      <DependentUpon>Reference.map</DependentUpon>
+    </Content>
+    <Content Include="Web References\APIService\OptionalSites.datasource">
+      <DependentUpon>Reference.map</DependentUpon>
+    </Content>
+    <Content Include="Web References\APIService\Reference.map">
+      <Generator>MSDiscoCodeGenerator</Generator>
+      <LastGenOutput>Reference.cs</LastGenOutput>
+    </Content>
+    <Content Include="Web References\APIService\Role.datasource">
+      <DependentUpon>Reference.map</DependentUpon>
+    </Content>
+    <Content Include="Web References\APIService\SecretQuestion.datasource">
+      <DependentUpon>Reference.map</DependentUpon>
+    </Content>
+    <Content Include="Web References\APIService\Section.datasource">
+      <DependentUpon>Reference.map</DependentUpon>
+    </Content>
+    <Content Include="Web References\APIService\ShowMail.datasource">
+      <DependentUpon>Reference.map</DependentUpon>
+    </Content>
+    <Content Include="Web References\APIService\Site.datasource">
+      <DependentUpon>Reference.map</DependentUpon>
+    </Content>
+    <Content Include="Web References\APIService\SiteInfo.datasource">
+      <DependentUpon>Reference.map</DependentUpon>
+    </Content>
+    <Content Include="Web References\APIService\strSingleOutput.datasource">
+      <DependentUpon>Reference.map</DependentUpon>
+    </Content>
+    <Content Include="Web References\APIService\SubjectList.datasource">
+      <DependentUpon>Reference.map</DependentUpon>
+    </Content>
+    <Content Include="Web References\APIService\SubjectSiteList.datasource">
+      <DependentUpon>Reference.map</DependentUpon>
+    </Content>
+    <Content Include="Web References\APIService\TimeZone.datasource">
+      <DependentUpon>Reference.map</DependentUpon>
+    </Content>
+    <Content Include="Web References\APIService\TransformSRE.datasource">
+      <DependentUpon>Reference.map</DependentUpon>
+    </Content>
+    <Content Include="Web References\APIService\UserData.datasource">
+      <DependentUpon>Reference.map</DependentUpon>
+    </Content>
+    <Content Include="Web References\APIService\UserDetails.datasource">
+      <DependentUpon>Reference.map</DependentUpon>
+    </Content>
+    <Content Include="Web References\APIService\UserInfo.datasource">
+      <DependentUpon>Reference.map</DependentUpon>
+    </Content>
+    <Content Include="Web References\APIService\ValidateStatusMessage.datasource">
+      <DependentUpon>Reference.map</DependentUpon>
+    </Content>
+    <Content Include="Web References\APIService\ValidateUser.datasource">
+      <DependentUpon>Reference.map</DependentUpon>
+    </Content>
+    <Content Include="Web References\APIService\VersionInfo.datasource">
+      <DependentUpon>Reference.map</DependentUpon>
+    </Content>
+    <Content Include="Web References\APIService\VisitSectionList.datasource">
+      <DependentUpon>Reference.map</DependentUpon>
+    </Content>
+    <None Include="Web.Debug.config">
+      <DependentUpon>Web.config</DependentUpon>
+    </None>
+    <None Include="Web.Release.config">
+      <DependentUpon>Web.config</DependentUpon>
+    </None>
+  </ItemGroup>
+  <ItemGroup>
+    <Folder Include="App_Themes\Blue\" />
+    <Folder Include="App_Themes\Green\" />
+    <Folder Include="App_Themes\Orange\" />
+    <Folder Include="App_Themes\Pink\" />
+    <Folder Include="App_Themes\Purple\" />
+    <Folder Include="ChartImages\" />
+    <Folder Include="Images\TopMenu\" />
+    <Folder Include="MasterFiles\" />
+    <Folder Include="UserControls\" />
+  </ItemGroup>
+  <ItemGroup>
+    <ProjectReference Include="..\..\CommonLib\Utilities\AcceliantCoreLibrary\AcceliantCoreLibrary.csproj">
+      <Project>{decbf797-353e-44c5-9395-d6721b817c78}</Project>
+      <Name>AcceliantCoreLibrary</Name>
+    </ProjectReference>
+    <ProjectReference Include="..\..\CommonLib\Utilities\AcceliantGlobalization\GlobalizationHandler.csproj">
+      <Project>{092ea507-2702-4e2b-8450-b1fee205deea}</Project>
+      <Name>GlobalizationHandler</Name>
+    </ProjectReference>
+    <ProjectReference Include="..\AcceliantMaster.csproj">
+      <Project>{1a395102-74e7-47c7-a028-3ae43fbabbc9}</Project>
+      <Name>AcceliantMaster</Name>
+    </ProjectReference>
+  </ItemGroup>
+  <ItemGroup>
+    <WCFMetadata Include="Service References\" />
+  </ItemGroup>
+  <ItemGroup>
+    <WebReferences Include="Web References\" />
+  </ItemGroup>
+  <ItemGroup>
+    <WebReferenceUrl Include="http://172.16.50.71/acceliant/acceliantapi/AcceliantAPIService.asmx">
+      <UrlBehavior>Dynamic</UrlBehavior>
+      <RelPath>Web References\APIService\</RelPath>
+      <UpdateFromURL>http://172.16.50.71/acceliant/acceliantapi/AcceliantAPIService.asmx</UpdateFromURL>
+      <ServiceLocationURL>
+      </ServiceLocationURL>
+      <CachedDynamicPropName>
+      </CachedDynamicPropName>
+      <CachedAppSettingsObjectName>Settings</CachedAppSettingsObjectName>
+      <CachedSettingsPropName>TrialManagement_APIService_AcceliantAPIService</CachedSettingsPropName>
+    </WebReferenceUrl>
+  </ItemGroup>
+  <PropertyGroup>
+    <VisualStudioVersion Condition="'$(VisualStudioVersion)' == ''">10.0</VisualStudioVersion>
+    <VSToolsPath Condition="'$(VSToolsPath)' == ''">$(MSBuildExtensionsPath32)\Microsoft\VisualStudio\v$(VisualStudioVersion)</VSToolsPath>
+  </PropertyGroup>
+  <Import Project="$(MSBuildBinPath)\Microsoft.CSharp.targets" />
+  <Import Project="$(VSToolsPath)\WebApplications\Microsoft.WebApplication.targets" Condition="'$(VSToolsPath)' != ''" />
+  <Import Project="$(MSBuildExtensionsPath32)\Microsoft\VisualStudio\v10.0\WebApplications\Microsoft.WebApplication.targets" Condition="false" />
+  <ProjectExtensions>
+    <VisualStudio>
+      <FlavorProperties GUID="{349c5851-65df-11da-9384-00065b846f21}">
+        <WebProjectProperties>
+          <UseIIS>False</UseIIS>
+          <AutoAssignPort>True</AutoAssignPort>
+          <DevelopmentServerPort>59919</DevelopmentServerPort>
+          <DevelopmentServerVPath>/</DevelopmentServerVPath>
+          <IISUrl>http://localhost:41386/</IISUrl>
+          <NTLMAuthentication>False</NTLMAuthentication>
+          <UseCustomServer>False</UseCustomServer>
+          <CustomServerUrl>
+          </CustomServerUrl>
+          <SaveServerSettingsInUserFile>False</SaveServerSettingsInUserFile>
+        </WebProjectProperties>
+      </FlavorProperties>
+    </VisualStudio>
+  </ProjectExtensions>
+  <PropertyGroup>
+    <PreBuildEvent>copy $(SolutionDir)Web\MasterFiles\*.Master $(ProjectDir)\MasterFiles\
+copy $(SolutionDir)Web\ResourceFiles\*.xml $(ProjectDir)\ResourceFiles\
+copy $(SolutionDir)Web\UserControls\*.ascx $(ProjectDir)\UserControls\
+copy $(SolutionDir)Web\Images\*.* $(ProjectDir)\Images\
+copy $(SolutionDir)Web\Scripts\*.* $(ProjectDir)\Scripts\
+copy $(SolutionDir)Web\App_Themes\Blue\*.* $(ProjectDir)\App_Themes\Blue\</PreBuildEvent>
+  </PropertyGroup>
+  <!-- To modify your build process, add your task inside one of the targets below and uncomment it. 
+       Other similar extension points exist, see Microsoft.Common.targets.
+  <Target Name="BeforeBuild">
+  </Target>
+  <Target Name="AfterBuild">
+  </Target>
+  -->
+</Project>
